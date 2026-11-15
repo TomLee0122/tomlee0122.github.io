@@ -46,6 +46,15 @@ classes: homepage
 </div>
 
 <p>
+<b>November 15, 2026:</b> 我与 Matey 合作的新研究项目 "Minimaxity in Robust Nonparametric Regression: from Heavy-Tailed to Sub-Gaussian Assumptions" 已完成！简要介绍可以在<a href="/research-tags/nonparametric-regression" class="custom-link-3">这里</a>找到。
+</p>
+
+
+<p>
+<b>August 20, 2026:</b> 我的论文 "Robust Signal Detection with Quadratically Convex Orthosymmetric Constraints" 相对应的 Python 包 "Mean-ConTest" 已经上线！详细的介绍、指南和源代码可以在 <a href="https://github.com/TomLee0122/Mean_ConTest" class="custom-link-3">GitHub</a> 上找到。
+</p>
+
+<p>
 <b>2026年7月31日：</b> 我与 Guanghong, Matey 的新研究 "Minimaxity and Efficiency in Exponential Family Regression: From Star-Shaped to Convex Constraints" 已经上传到 <a href="https://arxiv.org/abs/2503.10794" class="custom-link-3">arXiv</a> 了! 在<a href="/research-tags/exponential-regression" class="custom-link-3">这里</a>可以找到它的简要的介绍.
 </p>
 

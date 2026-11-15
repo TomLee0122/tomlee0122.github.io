@@ -35,9 +35,81 @@ permalink: /personal-tags/guatemala-tour
 
 ## 危地马拉城 (Guatemala City)
 
-危地马拉城是危地马拉共和国的首都，也是该国乃至中美洲最大的城市。
+危地马拉城是危地马拉共和国的首都兼政治、经济、文化中心，也是该国乃至中美洲最大的城市。它有着比较独特的城市结构。危地马拉城整体分为22个编号区 (zonas). 不同的编号区之间有着非常显著的差异。例如， zona 1 是危地马拉城的历史中心区；zona 4 有咖啡馆和街头艺术集中的 Cuatro Grados Norte；zona 10 有不少酒店、餐厅和博物馆。另外，zonas 10、11、14、16有许多大型购物中心 (Oakland Place, Miraflores, 	Parque Las Américas, 	Paseo Cayalá). 值得一提的是，危地马拉城的治安并不能算很好，有些 zonas 甚至非常危险，例如 zona 18聚集着当地的黑势力与犯罪团伙，甚至会对游客进行随机抢劫。在危地马拉城旅行时，非必要应当避免前往该区域。
+
+<blockquote>
+  <p style="font-size:0.8em">
+  <b>你知道吗？</b>
+  </p>
+  <p style="font-size:0.8em">
+  &bull; 危地马拉城的编号区的编号并不是连续的。它始于1，终于25，但是中间跳过了20、22、23. 这是因为在规划危地马拉城时，区号按照逆时针螺旋排列，这三个编号对应的区域落在了邻近市镇。
+  </p>
+</blockquote>
+
+<div style="text-align: center;">
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_5776.webp">
+  <img src="/assets/images/Travel/Guatemala Tour/IMG_5776.webp" alt="" style="max-width: 90%; height: auto;"></a>
+  <figcaption style="margin-top: 1em;">危地马拉城一景。</figcaption>
+</div>
+
 
 ## 阿蒂特兰湖 (Lake Atitlán)
+
+下飞机后，我们在危地马拉城短暂停留后，就开始了前往阿蒂特兰湖的旅程。这段旅程可以说非常漫长，但又充满着沿途的风景。从危地马拉城出发，沿着 CA-1 公路一路向前，在大约三个小时后转入驶向阿蒂特兰湖的乡镇公路。最后一段公路的海拔落差很大，道路曲折，却也是最让人惊叹的一段。
+
+<div id="lightgallery">
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_5779.webp" class="gallery-item" style="max-width:47.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_5779.webp" alt="Image 1">
+  </a>
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_5781.webp" class="gallery-item" style="max-width:47.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_5781.webp" alt="Image 2">
+  </a>
+</div>
+
+<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">CA-1 公路一路的风景。</figcaption>
+
+<blockquote>
+  <p style="font-size:0.8em">
+  <b>你知道吗？</b>
+  </p>
+  <p style="font-size:0.8em">
+  &bull; CA-1 公路，又称泛美公路，是世界上最长的公路之一，它几乎连接了整个美洲大陆，从阿拉斯加北部<span class="reveal-on-hover">可曾记得道顿公路？！</span>一直延申到阿根廷南端的火地岛。CA-1 在危地马拉内的部分，还连接着这个国家的新都与旧都。沿 CA‑1 西段在 Tecpán 附近转出去，就能到 Iximché。它曾是卡克奇克尔玛雅人的首都，1524 年又成为西班牙征服者在危地马拉建立的第一座首府。
+  </p>
+</blockquote>
+
+<div class="map-desktop" style="text-align: center; margin-bottom: 2em;">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d494459.0493314359!2d-91.19003704140134!3d14.486909834246777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x8589a15f18a23e65%3A0xa8d9f9b1ae2d4eca!2z5ouJ5aWl572X5ouJ5Zu96ZmF5py65Zy6IOWNseWcsOmprOaLiSBDZGFkLiBkZSBHdWF0ZW1hbGEsIDlhIEF2ZW5pZGEsIERpcmVjY2nDs27pgq7mlL_nvJbnoIE6IDAxMDEz!3m2!1d14.5879704!2d-90.5306907!4m5!1s0x85894ac7c083b493%3A0xa6e33f7d6b54910!2z6Zi_6JKC54m55YWw5rmWIOWNseWcsOmprOaLiQ!3m2!1d14.6906713!2d-91.2025207!5e0!3m2!1szh-CN!2sus!4v1794773685786!5m2!1szh-CN!2sus" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">从拉奥罗拉国际机场到阿蒂特兰湖的路线。</figcaption>
+</div>
+
+<div class="map-card">
+  <a href="https://maps.app.goo.gl/MCsmPcAQUuH1deGX8" target="_blank" class="map-card-link">
+    <div class="map-card-thumbnail">
+      <img src="/assets/images/Travel/Chicago River Tour/google-map-icon_revised.png" alt="Map Thumbnail">
+    </div>
+    <div class="map-card-info">
+      <div class="map-card-title">拉奥罗拉国际机场 &rarr; 阿蒂特兰湖</div>
+      <div class="map-card-address">Aeropuerto Internacional La Aurora &rarr; Lake Atitlán, Guatemala</div>
+    </div>
+  </a>
+</div>
+
+阿蒂特兰湖湖面海拔约 1,560 米，湖水蓄在远古火山喷发后留下的盆地里，南岸耸立着阿蒂特兰、托利曼和圣佩德罗三座火山。湖边散落着各有特色的玛雅村镇。从帕纳哈切尔的码头搭船，可以一边看火山，一边去圣胡安拉拉古纳（San Juan La Laguna）逛壁画街巷和当地的织布合作社。
+
+<div style="text-align: center;">
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_5788.webp">
+  <img src="/assets/images/Travel/Guatemala Tour/IMG_5788.webp" alt="" style="max-width: 90%; height: auto;"></a>
+  <figcaption style="margin-top: 1em;">阿蒂特兰湖一景。</figcaption>
+</div>
+
+<blockquote>
+  <p style="font-size:0.8em">
+  <b>你知道吗？</b>
+  </p>
+  <p style="font-size:0.8em">
+  &bull; 阿蒂特兰湖周边散落着众多小镇/村庄。由于连接这些小镇的道路大多需要翻山越岭，因此这些小镇上的居民基本上依靠湖上的小船作为往来各个村镇的交通工具。<em >名副其实的水上 taxi!</em>
+  </p>
+</blockquote>
 
 ### 圣佩德罗－拉拉古纳小镇 (San Pedro La Laguna)
 

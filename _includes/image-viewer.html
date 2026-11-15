@@ -1,0 +1,36 @@
+<dialog class="image-viewer" id="image-viewer" aria-labelledby="image-viewer-title" aria-describedby="image-viewer-caption">
+  <header class="image-viewer__header">
+    <div class="image-viewer__heading">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m3 17 5-5 4 4 4-6 5 7"/></svg>
+      <span id="image-viewer-title">Image preview</span>
+    </div>
+    <div class="image-viewer__tools">
+      <button class="image-viewer__button" type="button" data-viewer-zoom aria-label="Zoom in" title="Zoom in" aria-pressed="false" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M7.5 10.5h6"/><path class="image-viewer__plus" d="M10.5 7.5v6"/></svg>
+      </button>
+      <a class="image-viewer__button" data-viewer-original target="_blank" rel="noopener noreferrer" aria-label="Open original image in a new tab" title="Open original image">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 3h7v7M21 3 10 14M10 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-5"/></svg>
+      </a>
+      <span class="image-viewer__divider" aria-hidden="true"></span>
+      <button class="image-viewer__button" type="button" data-viewer-close aria-label="Close image preview" title="Close (Esc)" autofocus>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </header>
+  <div class="image-viewer__stage" data-viewer-state="loading">
+    <div class="image-viewer__viewport" data-viewer-viewport>
+      <div class="image-viewer__image-slot" data-viewer-image></div>
+    </div>
+    <p class="image-viewer__status" role="status" data-viewer-status>Loading image…</p>
+    <button class="image-viewer__button image-viewer__previous" type="button" data-viewer-previous aria-label="Previous image" title="Previous image (←)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg>
+    </button>
+    <button class="image-viewer__button image-viewer__next" type="button" data-viewer-next aria-label="Next image" title="Next image (→)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg>
+    </button>
+  </div>
+  <footer class="image-viewer__footer">
+    <p id="image-viewer-caption" class="image-viewer__caption" aria-live="polite"></p>
+    <span class="image-viewer__counter" data-viewer-counter aria-label="Image position"></span>
+  </footer>
+</dialog>

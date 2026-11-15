@@ -170,3 +170,65 @@ Jekyll 构建、diff 检查及原有 6 种卡片状态检查通过，已查看�
 用户澄清要求只去掉移入时图片显现后又变暗的阶段，并保留原有移出淡出。因此调整 `_sass/minimal-mistakes/_modern.scss`，将 `opacity 550ms ease, transform 750ms ease` 放到 `.post-card__visual` 的基础规则，移入和移出均使用平滑过渡；删除悬停与聚焦规则中重复的 transition 设置。图片与固定遮罩一起淡入的结构保持不变，移入后持续显示，移出时平滑淡出回到纯色。本节取代上一节“退出后直接恢复纯色”的设置。
 
 Jekyll 构建与 diff 检查通过；深浅色模式分别逐帧检查移入和移出：移入透明度持续增加并保持为 1，移出透明度持续降低至 0，包含中间过渡帧。键盘聚焦和手机检查通过，无 JavaScript 错误或横向溢出。验证记录更新至上一节所列本地路径，未提交或推送 GitHub。
+
+## 2026-11-15：替换图片浏览弹窗
+
+完整移除旧的 Magnific Popup 集成，新增符合当前网站风格的图片浏览器。正文、照片、图片网格和原有图片链接保留；本次未运行 Git 命令，也未暂存、提交或推送任何文件。
+
+| 文件 | 改动 |
+| --- | --- |
+| `assets/js/plugins/jquery.magnific-popup.js` | 删除旧插件源码。 |
+| `_sass/minimal-mistakes/vendor/magnific-popup/_settings.scss`、`_magnific-popup.scss` | 删除旧插件的设置和全部样式。 |
+| `_sass/minimal-mistakes.scss` | 移除旧插件 Sass 导入。 |
+| `assets/js/_main.js` | 删除旧图片链接扫描和 `.magnificPopup()` 初始化。保留导航、搜索、目录、标题锚点、代码复制等功能。 |
+| `assets/js/main.min.js` | 按 Rakefile 已有的源码顺序重新压缩，实际加载的包不再包含旧插件或初始化；清理过期的 `main.min.js.map`。 |
+| `_includes/figure` | 将旧 `image-popup` 标记改为 `data-image-viewer`，继续兼容原来的 `popup=true` 参数。 |
+| `_includes/image-viewer.html`（新增） | 原生 `<dialog>`、SVG 工具栏、图片区域、说明和序号；含关闭、上一张、下一张、放大和原图链接。 |
+| `assets/js/image-viewer.js`（新增） | 独立的原生 JavaScript 图片浏览逻辑，无新增运行时图库依赖。 |
+| `_sass/minimal-mistakes/_image-viewer.scss`（新增） | 灰白/深灰绿色面板、柔和模糊遮罩、圆角、阴影、进入/退出过渡、手机和横屏布局。 |
+| `assets/css/main.scss` | 在现代样式层之后导入新的图片浏览器样式。 |
+| `_layouts/default.html`、`_includes/scripts.html` | 加入弹窗结构，并加载新脚本。 |
+| `DESIGN_REVIEW.md` | 记录全部替换点、使用方法和验证结果。 |
+
+### 新的交互
+
+- 图片按原比例适应浏览区域，不裁剪。支持两倍放大和滚动查看，再次点击放大按钮恢复适应窗口。
+- 支持左右按钮、键盘左右键和手机横向滑动切换；单张图片时隐藏切换按钮。图片本身不会因普通点击而意外关闭。
+- 关闭按钮、Esc 和点击面板外的遮罩均可关闭；保持平滑的进入和退出。打开时阻止背景滚动；关闭后恢复滚动和原链接焦点。Tab/Shift+Tab 在弹窗按钮间循环。
+- 自动继承浅色、深色和跟随系统主题的有效配色，支持减少动画偏好和移动端实际可视区域。
+- 图片说明优先使用链接 `title`，然后取所属 figure 的说明、图片 `alt`，最后使用文章标题；说明按纯文本显示。提供序号、加载提示、错误提示和打开原图的入口，并预加载下一张。
+- 只收录当前可交互的图片链接，避免研究文章的深浅色两套配图重复出现。快速切换时忽略过时的加载结果。
+
+### 兼容原有文章与后续配置
+
+`#main` 下链接包裹图片、且链接指向常见图片扩展名时，会自动启用；支持大小写后缀以及带查询参数或锚点的 URL。原链接及 Ctrl/Cmd 点击行为保留。原图链接不依赖 JavaScript；新弹窗面向支持原生 dialog 的现代浏览器。
+
+默认在同一篇正文或文章列表范围内浏览。可给局部图片容器添加 `data-image-gallery` 限定一组图片；给链接或容器添加 `data-no-image-viewer` 可退出弹窗；添加 `data-image-viewer` 可显式启用无图片后缀的图片链接。原有 `#lightgallery`/`.gallery-item` 名称只是文章图片网格的 HTML/CSS，继续保留其排版，并不加载旧弹窗插件。
+
+### 验证
+
+Jekyll 构建与两个 JavaScript 文件的语法检查通过。源码及重新生成的 JS/CSS 中已无旧插件、`mfp-*` 或 `image-popup` 标记。确认 `localhost:4000` 正在提供新结构、脚本和样式；没有停止或重启用户的 4000 服务。
+
+独立本地 Edge 的 **29 项交互检查**通过：旅行文章与研究配图、深浅色、键盘进入/切换/焦点循环/返回、放大与恢复、按钮切换、图片点击保持打开、遮罩关闭、手机滑动、390px/320px/横屏、单图分组、带查询参数的地址、说明纯文本、加载失败、减少动画及搜索和标题锚点回归。没有 JavaScript 异常或新增横向溢出。测试使用临时静态端口并自动关闭，只读取本地图片，未测试外部图片服务器或实体 iOS 设备。
+
+本地验证记录：`.jekyll-cache/visual-review/image-viewer-behavior-report.json`、`image-viewer-report.json`。截图：[旅行浅色](.jekyll-cache/visual-review/viewer-travel-light.png)、[旅行深色](.jekyll-cache/visual-review/viewer-travel-dark.png)、[手机](.jekyll-cache/visual-review/viewer-mobile-390-844.png)、[研究浅色](.jekyll-cache/visual-review/viewer-research-light.png)、[研究深色](.jekyll-cache/visual-review/viewer-research-dark.png)。
+
+## 2026-11-15：压缩危地马拉文章新增照片
+
+使用用户指定目录中的 `F:\ImageMagick\ImageMagick-7.1.1-Q16-HDRI\magick.exe`，将 4 张非封面 JPG 转为 WebP，参数为 `-auto-orient -quality 80`，没有缩放或裁剪。原图均为 4032×3024，EXIF 方向为 3（旋转 180°）；转换时将显示方向校正到像素中，输出仍为 4032×3024，纵横比例不变。
+
+| 原图 → 新图 | 原大小（字节） | WebP 大小（字节） |
+| --- | ---: | ---: |
+| `IMG_5776.JPG` → `IMG_5776.webp` | 2,312,149 | 661,594 |
+| `IMG_5779.JPG` → `IMG_5779.webp` | 2,416,937 | 759,164 |
+| `IMG_5781.JPG` → `IMG_5781.webp` | 3,086,763 | 1,046,774 |
+| `IMG_5788.JPG` → `IMG_5788.webp` | 2,524,078 | 740,740 |
+
+- 合计从 **10.34 MB 降为 3.21 MB，减少 68.97%**，节省约 7.13 MB（十进制单位）。转换并核验成功后，删除这 4 张源 JPG。
+- `_posts/2026-05-26-Guatemala-Tour.md`：更新对应的 8 处 `href`/`src`；同时将 `IMG_5779` 的 2 处重复斜杠 `/Travel//Guatemala Tour/` 规范为 `/Travel/Guatemala Tour/`。逐字核验其余内容和 front matter 均保持不变。
+- 浅色封面 `IMG_6177.JPG`、深色封面 `IMG_0835.jpeg` 及其文章配置完全保留，文件 SHA-256 未变化；既有的 `IMG_5857.webp` 和 SVG 艺术素材也保持不变。
+- `DESIGN_REVIEW.md`：补充压缩参数、尺寸、文件对应表、体积变化和验证结果。
+
+验证：所有输出均可解码为 WebP，保持原始像素尺寸；对照原图的正确显示方向检查缩略画面和像素差异，确认没有倒转。Jekyll 构建通过，生成目录中的旧 JPG 已清理；实际请求 `localhost:4000`，4 张新图均返回 WebP 且尺寸、文件哈希正确，文章中的新路径正常，两张封面仍在使用。未进行任何 Git 操作。
+
+本地记录：`.jekyll-cache/visual-review/guatemala-compression-report.json`；[压缩前后对照（每行左侧原图、右侧 WebP）](.jekyll-cache/visual-review/guatemala-compression-before-after.jpg)。

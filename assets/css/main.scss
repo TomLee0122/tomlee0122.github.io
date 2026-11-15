@@ -11,3 +11,4 @@ $sans-serif-narrow: $sans-serif;
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 @import "minimal-mistakes/modern"; // personal visual refresh
+@import "minimal-mistakes/image-viewer";
