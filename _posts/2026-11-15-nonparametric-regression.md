@@ -81,6 +81,6 @@ Here $\log \mathcal{M} _{\mathcal{F}} ^{\text{loc}}(\eta,c)$ denotes the local m
 
 # <span style="color: #8E403A;">Availability</span>
 
-The preprint of this work is available <a href="" class="custom-link-3">here</a>, or you can find the up-to-date PDF file <a href="/assets/pdf/Research/nonparametric-regression/main_arXiv.pdf" class="custom-link-3">here.
+The preprint of this work is available <a href="https://arxiv.org/abs/2611.17744" class="custom-link-3">here</a>, or you can find the up-to-date PDF file <a href="/assets/pdf/Research/nonparametric-regression/main_arXiv.pdf" class="custom-link-3">here.
 
 <button id="back-to-top" title="Back to top">↑</button>

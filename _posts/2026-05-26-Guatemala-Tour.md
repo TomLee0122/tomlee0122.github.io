@@ -113,6 +113,24 @@ permalink: /personal-tags/guatemala-tour
 
 ### 圣佩德罗－拉拉古纳小镇 (San Pedro La Laguna)
 
+从 CA-1 泛美公路转入山路，并绕过了山路十八弯之后，我们终于到达了我们此行的第一站：圣佩德罗-拉拉古纳小镇。小镇坐落在同名火山脚下，街巷从码头沿山坡向上延伸。湖边聚集着咖啡馆、旅舍和西班牙语学校，往上走则是教堂、广场和居民区。这里是一个以特苏图希尔（Tz'utujil）玛雅人为主的小镇，也是不少背包客在湖边停下来学西语的地方。
+
+圣佩德罗小镇的道路都是由石砖铺砌的，但是为了交通安全，在每个石砖路的交汇处又设置了现代的红绿灯，似是古老的文明在现代科技面前不情愿地开了一道窗。小镇上的房屋大多不高，两两之间紧挨着。屋檐下时常能看到洗衣服的妇女们。
+
+<div style="text-align: center;">
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_0293.webp">
+  <img src="/assets/images/Travel/Guatemala Tour/IMG_0293.webp" alt="" style="max-width: 90%; height: auto;"></a>
+  <figcaption style="margin-top: 1em;">圣佩德罗小镇街上头顶洗衣盆的妇女们。</figcaption>
+</div>
+
+我们居住的 airbnb 位于小镇的其中一条主街道上的一个咖啡店旁边。屋外的阿蒂特兰湖和相邻的小镇一览无余。
+
+<div style="text-align: center;">
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_0291.webp">
+  <img src="/assets/images/Travel/Guatemala Tour/IMG_0291.webp" alt="" style="max-width: 90%; height: auto;"></a>
+  <figcaption style="margin-top: 1em;">从我们的住处望去。</figcaption>
+</div>
+
 ### 圣胡安－拉拉古纳小镇 (San Juan La Laguna)
 
 ### 圣马科斯－拉拉古纳 (San Marcos La Laguna)
