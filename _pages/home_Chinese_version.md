@@ -11,7 +11,7 @@ classes: homepage
 <div class="profile-wrapper">
   <img src="/assets/images/selfie.jpg" alt="My Photo" class="profile-pic">
 <p>
-你好，我是李翊昆（Lǐ Yì Kūn），欢迎来到我的个人网站！我目前是<a href="https://statistics.northwestern.edu/" class="custom-link-3">西北大学统计与数据科学系</a>的三年级博士生，导师是 <a href="https://mateyneykov.com/" class="custom-link-3">Matey Neykov 教授</a>。我的研究兴趣包括极小极大理论，假设检验，统计中的优化方法以及机器学习理论。你可以在<a href="/research-tags/" class="custom-link-3">这里</a>了解我最近的研究工作。
+你好，我是李翊昆（Lǐ Yì Kūn），欢迎来到我的个人网站！我目前是<a href="https://statistics.northwestern.edu/" class="custom-link-3">西北大学统计与数据科学系</a>的三年级博士生，导师是 <a href="https://mateyneykov.com/" class="custom-link-3">Matey Neykov 教授</a>。我的研究兴趣包括极小极大理论，假设检验，统计中的优化方法以及机器学习理论。你可以在<a href="/research-tags/" class="custom-link-3">这里</a>了解我最近的研究工作。同时，可以在<a href="/assets/pdf/Research/prospectus/slide.pdf" class="custom-link-3">这里</a>找到我的博士开题报告的幻灯片。
 </p>
 
 <p>
@@ -46,24 +46,16 @@ classes: homepage
 </div>
 
 <p>
-<b>November 15, 2026:</b> 我与 Matey 合作的新研究项目 "Minimaxity in Robust Nonparametric Regression: from Heavy-Tailed to Sub-Gaussian Assumptions" 已完成！简要介绍可以在<a href="/research-tags/nonparametric-regression" class="custom-link-3">这里</a>找到。
+<b>2026年11月15日：</b> 我与 Matey 合作的新研究项目 "Minimaxity in Robust Nonparametric Regression: from Heavy-Tailed to Sub-Gaussian Assumptions" 已完成！简要介绍可以在<a href="/research-tags/nonparametric-regression" class="custom-link-3">这里</a>找到。
 </p>
 
 
 <p>
-<b>August 20, 2026:</b> 我的论文 "Robust Signal Detection with Quadratically Convex Orthosymmetric Constraints" 相对应的 Python 包 "Mean-ConTest" 已经上线！详细的介绍、指南和源代码可以在 <a href="https://github.com/TomLee0122/Mean_ConTest" class="custom-link-3">GitHub</a> 上找到。
+<b>2026年8月20日：</b> 我的论文 "Robust Signal Detection with Quadratically Convex Orthosymmetric Constraints" 相对应的 Python 包 "Mean-ConTest" 已经上线！详细的介绍、指南和源代码可以在 <a href="https://github.com/TomLee0122/Mean_ConTest" class="custom-link-3">GitHub</a> 上找到。
 </p>
 
 <p>
 <b>2026年7月31日：</b> 我与 Guanghong, Matey 的新研究 "Minimaxity and Efficiency in Exponential Family Regression: From Star-Shaped to Convex Constraints" 已经上传到 <a href="https://arxiv.org/abs/2503.10794" class="custom-link-3">arXiv</a> 了! 在<a href="/research-tags/exponential-regression" class="custom-link-3">这里</a>可以找到它的简要的介绍.
-</p>
-
-<p>
-<b>2026年5月29日：</b>我收到了西北大学统计与数据科学系的 Bruce Spencer TA/GA 奖项！
-</p>
-
-<p>
-<b>2026年5月20日：</b>我通过了我的博士开题报告！非常感谢我的 committee: <a href="https://mateyneykov.com/" class="custom-link-3">Matey Neykov 教授</a>、 <a href="https://racz.statistics.northwestern.edu/" class="custom-link-3">Miklos Racz 教授</a> 和 <a href="https://fengruan.github.io/" class="custom-link-3">Feng Ruan 教授</a>。可以在<a href="/assets/pdf/Research/prospectus/slide.pdf" class="custom-link-3">这里</a>找到我的报告幻灯片。
 </p>
 
 <!-- <div style="margin-top: 16em;">

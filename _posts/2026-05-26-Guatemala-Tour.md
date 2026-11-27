@@ -18,7 +18,7 @@ authors:
   - yikun
 related: false
 read_time: false
-last_modified_at: 2026-08-01
+last_modified_at: 2026-11-27
 toc: true
 permalink: /personal-tags/guatemala-tour
 ---
@@ -115,25 +115,60 @@ permalink: /personal-tags/guatemala-tour
 
 从 CA-1 泛美公路转入山路，并绕过了山路十八弯之后，我们终于到达了我们此行的第一站：圣佩德罗-拉拉古纳小镇。小镇坐落在同名火山脚下，街巷从码头沿山坡向上延伸。湖边聚集着咖啡馆、旅舍和西班牙语学校，往上走则是教堂、广场和居民区。这里是一个以特苏图希尔（Tz'utujil）玛雅人为主的小镇，也是不少背包客在湖边停下来学西语的地方。
 
-圣佩德罗小镇的道路都是由石砖铺砌的，但是为了交通安全，在每个石砖路的交汇处又设置了现代的红绿灯，似是古老的文明在现代科技面前不情愿地开了一道窗。小镇上的房屋大多不高，两两之间紧挨着。屋檐下时常能看到洗衣服的妇女们。
+圣佩德罗小镇的道路都是由石砖铺砌的，但是为了交通安全，在每个石砖路的交汇处又设置了现代的红绿灯，似是古老的文明在现代科技面前不情愿地开了一道窗。小镇上的房屋大多不高，两两之间紧挨着。屋檐下时常能看到洗衣服的妇女们。我们居住的 airbnb 位于小镇的其中一条主街道上的一个咖啡店旁边。屋外的阿蒂特兰湖和相邻的小镇一览无余。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_0293.webp">
-  <img src="/assets/images/Travel/Guatemala Tour/IMG_0293.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em;">圣佩德罗小镇街上头顶洗衣盆的妇女们。</figcaption>
+<div id="lightgallery">
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_0293.webp" class="gallery-item" style="max-width:34.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_0293.webp" alt="Image 1">
+  </a>
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_0291.webp" class="gallery-item" style="max-width:60.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_0291.webp" alt="Image 2">
+  </a>
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_5814.webp" class="gallery-item" style="max-width:34.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_5814.webp" alt="Image 1">
+  </a>
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_0294.webp" class="gallery-item" style="max-width:60.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_0294.webp" alt="Image 2">
+  </a>
 </div>
 
-我们居住的 airbnb 位于小镇的其中一条主街道上的一个咖啡店旁边。屋外的阿蒂特兰湖和相邻的小镇一览无余。
-
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_0291.webp">
-  <img src="/assets/images/Travel/Guatemala Tour/IMG_0291.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em;">从我们的住处望去。</figcaption>
-</div>
+<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左上</b>：圣佩德罗小镇街上头顶洗衣盆的妇女们；<b>右上</b>：从我们的住处望去；<b>左下</b>：夜晚的圣佩德罗小镇；<b>右下</b>：当地人信奉的“神鸟”。</figcaption>
 
 ### 圣胡安－拉拉古纳小镇 (San Juan La Laguna)
 
+街头壁画与纺织业是圣胡安-拉拉古纳小镇的特色。这里有一条著名的“雨伞街”值得打卡。
+
+<div id="lightgallery">
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_5833.webp" class="gallery-item" style="max-width:34.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_5833.webp" alt="Image 1">
+  </a>
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_5836.webp" class="gallery-item" style="max-width:60.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_5836.webp" alt="Image 2">
+  </a>
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_0327.webp" class="gallery-item" style="max-width:60.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_0327.webp" alt="Image 3">
+  </a>
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_0318.webp" class="gallery-item" style="max-width:34.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_0318.webp" alt="Image 4">
+  </a>
+</div>
+
+<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左上、左下</b>：圣胡安小镇的街景；<b>右上、右下</b>：街头描绘当地文化的画作与雕塑。</figcaption>
+
 ### 圣马科斯－拉拉古纳 (San Marcos La Laguna)
+
+圣马科斯-拉拉古纳小镇是阿蒂特兰湖西北岸的一座小镇，以瑜伽、冥想和悠闲的生活氛围闻名。小镇上可以看到不少有关瑜伽与冥想的店铺，既有单次体验，也有持续数日的短期课程。不少游客因此专程前往这里。圣马科斯小镇同时拥有着非常优美的湖景与火山景观。或许在小镇的一家咖啡馆上点一杯咖啡，静静欣赏阿蒂特兰湖的湖光山色，也是一种不错的选择。
+
+<div id="lightgallery">
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_5848.webp" class="gallery-item" style="max-width:34.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_5848.webp" alt="Image 1">
+  </a>
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_5852.webp" class="gallery-item" style="max-width:60.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_5852.webp" alt="Image 2">
+  </a>
+</div>
+
+<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左</b>：圣马科斯小镇上的一家瑜伽、冥想馆；<b>右</b>：从小镇眺望阿蒂特兰湖与远处的火山，<span class="reveal-on-hover">有没有一点形似富士山？</span></figcaption>
 
 ### 帕纳哈切尔 (Panajachel)
 

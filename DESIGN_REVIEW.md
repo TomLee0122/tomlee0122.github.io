@@ -232,3 +232,56 @@ Jekyll 构建与两个 JavaScript 文件的语法检查通过。源码及重新�
 验证：所有输出均可解码为 WebP，保持原始像素尺寸；对照原图的正确显示方向检查缩略画面和像素差异，确认没有倒转。Jekyll 构建通过，生成目录中的旧 JPG 已清理；实际请求 `localhost:4000`，4 张新图均返回 WebP 且尺寸、文件哈希正确，文章中的新路径正常，两张封面仍在使用。未进行任何 Git 操作。
 
 本地记录：`.jekyll-cache/visual-review/guatemala-compression-report.json`；[压缩前后对照（每行左侧原图、右侧 WebP）](.jekyll-cache/visual-review/guatemala-compression-before-after.jpg)。
+
+## 2026-11-27：为 robust-minimax-testing-i 添加代码包章节
+
+- `_posts/2026-01-28-robust-minimax-testing-i.md`：在 Availability 后新增 **Code and Software**，沿用页面的英文文案、标题颜色和 `custom-link-3` 链接样式。分别介绍 Python 包及 R 包/复现实验脚本，并链接至 [Mean_ConTest](https://github.com/TomLee0122/Mean_ConTest) 和 [Mean_ConTest_R](https://github.com/TomLee0122/Mean_ConTest_R)。
+- 根据网站首页已有的 Python 包链接、Python 仓库 README，以及作者 GitHub 主页列出的 R 仓库核实链接和简要说明；没有加入尚未核实的 PyPI/CRAN 发布状态或 R 安装命令。
+- 将该文章 `last_modified_at` 更新为 2026-11-27；保留原有 Authors、Abstract、Availability、插图和正文。
+- `DESIGN_REVIEW.md`：记录本次新增章节及核实依据。验证结果见下方；本次不进行任何 Git 操作。
+
+验证：Jekyll 构建通过；实际请求 `localhost:4000/research-tags/robust-minimax-testing-i` 返回 200，新章节位于 Availability 后，两个仓库链接均按原有样式渲染，修改日期已更新，原有章节仍保留。未进行任何 Git 操作。
+
+## 2026-11-27：第二批危地马拉照片压缩
+
+将新加入的 5 张 JPG 和 3 张 HEIC 转为 WebP，均使用 `F:\ImageMagick\ImageMagick-7.1.1-Q16-HDRI\magick.exe` 编码，参数仍为 `-auto-orient -quality 80`。未缩放或裁剪，按正确显示方向保存原始分辨率和横竖比例：EXIF 为 6 的竖拍 JPG 校正后为 3024×4032，横图为 4032×3024，高分辨率 HEIC 竖图为 4284×5712。
+
+| 原图 → WebP | 输出尺寸 | 原大小（字节） | WebP 大小（字节） |
+| --- | --- | ---: | ---: |
+| `IMG_0294.HEIC` → `IMG_0294.webp` | 4032×3024 | 2,158,083 | 1,156,994 |
+| `IMG_0318.HEIC` → `IMG_0318.webp` | 4284×5712 | 4,375,733 | 2,811,988 |
+| `IMG_0327.HEIC` → `IMG_0327.webp` | 4032×3024 | 2,445,339 | 1,564,552 |
+| `IMG_5814.JPG` → `IMG_5814.webp` | 3024×4032 | 3,483,868 | 1,443,726 |
+| `IMG_5833.JPG` → `IMG_5833.webp` | 3024×4032 | 4,166,401 | 1,701,040 |
+| `IMG_5836.JPG` → `IMG_5836.webp` | 4032×3024 | 3,545,871 | 1,175,912 |
+| `IMG_5848.JPG` → `IMG_5848.webp` | 3024×4032 | 5,334,092 | 2,371,418 |
+| `IMG_5852.JPG` → `IMG_5852.webp` | 4032×3024 | 2,357,137 | 586,462 |
+
+- 合计从 **27.87 MB 降为 12.81 MB，减少 54.02%**，节省约 15.05 MB（十进制单位）。核验完成后删除这 8 张对应原文件。
+- 当前 F 盘 ImageMagick 的 HEIC 解码器报 `Too many auxiliary image references`，属于 [libheif 已知兼容问题](https://github.com/strukturag/libheif/issues/1190)。在网站忽略的 `.jekyll-cache/image-codecs` 中临时安装 pillow-heif 1.8.1（libheif 1.23.6）和隔离的 Pillow 12.3.0，将 HEIC 解码为无损 PNG 中间文件，再交给指定的 F 盘 ImageMagick 编码 WebP。保留 ICC 色彩配置；未更改原工具安装或全局 Python 包，完成后删除 PNG 中间文件。
+- `_posts/2026-05-26-Guatemala-Tour.md`：仅替换 16 处对应的 `href`/`src` 文件名；按字节核验其余内容和 front matter 不变。英文文章未修改。
+- 两张封面 `IMG_6177.JPG`、`IMG_0835.jpeg`、上一批 WebP 和 SVG 素材的 SHA-256 均保持不变。
+- `DESIGN_REVIEW.md`：记录本批压缩参数、兼容处理、尺寸和验证结果。
+
+验证：8 张 WebP 均完整解码，尺寸与原图正确显示尺寸一致，ICC 配置一致；查看原图与压缩图的逐张对照，核对了横竖方向。Jekyll 构建通过，生成目录内旧原图已清理；本地 HTTP 检查确认 8 张新图均返回 WebP，尺寸和文件哈希正确，文章引用已生效。未进行任何 Git 操作。
+
+发现文章在压缩前已经引用 `IMG_0291.webp` 和 `IMG_0293.webp`，但图片目录中缺少这两个文件；保留原有引用，没有擅自用其他照片替代。
+
+本地记录：`.jekyll-cache/visual-review/guatemala-2026-11-27/compression-report.json`；[第二批压缩前后对照（左原图、右 WebP）](.jekyll-cache/visual-review/guatemala-2026-11-27/before-after.jpg)。
+
+## 2026-11-27：补齐此前缺少源文件的两张危地马拉照片
+
+用户补入 `IMG_0291.HEIC` 和 `IMG_0293.HEIC` 后，沿用上一批兼容流程：使用缓存中的 pillow-heif 解码为无损 PNG，再由指定的 `F:\ImageMagick\ImageMagick-7.1.1-Q16-HDRI\magick.exe` 以 `-auto-orient -quality 80` 输出 WebP。没有缩放或裁剪，保留原始显示尺寸、横竖方向与 ICC 配置。
+
+| 原图 → WebP | 输出尺寸 | 原大小（字节） | WebP 大小（字节） |
+| --- | --- | ---: | ---: |
+| `IMG_0291.HEIC` → `IMG_0291.webp` | 5712×4284 | 2,707,816 | 1,358,716 |
+| `IMG_0293.HEIC` → `IMG_0293.webp` | 4284×5712 | 2,620,879 | 1,059,224 |
+
+- 合计从 **5.33 MB 降为 2.42 MB，减少 54.62%**（十进制单位）。核验并查看对照图后，删除这两张 HEIC 原文件和临时 PNG。
+- 中文文章已有对应的 4 处 WebP `href`/`src`，本次补齐图片文件即可，无需改动 Markdown；中英文文章、两张封面及其他图片均通过哈希核验保持不变。
+- `DESIGN_REVIEW.md`：记录补图与压缩结果；上一节提到的两处缺图现已解决。
+
+验证：Jekyll 构建通过，生成目录中的旧 HEIC 已清理；`localhost:4000` 上两张 WebP 均返回 200，格式、尺寸、文件哈希正确，文章引用已生效。未进行任何 Git 操作。
+
+本地记录：`.jekyll-cache/visual-review/guatemala-2026-11-27-supplement/compression-report.json`；[补充照片压缩前后对照](.jekyll-cache/visual-review/guatemala-2026-11-27-supplement/before-after.jpg)。
