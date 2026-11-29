@@ -6,7 +6,37 @@
 
 {% assign card_mapping = site.data.post-card-images[post.slug] %}
 {% assign explicit_card_image = post.card_image | default: post.header.teaser %}
-{% assign card_image = explicit_card_image | default: post.my_wide_image.src | default: post.header.image %}
+{% assign excerpt_card_image = nil %}
+{% assign excerpt_card_image_dark = nil %}
+{% assign excerpt_card_image_fallback = nil %}
+{% assign card_image_dark = nil %}
+{% assign excerpt_html = post.excerpt | markdownify %}
+{% comment %}Reuse the excerpt's theme images without a plugin or a separate image mapping.{% endcomment %}
+{% if post.categories contains 'Research' or post.categories contains 'Academic' %}
+  {% assign excerpt_images = excerpt_html | split: '<img' %}
+  {% for excerpt_image in excerpt_images offset:1 %}
+    {% assign image_tag = excerpt_image | split: '>' | first | replace: "'", '"' %}
+    {% if image_tag contains 'src="' %}
+      {% assign image_src = image_tag | split: 'src="' | last | split: '"' | first %}
+      {% assign image_classes = '' | split: ' ' %}
+      {% if image_tag contains 'class="' %}
+        {% assign image_classes = image_tag | split: 'class="' | last | split: '"' | first | split: ' ' %}
+      {% endif %}
+      {% if image_classes contains 'img-dark' %}
+        {% assign excerpt_card_image_dark = excerpt_card_image_dark | default: image_src %}
+      {% elsif image_classes contains 'img-light' %}
+        {% assign excerpt_card_image = excerpt_card_image | default: image_src %}
+      {% else %}
+        {% assign excerpt_card_image_fallback = excerpt_card_image_fallback | default: image_src %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+  {% assign excerpt_card_image = excerpt_card_image | default: excerpt_card_image_fallback | default: excerpt_card_image_dark %}
+  {% if explicit_card_image == nil or explicit_card_image == empty %}
+    {% assign card_image_dark = excerpt_card_image_dark %}
+  {% endif %}
+{% endif %}
+{% assign card_image = explicit_card_image | default: excerpt_card_image | default: post.my_wide_image.src | default: post.header.image %}
 {% if explicit_card_image == nil or explicit_card_image == empty %}
   {% if card_mapping.source == card_image and card_mapping.image %}
     {% assign card_image = card_mapping.image %}
@@ -23,7 +53,10 @@
 <div class="{{ include.type | default: 'list' }}__item">
   <article class="archive__item post-card" itemscope itemtype="https://schema.org/CreativeWork"{% if post.locale %} lang="{{ post.locale }}"{% endif %}>
     <div class="post-card__visual" aria-hidden="true">
-      <img class="post-card__image" src="{{ card_image | relative_url | escape }}" alt="" loading="lazy" decoding="async">
+      <img class="post-card__image{% if card_image_dark and card_image_dark != card_image %} post-card__image--light{% endif %}" src="{{ card_image | relative_url | escape }}" alt="" loading="lazy" decoding="async">
+      {% if card_image_dark and card_image_dark != card_image %}
+        <img class="post-card__image post-card__image--dark" src="{{ card_image_dark | relative_url | escape }}" alt="" loading="lazy" decoding="async">
+      {% endif %}
     </div>
     <div class="post-card__body">
       {% if include.type == "grid" and teaser %}
@@ -39,7 +72,8 @@
         {% endif %}
       </h2>
       {% include page__meta.html type=include.type %}
-      {% if post.excerpt %}<div class="post-card__excerpt">{{ post.excerpt | markdownify | truncate: 1600 }}</div>{% endif %}
+      {% if post.excerpt %}<div class="post-card__excerpt">{{ excerpt_html | truncate: 1600 }}</div>{% endif %}
+      {% include research-resources.html %}
     </div>
   </article>
 </div>

@@ -1,0 +1,69 @@
+# Resources shown below Research card excerpts. Keys are exact post.slug values.
+# Add a Slides link only when a presentation belongs to that specific project.
+nonparametric-regression:
+  - label: Paper
+    icon: paper
+    url: /assets/pdf/Research/nonparametric-regression/main_arXiv.pdf
+    description: Read the latest PDF
+  - label: arXiv
+    icon: link
+    url: https://arxiv.org/abs/2611.17744
+    description: View the arXiv preprint
+  - label: BibTeX
+    icon: citation
+    url: /assets/bibtex/2611.17744.bib
+    description: Download the BibTeX citation
+    download: true
+
+exponential-regression:
+  - label: Paper
+    icon: paper
+    url: /assets/pdf/Research/exponential-regression/main_arXiv.pdf
+    description: Read the latest PDF
+  - label: arXiv
+    icon: link
+    url: https://arxiv.org/abs/2503.10794v2
+    description: View the arXiv preprint
+  - label: BibTeX
+    icon: citation
+    url: /assets/bibtex/2503.10794.bib
+    description: Download the BibTeX citation
+    download: true
+
+robust-minimax-testing-i:
+  - label: Paper
+    icon: paper
+    url: /assets/pdf/Research/robust-minimax-testing-i/main_arXiv.pdf
+    description: Read the latest PDF
+  - label: arXiv
+    icon: link
+    url: https://arxiv.org/abs/2308.13036
+    description: View the arXiv preprint
+  - label: Code (Python)
+    icon: code
+    url: https://github.com/TomLee0122/Mean_ConTest
+    description: Browse the Python package and reproduction scripts
+  - label: Code (R)
+    icon: code
+    url: https://github.com/TomLee0122/Mean_ConTest_R
+    description: Browse the R package and reproduction scripts
+  - label: BibTeX
+    icon: citation
+    url: /assets/bibtex/2308.13036.bib
+    description: Download the BibTeX citation
+    download: true
+
+robust-minimax-testing-ii:
+  - label: Paper
+    icon: paper
+    url: /assets/pdf/Research/robust-minimax-testing-ii/main_arXiv.pdf
+    description: Read the latest PDF
+  - label: arXiv
+    icon: link
+    url: https://arxiv.org/abs/2605.11238
+    description: View the arXiv preprint
+  - label: BibTeX
+    icon: citation
+    url: /assets/bibtex/2605.11238.bib
+    description: Download the BibTeX citation
+    download: true

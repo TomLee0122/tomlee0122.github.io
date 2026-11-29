@@ -285,3 +285,62 @@ Jekyll 构建与两个 JavaScript 文件的语法检查通过。源码及重新�
 验证：Jekyll 构建通过，生成目录中的旧 HEIC 已清理；`localhost:4000` 上两张 WebP 均返回 200，格式、尺寸、文件哈希正确，文章引用已生效。未进行任何 Git 操作。
 
 本地记录：`.jekyll-cache/visual-review/guatemala-2026-11-27-supplement/compression-report.json`；[补充照片压缩前后对照](.jekyll-cache/visual-review/guatemala-2026-11-27-supplement/before-after.jpg)。
+
+## 2026-11-28：研究与学术卡片复用摘要配图
+
+Research 与 Academic 文章的卡片悬停背景现在直接使用各自摘要里的图片，按网站当前生效的浅色/深色主题切换。摘要中的原有配图继续显示，悬停和键盘聚焦沿用原来的整体淡入、缩放、渐变遮罩与移出淡出效果。
+
+| 文件 | 改动 |
+| --- | --- |
+| `_includes/archive-single.html` | 在构建时从摘要 HTML 的图片标签中读取 `img-light`、`img-dark` 对应的 `src`；支持现有的单/双引号及多个 CSS 类。为两种主题输出装饰图片层，避免单独维护每篇文章的背景图路径；每次渲染卡片时清空图片变量，防止不同文章之间串图。摘要的 Markdown 转换结果同时用于选图和原有摘要显示。 |
+| `_sass/minimal-mistakes/_modern.scss` | 增加卡片背景浅/深色图片层的透明度切换，沿用 `body.dark-mode`，因此也支持 Follow system；主题切换过渡为 300ms，并继承原有减少动画与打印规则。 |
+| `DESIGN_REVIEW.md` | 记录本次选图规则、改动与验证范围。 |
+
+研究和学术卡片的选图优先级更新为：显式 `card_image` → `header.teaser` → 摘要浅色图（`img-light`）/普通图片 → 原有文章大图、数据映射与默认图。深色模式使用摘要的 `img-dark`；只有一张图片时两种主题共用该图，摘要没有图片时继续使用原有回退规则。显式指定封面时仍尊重该设置，不再自动叠加摘要的深色背景。本节取代前文研究/学术卡片固定使用数学几何图的说明。
+
+本次没有修改文章、摘要或图片文件，没有添加 JavaScript、插件或新的图片素材；个人博客沿用原有封面选择方式。未运行任何 Git 命令，也没有停止或重启用户的 4000 端口服务。
+
+验证：本地 Jekyll 服务已自动重新生成页面和样式。实际请求 `localhost:4000`，确认 4 张 Research 卡片与 2 张 Academic 卡片的背景均与各自摘要的浅/深色图片一致，12 个图片地址全部返回 200。个人博客的 7 张卡片经对照保持原有图片、摘要图片及链接，全部 20 篇文章源文件的 SHA-256 保持不变。
+
+完整样式入口通过 Dart Sass 编译；实际提供的 CSS 包含正确的深浅色图片显示规则及原有悬停、键盘聚焦和减少动画规则。使用 Liquid 4.0.4 检查了成对图片、单张图片、仅深色图、无图回退、显式封面/teaser 优先级、其他分类不受影响、多类名/属性换序和连续渲染不串图，均通过。
+
+首次验证时，浏览器工具未能取得 Edge 窗口控制（等待超时），当时的验证范围为本地生成页面、图片请求、样式编译和模板行为。后续桌面浏览器验证见下方；本次未检查手机布局。
+
+### 同日补充：Edge 桌面浏览器验证
+
+用户恢复浏览器访问后，通过 computer-use 技能恢复原有 Edge 网站窗口，在 1920×1080 桌面窗口中检查 `localhost:4000/research-tags/` 与 `/academic-tags/`。
+
+- Research：检查 nonparametric-regression 的浅/深色悬停背景和静止状态，背景与摘要的星形集合/回归示意图一致；另查看 robust-minimax-testing-i 的深色背景。移出卡片后恢复纯色表面，标题与作者文字清楚可读。
+- Academic：检查 Minimax Framework 卡片的浅/深色悬停和静止状态，背景正确使用摘要的集合交叠图；检查 Martingale 卡片的深色悬停，背景为对应的两条随机游走曲线。
+- 键盘：使用 Tab 聚焦 exponential-regression 卡片标题，确认可见焦点框和背景图片同时显示；将指针移出卡片后，键盘聚焦仍能保持背景显示。
+- 页面主题菜单的 Light、Dark 均可正常切换，原摘要配图和悬停背景一起更新；检查后恢复进入验证时的 Follow system 偏好。
+
+上述桌面抽查未发现错图或文字可读性问题，无需进一步修改模板或样式。本次只补充验证记录，未运行 Git 命令，未停止或重启本地服务。未进行逐帧动画采样、系统主题自动变更模拟或手机布局测试。
+
+## 后续改动：Research 卡片资源快捷栏
+
+在研究卡片的摘要下方增加资源按钮，使用细分隔线、小型圆角按钮和内联 SVG 图标，沿用现有深浅色变量。`Paper` 使用稍有区分的柔和背景；鼠标悬停与键盘聚焦具有对应状态。按钮在窄屏自动换行，手机点击区域最小高度为 44px。现有卡片的摘要配图、背景淡入、缩放和主题切换继续保留。
+
+当前 4 篇研究各显示 `Paper`、`arXiv`、`BibTeX`；robust-minimax-testing-i 另外显示 `Code (Python)` 和 `Code (R)`，共 14 个入口。`Paper` 指向文章中已有的本地最新版 PDF，论文和代码链接在新标签页打开；`BibTeX` 下载对应的本地 `.bib` 文件，无需依赖外部引用导出接口。目前没有明确归属于单篇研究的幻灯片，因此没有添加 `Slides` 入口。
+
+| 文件 | 改动 |
+| --- | --- |
+| `_data/research-resources.yml`（新增） | 按文章 slug 集中管理资源列表，每项包含 `label`、`url`、`icon`、`description`，下载项另有 `download: true`。PDF、arXiv 和代码地址沿用原研究文章已有链接。 |
+| `_includes/research-resources.html`（新增） | 独立资源栏组件，只对 Research 分类且有配置的文章输出；支持文章 front matter 中的 `research_resources` 覆盖集中配置。链接带有包含论文标题的读屏名称和资源说明，普通链接设置 `noopener noreferrer`。 |
+| `_includes/archive-single.html` | 在原有摘要后调用资源栏组件。 |
+| `_sass/minimal-mistakes/_modern.scss` | 增加资源按钮、深浅色、悬停、键盘焦点和窄屏换行样式；资源栏的层级高于标题原有的整卡链接，保证按钮可独立点击。 |
+| `assets/bibtex/`（新增） | 4 份对应 arXiv 编号的 BibTeX 文件，整理当前题名、作者、2026 年版本、arXiv 编号及链接。robust-minimax-testing-i 的引用键和年份沿用作者 Python 仓库已有引用示例。 |
+| `DESIGN_REVIEW.md` | 记录资源选择、配置方式和验证结果。 |
+
+后续维护只需修改对应 slug 的资源列表。有确切幻灯片时可添加 `label: Slides`、`icon: slides` 和实际 URL；没有资源配置的卡片不显示资源栏。Academic、Personal 卡片和所有研究正文保持原样，无新增 JavaScript、插件或第三方图标依赖。
+
+引用信息与项目归属核对依据：[robust-minimax-testing-i](https://arxiv.org/abs/2308.13036)、[robust-minimax-testing-ii](https://arxiv.org/abs/2605.11238)、[exponential-regression](https://arxiv.org/abs/2503.10794)、[nonparametric-regression](https://arxiv.org/abs/2611.17744)、[Python 仓库](https://github.com/TomLee0122/Mean_ConTest)、[R 仓库](https://github.com/TomLee0122/Mean_ConTest_R)。
+
+验证：
+
+- 4000 端口服务已自动构建并提供新组件。实际核对 4 张研究卡片的 14 个入口，8 个本地 PDF/BibTeX 地址均返回 200，PDF 文件头与 BibTeX 编号、括号配对正确，下载链接带有 `download` 属性。Academic 的 2 张卡片、Personal 的 7 张卡片按图片与链接逐项对照未变化，全部 20 篇文章源文件的 SHA-256 保持不变。完整样式通过 Dart Sass 编译。
+- 使用 computer-use 技能在 Edge 1920×1080 桌面窗口查看深浅色静止/悬停效果与完整五按钮行，Tab 可聚焦资源按钮且焦点框清楚可见。实际点击 `Paper` 打开对应的 50 页 PDF，点击 `Code (R)` 打开正确的公开仓库，均没有误触文章详情页；随后关闭这两个测试标签页。
+- 使用 Edge Responsive 模式检查 390×844 与 320×844 视口，五按钮行分别自动换成两行、三行，文字和点击区域完整，没有观察到新增横向溢出。这是浏览器模拟检查，未测试实体手机；BibTeX 的实际保存操作未触发，以下载属性和 HTTP 内容核对。
+- 检查后恢复原先的 Follow system 主题、模拟器原尺寸及桌面窗口，关闭临时开发者工具，保留 Research 预览页面。
+
+所有改动留在本地，未运行任何 Git 命令，未停止或重启用户的本地服务。
