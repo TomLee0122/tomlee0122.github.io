@@ -1,0 +1,28 @@
+<dialog id="site-search" class="site-search" aria-labelledby="site-search-title" aria-describedby="site-search-help" data-pagefind-url="{{ '/pagefind/pagefind.js' | relative_url }}" data-pagefind-ignore>
+  <div class="site-search__panel">
+    <header class="site-search__header">
+      <h2 id="site-search-title">Search this site</h2>
+      <button type="button" class="site-search__close" data-search-close aria-label="Close search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+      </button>
+    </header>
+    <form class="site-search__form" role="search" aria-label="Search this site" autocomplete="off">
+      <label for="site-search-input" class="site-search__label">Search articles and pages</label>
+      <div class="site-search__input-wrap">
+        <input id="site-search-input" class="site-search__input" type="search" name="q" placeholder="Search in English or Chinese…" enterkeyhint="search" autocapitalize="none" autocomplete="off" spellcheck="false" maxlength="256" aria-describedby="site-search-help" autofocus>
+        <kbd class="site-search__shortcut" aria-hidden="true">Ctrl / ⌘ K</kbd>
+      </div>
+    </form>
+    <div class="site-search__filters" role="group" aria-label="Filter by category">
+      <button type="button" class="site-search__filter" data-search-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="site-search__filter" data-search-filter="Research" aria-pressed="false">Research</button>
+      <button type="button" class="site-search__filter" data-search-filter="Academic" aria-pressed="false">Academic</button>
+      <button type="button" class="site-search__filter" data-search-filter="Personal" aria-pressed="false">Personal</button>
+    </div>
+    <p id="site-search-help" class="site-search__status" data-search-status role="status" aria-live="polite" aria-atomic="true">Type a word or phrase. Use "quotes" for an exact phrase.</p>
+    <ol class="site-search__results" data-search-results aria-label="Search results" aria-busy="false"></ol>
+    <button type="button" class="site-search__more" data-search-more hidden>Show more</button>
+    <button type="button" class="site-search__retry" data-search-retry hidden>Try again</button>
+    <footer class="site-search__footer"><span>↑ ↓ Navigate</span><span>Enter Open</span><span>Esc Close</span></footer>
+  </div>
+</dialog>

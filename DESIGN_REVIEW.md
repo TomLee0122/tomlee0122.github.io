@@ -344,3 +344,61 @@ Research 与 Academic 文章的卡片悬停背景现在直接使用各自摘要�
 - 检查后恢复原先的 Follow system 主题、模拟器原尺寸及桌面窗口，关闭临时开发者工具，保留 Research 预览页面。
 
 所有改动留在本地，未运行任何 Git 命令，未停止或重启用户的本地服务。
+
+
+## 2026-11-29：迁移搜索至 Pagefind
+
+将原有 Lunr 搜索迁移至固定版本 **Pagefind 1.6.0**，保留本地 Jekyll / Minimal Mistakes 架构。搜索在浏览器中运行，静态索引随网站发布；本次未暂存、提交、推送或部署网站。
+
+### 当前行为
+
+- 放大镜与 Ctrl / Command + K 打开原生 dialog 搜索弹窗，支持键盘导航、关闭后恢复焦点、输入法组合态和异步查询竞态处理。
+- 展示命中高亮片段、最多三个章节链接，初始八个结果并可继续加载；Research / Academic / Personal 分类筛选，All 也包含普通单篇页面。
+- 索引完整的单篇正文，排除列表聚合页、目录、作者侧栏、页脚与前后篇导航。当前共有 **21 条记录：Research 4、Academic 3、Personal 13、Pages 1（Short Bio）**。
+- 使用统一的 `forceLanguage: zh` 索引，让同一输入框检索中文词语与英文关键词。保留 Pagefind 的默认前缀匹配；完全无命中时，原生引擎可能回退到较短前缀。双引号可做精确词语 / 短语查询，界面已添加提示。
+- 默认检索网页正文；不自动提取论文 PDF 内容，也不提供跨语言翻译或数学公式语义匹配。
+
+### 文件与构建
+
+| 文件 | 用途 |
+| --- | --- |
+| `_includes/site-search.html`、`assets/js/site-search.js` | 弹窗、分类筛选、按需加载 Pagefind、查询与章节结果 |
+| `_sass/minimal-mistakes/_site-search.scss` | 深浅色、键盘焦点和手机布局 |
+| `_includes/search-metadata.html`、`_layouts/single.html` | 索引正文范围、标题与分类元数据 |
+| `_plugins/pagefind_search.rb`、`scripts/build-search.mjs` | 在 Jekyll `post_write` 后生成搜索索引，失败会让构建明确失败 |
+| `package.json`、`package-lock.json` | 锁定 Pagefind 与平台二进制版本；Node.js 18+；锁文件保留在源码仓库 |
+| `SEARCH.md` | 本地运行、发布步骤、语言与索引范围的维护说明 |
+
+首次运行先 `npm ci`，以后仍可使用 `bundle exec jekyll serve --port 4000`。每次普通构建和监听重建后会自动更新 `_site/pagefind/`。GitHub Pages 的默认安全构建不会运行自定义 Ruby 插件，相关构建后索引步骤已写入 SEARCH.md；本次没有配置或触发线上发布。
+
+清理了整个 `assets/js/lunr/`、原 `_includes/search/`、闲置 search 布局、旧搜索 SCSS 和切换逻辑，以及旧 provider 配置、无用翻译键、vendored 标记和过时 Algolia Travis 文件，共删除12个旧文件。共用 JavaScript 已重新压缩，压缩包不再含旧搜索逻辑；导航宽度计算继续保留共用搜索按钮。
+
+### 本轮验证
+
+- 暂存版本及个人网站实际源目录均成功执行 Jekyll 构建；Pagefind 产出21条记录。构建仅有主题已有的 Sass 弃用警告。
+- 实际运行 Pagefind 生成的 JavaScript 与 WebAssembly：`power`、`ROC`、`likelihood` 均能检索到 Minimax 长文中原先未索引的内容；`期望`、`条件期望`、`初级`、`京都` 查询通过。标题、分类、高亮片段和章节 hash 均核验。
+- 独立小型 HTML fixture 验证 `/journal/` 子路径无双前缀、未标记页面不入索引，以及删除文章后重建不再返回已删除记录。测试未向正式 `_posts` 写入样例。
+- Edge 实际检查浅色 / 深色弹窗、分类筛选、中英文查询、Ctrl+K、非空输入 Escape 关闭；点击 ROC Curve 搜索结果，实际进入 `/academic-tags/minimax-framework.html#roc-curve` 并定位到对应章节。
+- 在首页用 Edge Responsive 模式抽查320px与390px宽度的深色弹窗及中文结果，按钮、输入框和片段均在视口内。此为浏览器模拟，未测试实体手机。
+- 实际4000端口确认新脚本和搜索包返回200，旧 Lunr 脚本返回404；服务日志确认源文件修改后自动重建 Pagefind 索引。
+- 401个原有文章、首页、图片与PDF文件的 SHA-256 与迁移前一致；`git diff --check` 通过。
+
+浏览器工具在恢复设备模拟设置时因无法充分确认当前 URL 而安全停止，随后没有继续浏览器操作。测试窗口可能仍保留开发者工具 / 设备模拟，主题暂留 Dark；可在浏览器中关闭开发者工具，并把主题改回进入测试时的 Follow system。
+
+实际索引查询报告保存在 `.jekyll-cache/visual-review/pagefind/report.json`，另有针对原生前缀回退行为的日志，仅保留在本地缓存，不作为网页发布。
+
+
+## 2026-11-29：补齐 GitHub Pages 的 Pagefind 发布流程
+
+用户将搜索迁移上传至 GitHub Pages 后，本地可用而线上显示通用的搜索不可用提示。本轮实际请求公开站点：首页与 `/assets/js/site-search.js` 返回200，`/pagefind/pagefind.js`、`/pagefind/pagefind-entry.json` 均返回404。公开 Actions 记录显示最新发布仍使用 `dynamic/pages/pages-build-deployment` 默认流程（run 46306251363）。
+
+原因是默认 Pages Jekyll 安全构建不运行 `_plugins/pagefind_search.rb`，不会生成本地 `post_write` 钩子负责的索引；本地 `_site/` 又未提交。上一轮迁移只在说明中记录了部署条件，没有补齐自动发布流程，本轮完成这一遗漏。
+
+- 新增 `.github/workflows/pages.yml`：推送到 `main` 或手动触发时，在 Ubuntu 24.04 上安装 Node24 / Ruby3.3 和开发依赖，执行普通生产模式 Jekyll 构建（自动生成 Pagefind），检查索引，再上传完整 `_site/` 并使用官方 Pages action 发布。
+- 新增 `scripts/verify-search.mjs`、`npm run search:verify`：发布前检查 JS入口、worker、manifest、WebAssembly、元信息、索引 / 片段 / 分类数据非空及主页搜索地址；拒绝零文档或缺少搜索包的产物，避免页面构建成功但搜索资源缺失时继续发布。
+- `Gemfile.lock` 增加 `x86_64-linux` 与现有 ffi、google-protobuf、sass-embedded 版本对应的 Linux 变体，其他依赖版本不变，支持 Ubuntu 的冻结安装。
+- `SEARCH.md` 补充仓库 Settings → Pages → Source 选择 GitHub Actions、推送工作流及线上资源检查步骤。
+
+验证：工作流 YAML 和 build/deploy 依赖解析通过；所有官方 Actions 精确版本及其输入输出经官方仓库核对。现有完整21文档索引通过新检查，缺少搜索包、零文档、缺少分类分片的测试产物分别被正确拒绝。使用实际个人站源代码在干净临时输出目录执行 `JEKYLL_ENV=production` 的 Jekyll / Pagefind 构建，成功生成21文档，并通过发布前检查；仅有已有的 Sass 弃用警告。没有在 GitHub runner 上运行工作流，也没有更改远程 Pages Source。
+
+本轮只修改本地构建配置与文档，未提交、推送、触发线上发布或修改网站内容。用户仍需提交并推送这些改动，并将远程 Pages Source 改为 GitHub Actions，之后新工作流才会在 GitHub 生效。

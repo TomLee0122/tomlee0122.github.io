@@ -19,13 +19,14 @@
   },
   "homepage": "https://mmistakes.github.io/minimal-mistakes/",
   "engines": {
-    "node": ">= 0.10.0"
+    "node": ">= 18"
   },
   "devDependencies": {
     "gulp": "^5.0.0",
     "gulp-concat": "^2.6.1",
     "gulp-uglify": "^3.0.2",
     "gulp-uglify-es": "^3.0.0",
+    "pagefind": "1.6.0",
     "uglify-js": "^3.17.4"
   },
   "dependencies": {
@@ -33,6 +34,10 @@
     "minimal-mistakes": "^0.0.1-security"
   },
   "scripts": {
-    "build:js": "gulp build:js"
+    "build:js": "bundle exec rake js",
+    "search:index": "node scripts/build-search.mjs _site",
+    "build": "bundle exec jekyll build",
+    "serve": "bundle exec jekyll serve",
+    "search:verify": "node scripts/verify-search.mjs _site"
   }
 }

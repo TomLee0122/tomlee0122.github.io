@@ -68,18 +68,7 @@ atom_feed:
   path                   : # blank (default) uses feed.xml
   hide                   : true # true, false (default)
 search                   : true # true, false (default)
-search_full_content      : # true, false (default)
-search_provider          : lunr # lunr (default), algolia, google
-lunr:
-  search_within_pages    : true # true, false (default)
-algolia:
-  application_id         : # YOUR_APPLICATION_ID
-  index_name             : # YOUR_INDEX_NAME
-  search_only_api_key    : # YOUR_SEARCH_ONLY_API_KEY
-  powered_by             : # true (default), false
-google:
-  search_engine_id       : # YOUR_SEARCH_ENGINE_ID
-  instant_search         : # false (default), true
+# Pagefind indexes rendered article content after every Jekyll build.
 # SEO Related
 google_site_verification :
 bing_site_verification   :
@@ -188,6 +177,8 @@ exclude:
   - node_modules
   - package.json
   - package-lock.json
+  - scripts
+  - SEARCH.md
   - Rakefile
   - README
   - tmp
@@ -196,6 +187,7 @@ exclude:
 keep_files:
   - .git
   - .svn
+  - pagefind
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 

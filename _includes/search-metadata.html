@@ -1,0 +1,9 @@
+{%- assign search_category = "Pages" -%}
+{%- if page.url contains "/research-tags/" -%}
+  {%- assign search_category = "Research" -%}
+{%- elsif page.url contains "/academic-tags/" -%}
+  {%- assign search_category = "Academic" -%}
+{%- elsif page.url contains "/personal-tags/" -%}
+  {%- assign search_category = "Personal" -%}
+{%- endif -%}
+<span hidden data-pagefind-meta="title" data-pagefind-filter="category:{{ search_category }}" data-pagefind-ignore="index">{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}</span>
