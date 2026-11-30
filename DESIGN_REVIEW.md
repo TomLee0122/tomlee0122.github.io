@@ -402,3 +402,34 @@ Research 与 Academic 文章的卡片悬停背景现在直接使用各自摘要�
 验证：工作流 YAML 和 build/deploy 依赖解析通过；所有官方 Actions 精确版本及其输入输出经官方仓库核对。现有完整21文档索引通过新检查，缺少搜索包、零文档、缺少分类分片的测试产物分别被正确拒绝。使用实际个人站源代码在干净临时输出目录执行 `JEKYLL_ENV=production` 的 Jekyll / Pagefind 构建，成功生成21文档，并通过发布前检查；仅有已有的 Sass 弃用警告。没有在 GitHub runner 上运行工作流，也没有更改远程 Pages Source。
 
 本轮只修改本地构建配置与文档，未提交、推送、触发线上发布或修改网站内容。用户仍需提交并推送这些改动，并将远程 Pages Source 改为 GitHub Actions，之后新工作流才会在 GitHub 生效。
+
+## 2026-11-29：替换全站文本拖选配色
+
+旧黑底来自 `_sass/minimal-mistakes/_reset.scss` 原第 35、40 行：`::-moz-selection` 和 `::selection` 两段全局规则，均指定 `color: #fff`、`background: #000`。
+
+| 文件 | 改动 |
+| --- | --- |
+| `_sass/minimal-mistakes/_reset.scss` | 删除旧的两段白字黑底规则及对应注释，不以覆盖规则保留旧设置。 |
+| `_sass/minimal-mistakes/_modern.scss` | 添加 `--site-selection-bg`、`--site-selection-ink` 两个主题变量，并在 `body.dark-mode` 中设置深色值；用新的全局 `::selection` 和独立的 Firefox `::-moz-selection` 规则应用配色，选中时清除文字阴影。 |
+| `DESIGN_REVIEW.md` | 记录原设置位置、配色、清理方式和验证范围。 |
+
+配色沿用网站低饱和的青绿与灰色体系，使用不透明背景以避免受卡片照片或其他表面颜色影响：
+
+| 当前主题 | 选区背景 | 选中文字 | 计算文字对比度 |
+| --- | --- | --- | --- |
+| 浅色 | 雾青 `#d2e3de` | 深墨绿 `#183b33` | 9.22:1 |
+| 深色 | 灰青 `#3b6259` | 浅灰白 `#edf6f1` | 6.19:1 |
+
+Follow system 继续使用当前生效主题的选区颜色；没有新增 JavaScript、动画或依赖，也没有修改 Pagefind 的命中词 `mark` 样式。后续修改拖选颜色只需编辑这两个变量。
+
+验证：
+
+- Jekyll 构建通过，Pagefind 仍生成 21 条记录，`npm run search:verify` 通过。实际请求 4000 端口的 CSS，只包含新的两段选区规则，旧的黑底设置已从源码及生成样式中移除。
+- 使用 computer-use 技能检查现有 Edge 本地首页窗口：鼠标实际拖选包含普通正文与链接的多行文本，深色显示灰青底浅字；切换到 Light 后，同一段选区正确更新为雾青底深字。
+- 打开现有 Pagefind 搜索弹窗，输入并拖选中文“期望”，确认搜索框选区可读，搜索返回 2 个结果，命中词高亮仍保持原来的样式；随后清空测试词并关闭弹窗。
+- 检查后恢复进入时的 Follow system 偏好，保留原首页和窗口，不更改浏览器设置、不打开开发者工具、不停止或重启 4000 服务。
+- 全部 27 个文章、页面及首页内容文件的 SHA-256 与改动前一致。本次未运行任何 Git 命令。
+
+本轮实际视觉检查为 Windows Edge 桌面窗口；Firefox 兼容规则已编译但未在 Firefox 中运行检查，未测试实体手机。浏览器连接宿主不可用时，改用 computer-use 读取并操作已有 Edge 窗口，未另开个人资料或使用旧的浏览器状态。
+
+本地构建与样式检查记录：`.jekyll-cache/visual-review/text-selection/build.log`、`report.json`。

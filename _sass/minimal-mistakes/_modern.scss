@@ -8,6 +8,8 @@
   --site-accent: #276957;
   --site-border: #dfe7e2;
   --site-soft: #edf3ef;
+  --site-selection-bg: #d2e3de;
+  --site-selection-ink: #183b33;
   --site-shadow: 0 4px 18px rgba(31, 57, 44, 0.045);
   --footer-starmap: #{url('/assets/images/Textures/footer-starmap-light.svg')};
   --card-overlay: linear-gradient(110deg, rgba(255, 255, 255, 0.97) 10%, rgba(255, 255, 255, 0.88) 50%, rgba(255, 255, 255, 0.68) 100%);
@@ -34,11 +36,26 @@ body.dark-mode {
   --site-accent: #90d2bc;
   --site-border: #34473b;
   --site-soft: #25382d;
+  --site-selection-bg: #3b6259;
+  --site-selection-ink: #edf6f1;
   --site-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
   --footer-starmap: #{url('/assets/images/Textures/footer-starmap-dark.svg')};
   --card-overlay: linear-gradient(110deg, rgba(28, 40, 34, 0.97) 10%, rgba(28, 40, 34, 0.89) 50%, rgba(28, 40, 34, 0.76) 100%);
   background: var(--site-bg);
   color: var(--site-ink);
+}
+
+/* Keep text selection readable across headings, links, code and active themes. */
+::selection {
+  color: var(--site-selection-ink);
+  background-color: var(--site-selection-bg);
+  text-shadow: none;
+}
+
+::-moz-selection {
+  color: var(--site-selection-ink);
+  background-color: var(--site-selection-bg);
+  text-shadow: none;
 }
 
 /* Retain the existing ChineseFont alias for custom callouts, with sans-serif locals. */
