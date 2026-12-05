@@ -25,6 +25,9 @@
     {% if taxonomy[1].size == i %}
       <section id="{{ taxonomy[0] | slugify }}" class="taxonomy__section">
         <h2 class="archive__subtitle">{{ taxonomy[0] }}</h2>
+        {% if include.travel_map and taxonomy[0] == 'Travel' %}
+          {% include travel-map.html %}
+        {% endif %}
         <div class="entries-{{ entries_layout }}">
           {% for post in taxonomy.last %}
             {% include archive-single.html type=entries_layout %}

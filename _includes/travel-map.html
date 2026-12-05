@@ -1,0 +1,74 @@
+{% assign atlas = site.data['travel-map'] %}
+{% assign atlas_city_count = 0 %}
+{% for country in atlas.countries %}{% assign atlas_city_count = atlas_city_count | plus: country.cities.size %}{% endfor %}
+<section class="travel-map" aria-labelledby="travel-map-title" data-travel-map
+  data-map-library="{{ '/assets/vendor/maplibre-gl/6.20.0/maplibre-gl.mjs' | relative_url }}"
+  data-map-worker="{{ '/assets/vendor/maplibre-gl/6.20.0/maplibre-gl-worker.mjs' | relative_url }}"
+  data-map-css="{{ '/assets/vendor/maplibre-gl/6.20.0/maplibre-gl.css' | relative_url }}"
+  data-map-countries="{{ '/assets/maps/travel-countries.geojson' | relative_url }}">
+  <header class="travel-map__header">
+    <div>
+      <p class="travel-map__eyebrow">Travel journals</p>
+      <h3 id="travel-map-title">Places I’ve been</h3>
+      <p class="travel-map__intro">A growing map of the places in my travel journals.</p>
+    </div>
+    <dl class="travel-map__stats">
+      <div><dt>Countries</dt><dd>{{ atlas.countries.size }}</dd></div>
+      <div><dt>Cities &amp; towns</dt><dd>{{ atlas_city_count }}</dd></div>
+    </dl>
+  </header>
+  <div class="travel-map__filters" role="group" aria-label="Filter travel places by country">
+    <button type="button" data-travel-filter="all" aria-pressed="true" disabled>All places</button>
+    {% for country in atlas.countries %}
+      <button type="button" data-travel-filter="{{ country.code | escape }}" aria-pressed="false" disabled>{{ country.name | escape }} <span>{{ country.cities.size }}</span></button>
+    {% endfor %}
+  </div>
+  <div class="travel-map__canvas" aria-busy="false">
+    <svg class="travel-map__world" viewBox="0 0 1000 520" aria-hidden="true" focusable="false">
+      <style>{% for country in atlas.countries %}.travel-map__world [data-country-code="{{ country.code }}"] { fill: var(--travel-visited); }{% endfor %}</style>
+      <g class="travel-map__land">{% include travel-world.svg %}</g>
+      <g class="travel-map__pins" data-travel-pins></g>
+    </svg>
+    <div class="travel-map__interactive" data-travel-interactive role="region" aria-label="Interactive travel map" aria-describedby="travel-map-help" hidden></div>
+    <div class="travel-map__controls" role="group" aria-label="Map view" hidden>
+      <button type="button" data-travel-zoom="in" aria-label="Zoom in" title="Zoom in">+</button>
+      <button type="button" data-travel-zoom="out" aria-label="Zoom out" title="Zoom out">−</button>
+      <button type="button" data-travel-reset aria-label="Show all places" title="World view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></button>
+    </div>
+    <span class="travel-map__legend"><i aria-hidden="true"></i>Visited places <span aria-hidden="true">·</span> Nearby pins are grouped</span>
+  </div>
+  <div class="travel-map__help">
+    <p id="travel-map-help" data-travel-status role="status">A local overview. Explore the detailed map as you scroll here.</p>
+    <button type="button" data-travel-retry hidden>Retry map</button>
+  </div>
+  <div class="travel-map__selection" aria-live="polite" aria-atomic="true">
+    <div><p class="travel-map__eyebrow" data-travel-selection-country>Explore the map</p><h4 data-travel-selection-name>Choose a country or a city</h4></div>
+    <div class="travel-map__selected-stories" data-travel-selected-stories><p>Find the travel journal behind each place.</p></div>
+  </div>
+  <details class="travel-map__places">
+    <summary>Browse {{ atlas_city_count }} cities &amp; towns</summary>
+    <div class="travel-map__place-grid">
+      {% for country in atlas.countries %}
+        <section class="travel-map__place-group" data-country-group="{{ country.code | escape }}" data-country-name="{{ country.name | escape }}" aria-label="{{ country.name | escape }} travel places">
+          <h4>{{ country.name | escape }}</h4>
+          <div class="travel-map__city-list">
+            {% for city in country.cities %}
+              <button type="button" data-travel-city="{{ city.id | escape }}" data-country="{{ country.code | escape }}" data-lat="{{ city.lat }}" data-lon="{{ city.lon }}" data-trip="{{ city.trip | escape }}" aria-pressed="false" disabled>{{ city.name | escape }}</button>
+            {% endfor %}
+          </div>
+          <div class="travel-map__journals">
+            {% for trip in country.trips %}
+              <div class="travel-map__story" data-travel-story="{{ trip.id | escape }}">
+                <span>{{ trip.label | escape }}</span>{% if trip.status == 'in-progress' %}<small>In progress</small>{% endif %}
+                <a href="{{ trip.url | relative_url | escape }}" aria-label="{{ trip.label | escape }} — Chinese journal">中文</a>
+                <a href="{{ trip.url_en | relative_url | escape }}" aria-label="{{ trip.label | escape }} — English journal">EN</a>
+              </div>
+            {% endfor %}
+          </div>
+        </section>
+      {% endfor %}
+    </div>
+  </details>
+  <p class="travel-map__credit">MapLibre · OpenFreeMap / OpenMapTiles / OpenStreetMap. Local overview: Natural Earth. <a href="{{ '/assets/maps/NOTICE.txt' | relative_url }}">Map credits</a></p>
+  <noscript><p class="travel-map__fallback">Open the place list above to browse the destinations and their journals.</p></noscript>
+</section>

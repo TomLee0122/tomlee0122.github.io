@@ -1,0 +1,109 @@
+Travel map engine, geography and projection
+==========================================
+
+The enhanced map uses a locally hosted MapLibre GL JS engine, local travel
+destinations and a local visited-country GeoJSON overlay. Its detailed basemap,
+place labels, fonts and sprites are downloaded from OpenFreeMap while viewing
+the map. No API key, account or geolocation permission is needed.
+
+Without JavaScript, network access or WebGL2 support, _includes/travel-world.svg
+provides a fully local illustrative overview. The native place list and journal
+links remain available. The overview is not a navigation map.
+
+Interactive engine
+------------------
+MapLibre GL JS 6.20.0, BSD 3-Clause (with additional bundled notices):
+https://github.com/maplibre/maplibre-gl-js/tree/v6.20.0
+https://registry.npmjs.org/maplibre-gl/-/maplibre-gl-6.20.0.tgz
+Files are distributed unchanged in assets/vendor/maplibre-gl/6.20.0/:
+maplibre-gl.mjs, maplibre-gl-worker.mjs, maplibre-gl.css and LICENSE.txt.
+See that LICENSE.txt for the full engine license and bundled notices.
+The library and CSS load only when the Travel map approaches the viewport.
+
+Basemap
+-------
+OpenFreeMap public instance, using Positron (light) and Dark (dark) styles:
+https://tiles.openfreemap.org/styles/positron
+https://tiles.openfreemap.org/styles/dark
+https://openfreemap.org/quick_start/
+https://openfreemap.org/tos/
+
+OpenFreeMap / (c) OpenMapTiles / Data from OpenStreetMap contributors.
+https://openfreemap.org/
+https://openmaptiles.org/
+https://www.openstreetmap.org/copyright
+Required attribution is read from the basemap source and displayed by MapLibre's
+AttributionControl. Do not remove it. Surface/label colors are adjusted in the
+site's travel-map.js without removing upstream labels or license attribution.
+The public basemap depends on network availability and offers no SLA. The local
+SVG and journal list are retained as a fallback; tiles are not bulk-downloaded
+or bundled in this repository.
+
+Geography
+---------
+Made with Natural Earth. The 1:110m Admin 0 Countries dataset is public domain.
+Version: 5.1.2
+Source:
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_admin_0_countries.geojson
+Terms:
+https://www.naturalearthdata.com/about/terms-of-use/
+Source SHA-256:
+6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f
+
+The generated fragment contains 176 countries/territories; Antarctica is omitted
+for this travel overview. Codes use ISO_A3 where available and Natural Earth's
+ADM0_A3 fallback otherwise. The visited-country keys USA, JPN, GTM and THA are
+present. Paths are rounded to 0.1 SVG units, with consecutive duplicate points
+removed; country shapes are not otherwise simplified.
+
+assets/maps/travel-countries.geojson contains only countries in
+_data/travel-map.json, with properties code/name and coordinates rounded to four
+decimal places. This coarse overlay appears only at low zoom levels and fades
+away by zoom 6; the detailed coastlines and labels come from the vector basemap.
+
+Projection
+----------
+Natural Earth I forward projection, following d3-geo 3.1.1:
+https://github.com/d3/d3-geo/blob/v3.1.1/src/projection/naturalEarth1.js
+https://github.com/d3/d3-geo/blob/v3.1.1/LICENSE
+
+Convert longitude and latitude from degrees to radians (lambda and phi).
+Let phi2 = phi * phi, phi4 = phi2 * phi2.
+  x = lambda * (0.8707 - 0.131979 * phi2
+      + phi4 * (-0.013791 + phi4 * (0.003971 * phi2 - 0.001529 * phi4)))
+  y = phi * (1.007226 + phi2 * (0.015085
+      + phi4 * (-0.044475 + 0.028874 * phi2 - 0.005916 * phi4)))
+SVG x = 500 + 174 * x; SVG y = 260 - 174 * y.
+The component uses viewBox="0 0 1000 520".
+
+The forward-projection formula is adapted under the d3-geo ISC license:
+
+Copyright 2010-2024 Mike Bostock
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+
+Maintenance
+-----------
+Regenerate with Python 3 (standard library only):
+  python scripts/build-travel-geography.py --fetch
+
+The first maintenance run downloads the pinned source into ignored
+.jekyll-cache/travel-geography/. For later offline regeneration, omit --fetch.
+Generated source data and diagnostic previews remain in that ignored cache.
+The regular Jekyll build includes the existing SVG fragment and GeoJSON; it does
+not execute this generator or require Python/network access.
+
+Keep the projection constants in assets/js/travel-map.js and the generator in
+sync. Country/city visit data are maintained separately by the map component;
+adding cities does not require regenerating the geometry. After adding countries,
+regenerate travel-countries.geojson with the same script (offline cache works).

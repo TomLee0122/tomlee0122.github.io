@@ -1,0 +1,55 @@
+{
+  "countries": [
+    {
+      "code": "USA", "name": "United States",
+      "cities": [
+        { "id": "chicago", "name": "Chicago", "lat": 41.878, "lon": -87.630, "trip": "chicago-river" },
+        { "id": "anchorage", "name": "Anchorage", "lat": 61.218, "lon": -149.900, "trip": "alaska" },
+        { "id": "fairbanks", "name": "Fairbanks", "lat": 64.838, "lon": -147.716, "trip": "alaska" },
+        { "id": "seattle", "name": "Seattle", "lat": 47.606, "lon": -122.332, "trip": "seattle" }
+      ],
+      "trips": [
+        { "id": "chicago-river", "label": "Chicago River Tour", "url": "/personal-tags/chicago-river-tour", "url_en": "/personal-tags/chicago-river-tour_EN" },
+        { "id": "alaska", "label": "Alaska", "url": "/personal-tags/Alaska-Tour-Plan", "url_en": "/personal-tags/Alaska-Tour-Plan_EN" },
+        { "id": "seattle", "label": "Seattle", "status": "in-progress", "url": "/personal-tags/seattle-tour", "url_en": "/personal-tags/seattle-tour_EN" }
+      ]
+    },
+    {
+      "code": "JPN", "name": "Japan",
+      "cities": [
+        { "id": "tokyo", "name": "Tokyo", "lat": 35.676, "lon": 139.650, "trip": "japan" },
+        { "id": "kyoto", "name": "Kyoto", "lat": 35.012, "lon": 135.768, "trip": "japan" },
+        { "id": "nara", "name": "Nara", "lat": 34.685, "lon": 135.805, "trip": "japan" },
+        { "id": "osaka", "name": "Osaka", "lat": 34.694, "lon": 135.502, "trip": "japan" }
+      ],
+      "trips": [
+        { "id": "japan", "label": "Japan", "url": "/personal-tags/Japan-Tour-Plan", "url_en": "/personal-tags/Japan-Tour-Plan_EN/" }
+      ]
+    },
+    {
+      "code": "GTM", "name": "Guatemala",
+      "cities": [
+        { "id": "guatemala-city", "name": "Guatemala City", "lat": 14.635, "lon": -90.507, "trip": "guatemala" },
+        { "id": "san-pedro", "name": "San Pedro La Laguna", "lat": 14.693, "lon": -91.272, "trip": "guatemala" },
+        { "id": "san-juan", "name": "San Juan La Laguna", "lat": 14.694, "lon": -91.286, "trip": "guatemala" },
+        { "id": "san-marcos", "name": "San Marcos La Laguna", "lat": 14.725, "lon": -91.259, "trip": "guatemala" },
+        { "id": "panajachel", "name": "Panajachel", "lat": 14.741, "lon": -91.156, "trip": "guatemala" },
+        { "id": "santiago", "name": "Santiago Atitlán", "lat": 14.638, "lon": -91.229, "trip": "guatemala" },
+        { "id": "antigua", "name": "Antigua", "lat": 14.559, "lon": -90.730, "trip": "guatemala" }
+      ],
+      "trips": [
+        { "id": "guatemala", "label": "Guatemala", "url": "/personal-tags/guatemala-tour", "url_en": "/personal-tags/guatemala-tour_EN" }
+      ]
+    },
+    {
+      "code": "THA", "name": "Thailand",
+      "cities": [
+        { "id": "bangkok", "name": "Bangkok", "lat": 13.756, "lon": 100.502, "trip": "thailand" },
+        { "id": "ayutthaya", "name": "Ayutthaya", "lat": 14.352, "lon": 100.577, "trip": "thailand" }
+      ],
+      "trips": [
+        { "id": "thailand", "label": "Thailand", "status": "in-progress", "url": "/personal-tags/thailand-tour", "url_en": "/personal-tags/thailand-tour_EN" }
+      ]
+    }
+  ]
+}

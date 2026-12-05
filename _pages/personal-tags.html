@@ -3,6 +3,7 @@ title: "Blogs (Personal)"
 permalink: /personal-tags/
 layout: archive
 author_profile: true
+travel_map: true
 ---
 
 {% assign target_category = "Life" %}
@@ -25,4 +26,4 @@ author_profile: true
   {% endif %}
 {% endfor %}
 
-{% include posts-taxonomy.html taxonomies=filtered_taxonomies %}
+{% include posts-taxonomy.html taxonomies=filtered_taxonomies travel_map=page.travel_map %}

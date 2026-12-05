@@ -433,3 +433,146 @@ Follow system 继续使用当前生效主题的选区颜色；没有新增 JavaS
 本轮实际视觉检查为 Windows Edge 桌面窗口；Firefox 兼容规则已编译但未在 Firefox 中运行检查，未测试实体手机。浏览器连接宿主不可用时，改用 computer-use 读取并操作已有 Edge 窗口，未另开个人资料或使用旧的浏览器状态。
 
 本地构建与样式检查记录：`.jekyll-cache/visual-review/text-selection/build.log`、`report.json`。
+
+## 2026-12-03：Personal / Travel 旅行地图
+
+在 `/personal-tags/#travel` 的 Travel 标题下、游记卡片列表之前，加入现代简约的本地旅行地图。沿用网站的青绿、灰白、深灰绿色变量，包含圆角面板、国家/城市统计、国家筛选、聚合标记、城市列表和中英文游记入口；跟随 Light、Dark、Follow system 的当前有效配色。仅在 Personal 的 Travel 标签中显示，Research、Academic 和其他标签不加载地图脚本。
+
+### 初始地点与游记
+
+根据已有文章初始化 **4 个国家、17 座城市／小镇、6 篇旅行记录**；按用户补充要求，也纳入未完成的游记。
+
+| 国家 | 城市／小镇 |
+| --- | --- |
+| United States | Chicago、Anchorage、Fairbanks、Seattle |
+| Japan | Tokyo、Kyoto、Nara、Osaka |
+| Guatemala | Guatemala City、San Pedro La Laguna、San Juan La Laguna、San Marcos La Laguna、Panajachel、Santiago Atitlán、Antigua |
+| Thailand | Bangkok、Ayutthaya |
+
+旅行记录为 Chicago River Tour、Alaska、Seattle、Japan、Guatemala、Thailand，提供各自的中文和英文文章链接。Seattle、Thailand 的入口标记为 **In progress**。地点基于目前游记内容，不暗示已覆盖完整旅行史；坐标是用于概览的近似城市中心，不是个人轨迹或道路导航数据。
+
+### 交互与无脚本内容
+
+- 世界视图填色标记这些国家；相邻城市聚合为数字圆点。点击国家筛选或已访问国家的轮廓，可以聚焦相关地点；点击聚合点继续展开，点击城市或城市按钮查看对应游记。
+- 提供放大、缩小和世界视图重置。放大后显示城市名称，进行近似的标签避让和边缘检查；阿蒂特兰湖周边等密集地点也可通过完整城市列表独立选择。
+- 国家和城市按钮使用原生按钮，带有选中状态和可见键盘焦点；中英文链接与城市列表提供等价入口。SVG 图形本身对读屏隐藏，避免图形的互动节点与完整原生控件重复朗读。
+- 不截获滚轮，不接管手机页面纵向滚动，不请求定位权限。未添加拖拽平移或道路底图；通过国家、城市选择及重置进行视图导航。
+- 无 JavaScript 时，仍显示国家填色、统计、可展开的地点清单和 12 个中英文游记链接。地图交互按钮等待脚本初始化后启用。
+
+### 文件改动
+
+| 文件 | 改动 |
+| --- | --- |
+| `_data/travel-map.json`（新增） | 集中维护国家代码、城市 ID、名称、经纬度、对应旅行记录和两种语言的链接。统计由数据生成，不按中英文文章重复计数。 |
+| `_includes/travel-map.html`（新增） | 地图面板、筛选、SVG 容器、统计、城市清单、游记链接、来源说明与无脚本内容。 |
+| `_includes/travel-world.svg`（新增） | 约 122 KB 的内联世界轮廓，176 个国家／地区路径；不包含南极洲。无需运行时下载地图瓦片。 |
+| `assets/js/travel-map.js`（新增） | 独立原生 JS，实现投影、国家/城市选择、聚合、缩放边界、重置、城市名称与尺寸变化后的标记重算；支持重复载入保护。仅本页加载，无新增运行时框架。 |
+| `_sass/minimal-mistakes/_travel-map.scss`（新增） | 深浅色地图表面、标记、选中状态、标签、面板和控件；窄屏换行、44px 原生按钮区域、减少动画与打印设置。 |
+| `assets/css/main.scss` | 导入独立地图样式。 |
+| `_pages/personal-tags.html` | 用 `travel_map: true` 显式启用本页地图，并传给 taxonomy 组件。 |
+| `_includes/posts-taxonomy.html` | 仅在收到启用参数且当前 taxonomy 为 Travel 时插入地图。 |
+| `_includes/scripts.html` | 根据页面启用参数加载新地图脚本。 |
+| `scripts/build-travel-geography.py`（新增） | 使用 Python 标准库，从固定版本数据生成 SVG。它不参与普通 Jekyll 构建，已在现有 `scripts` 排除范围内。 |
+| `assets/maps/NOTICE.txt`（新增） | Natural Earth 数据来源、公共领域说明、固定版本与哈希、Natural Earth I 投影及 d3 ISC 许可、底图更新方法。 |
+| `DESIGN_REVIEW.md` | 记录全部集成点、初始地点、维护方法和验证限制。 |
+
+### 后续维护
+
+修改 `_data/travel-map.json` 即可添加城市：在对应国家的 `cities` 中增加唯一 `id`、显示名 `name`、十进制度数 `lat`/`lon` 和所属 `trip`；在该国 `trips` 中维护对应的唯一 `id`、标题 `label`、中文 `url`、英文 `url_en`。未完成的游记设置 `status: "in-progress"`。已有国家内增加城市不需要修改 JS 或重新生成世界底图。
+
+增加国家时使用与底图匹配的三字国家代码。所有文章路径由 `relative_url` 处理以兼容子目录部署。普通构建只需现有的 Jekyll / Pagefind 流程，不需要 API Key、Python、地图服务器或新增 npm 运行依赖。
+
+底图采用固定版本 [Natural Earth 1:110m v5.1.2](https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_admin_0_countries.geojson)，使用 [Natural Earth I 投影](https://github.com/d3/d3-geo/blob/v3.1.1/src/projection/naturalEarth1.js)，许可与完整维护步骤见 `assets/maps/NOTICE.txt`。这是一张轻量世界概览地图，放大后的海岸线仍为低分辨率地理轮廓。
+
+### 验证范围
+
+- Jekyll 构建与新 JS 语法检查通过，Pagefind 仍生成 21 条记录，搜索发布前检查通过。
+- 本地 HTTP 确认地图位于 Personal 的 Travel 标题后、原卡片列表前；统计为 4 / 17，6 篇旅行记录的 **12 个中文/英文链接均返回 200**。首页、Research、Academic 不显示地图，也不加载其脚本；本地 JS、样式及来源说明均可访问。
+- 使用隔离在 `.jekyll-cache/travel-map-qa` 的 jsdom 24.1.3 运行 **42 项 DOM 交互检查，全部通过**：17 座城市链接对应、4 个国家筛选、密集点聚合/展开、缩放边界、重置、重复初始化、尺寸变化、无脚本内容、额外城市数据适配、城市名称及 320/390 宽度下的近似标签边界、子路径链接 fixture，无 JS 异常。
+- 用 CLI 将世界浅/深色、日本及危地马拉局部 SVG 静态导出并查看，检查轮廓、配色、标记和标签。这是独立静态 SVG 预览，不是浏览器截图；没有把原始 GeoJSON 或临时 QA 依赖放进发布资源。
+- 遵照本次用户要求，没有启动、连接或控制浏览器/桌面应用。未进行浏览器真实 CSS 布局、原生键盘/触控或实体手机测试；DOM 宽度和子路径检查使用模拟尺寸及 HTML fixture，不冒充浏览器实测。
+
+原有游记正文、图片、文章卡片和搜索代码未修改。未操作 Git，未停止或重启用户的 4000 服务，未上传或发布网站。
+
+本地记录：`.jekyll-cache/travel-map-qa/report.json`、`http-report.json`，构建日志 `.jekyll-cache/visual-review/travel-map-build.log`；静态地图预览位于 `.jekyll-cache/travel-map-qa/`。
+
+
+## 2026-12-03：升级旅行地图的底图、拖动与缩放体验
+
+针对上一版世界轮廓偏粗、缺少拖动、缩放切换生硬和地名不足的问题，将主地图升级为 **MapLibre GL JS 6.20.0 + OpenFreeMap**。这条记录补充并取代上文中“仅本地 SVG、不能拖动、没有详细底图”的当前行为描述；旧记录保留作为开发历史。
+
+### 方案与资源来源
+
+上一版使用本地 Natural Earth SVG。新版本的引擎、地点数据、游记链接、国家叠加层仍保存在网站内；浏览详细地图时，底图样式、矢量瓦片、字体和 sprite 来自 OpenFreeMap。该公开服务无需账号或 API key，提供适合本网站的 Positron / Dark 配套样式；其无 SLA，因此保留本地 SVG 和原生地点/游记列表作为降级。
+
+选型时对照了 [MapLibre 官方文档](https://maplibre.org/maplibre-gl-js/docs/)、[OpenFreeMap 集成指南](https://openfreemap.org/quick_start/)与[服务说明](https://openfreemap.org/)。Leaflet 也能实现拖动缩放，但 CARTO 目前的官方底图条款已要求使用自己的 key；继续维护纯 SVG 则需要自行实现多级标签和避让。综合地名、缩放质量、主题适配与静态站点集成，采用 MapLibre。
+
+### 行为改动
+
+- 鼠标拖动与惯性平移；支持双击缩放、键盘方向键/加减号和触屏双指手势。关闭旋转和倾斜，保持简约二维地图。
+- 右上角加减号使用约 400 ms 的平滑缩放；国家筛选、世界视图和城市定位使用平滑相机移动。点击聚合点后平滑展开；点击城市关联原有中英文游记。减少动态效果偏好下，自定义相机动画时长为 0，原生引擎也遵循设备的惯性偏好。
+- 显示随级别变化的国家、首都、主要城市、城镇和道路等底图标注。保留 Positron 自带首都层，并为 Dark 补充明确的国家首都标签层；地点标注由引擎处理碰撞避让。
+- 浅色/深色底图跟随网站当前有效主题，包括 Follow system。定制水域、陆地和地名配色，保留镜头、当前国家和城市选择。
+- 去过的国家以低饱和绿色叠加在底图标签下。粗分辨率的本地国家叠加层在 zoom 4–6 渐隐，避免影响详细海岸线和街道；城市标记可继续放大查看。
+- 普通滚轮继续滚动网页；使用 Ctrl / ⌘ + 滚轮缩放地图，触屏使用双指。地图旁提供简短提示。
+- 引擎/CSS/底图仅在地图接近视口时加载；固定画布高度，避免加载造成布局跳动。网页其他页面不加载地图引擎。
+- 无网络、WebGL2 不可用、加载超时或图形上下文丢失时，显示本地世界概览和重试入口。地点选择与游记链接保持可用；无 JavaScript 时仍能展开原生列表访问游记。完整拖动、详细地名与缩放依赖在线底图和 WebGL2。
+- 保留 **4 个国家、17 座城市/小镇、6 篇旅行记录**，包括 Seattle 与 Thailand 的 In progress 状态。没有改动游记正文或图片。
+
+### 文件改动
+
+| 文件 | 改动 |
+| --- | --- |
+| `assets/js/travel-map.js` | 将主交互从手动修改 SVG viewBox 更换为 MapLibre；加入延迟加载、动画、筛选/聚合、地名与首都层、主题监听、重试、异步竞态保护和本地降级；保留本地概览的投影与标记。 |
+| `_includes/travel-map.html` | 增加使用 `relative_url` 的引擎/worker/CSS/GeoJSON 地址、独立交互容器、状态提示和重试按钮，更新来源说明；保留原生地点与游记列表。 |
+| `_sass/minimal-mistakes/_travel-map.scss` | 调整地图画布高度、底图配色、交互容器淡入、控件层级、图例、归属与提示区；清除旧 SVG 交互专用样式；补充移动端、打印与减少动画适配。 |
+| `assets/maps/travel-countries.geojson`（新增） | 从相同 Natural Earth 源数据生成的四国叠加层，11,901 字节，仅保留 code/name 与经纬度。 |
+| `scripts/build-travel-geography.py` | 同时生成世界 SVG 和上述国家 GeoJSON；国家列表读取 `_data/travel-map.json`。原世界 SVG 字节保持不变。 |
+| `assets/vendor/maplibre-gl/6.20.0/`（新增） | 本地保存固定版本的官方 ESM 主库、ESM worker、CSS 和完整 LICENSE，原始文件不修改；README 记录来源、SHA-256 与更新步骤。 |
+| `assets/maps/NOTICE.txt` | 明确区分在线矢量底图与本地 SVG 降级，记录引擎许可证、OpenFreeMap / OpenMapTiles / OpenStreetMap 归属、国家叠加层与维护方法。 |
+| `DESIGN_REVIEW.md` | 记录此次选型、每个改动点与验证范围。 |
+
+新增引擎、worker 与 CSS 共约 1.75 MB 原始文件（gzip 测量合计约 471 KB；实际传输是否压缩取决于服务器）。仅按需加载；没有将世界瓦片、字体或临时测试依赖放入网站仓库。现有 Jekyll / Pagefind 构建流程、Gemfile、package.json 均不需要新增运行依赖。
+
+### 后续维护
+
+继续在 `_data/travel-map.json` 中添加城市、游记与 In progress 状态。同一国家增加城市不需要生成底图。添加国家后运行 `python scripts/build-travel-geography.py` 更新国家叠加层；首次缺少缓存时使用 `--fetch`。固定版本库与完整归属说明见 `assets/vendor/maplibre-gl/6.20.0/README.txt` 和 `assets/maps/NOTICE.txt`。
+
+### 验证与边界
+
+- Jekyll 构建成功；Pagefind 仍生成 21 条记录，搜索发布前验证通过。只有既有 Sass 弃用警告。
+- 54 项 DOM/API 模拟检查全部通过，无未处理异常：覆盖全部 17 城市的游记对应与定位、国家筛选、聚合点与过期响应、主题重建/缓存/竞态、减少动画、懒加载、重复初始化、模块/CSS/样式/国家数据/WebGL 构造失败与重试、12 秒 CSS 超时、22 秒启动超时、TileJSON 元数据失败、可恢复的单瓦片错误、图形上下文丢失、子路径与 320/390 宽度模拟。
+- 使用与 MapLibre 6.20.0 依赖范围匹配的官方 `@maplibre/maplibre-gl-style-spec 26.11.0` 校验 6 个完整浅/深色样式状态（含新增图层及主题往返、重试），均为 0 错误。测试依赖只安装在忽略的缓存内。
+- HTTP 确认地图仅出现于 Personal / Travel；主页、Research、Academic 不加载地图脚本。12 个中英文游记链接全部返回 200；本地引擎/worker/CSS/GeoJSON 均为 200，ESM 主库与 worker 的 MIME 为 application/javascript。
+- 对官方服务做有界实网请求：两种样式、TileJSON、两张代表性矢量瓦片、Regular/Bold/Italic 字体、普通与 Retina sprite、低缩放栅格均返回 200，CORS 为 `*`。TileJSON 的 place 层包含国家/城市名称、capital 与 rank 等字段。没有批量下载地图。
+- 本轮遵照用户要求，没有启动、连接或控制浏览器/桌面应用。DOM 检查使用 MapLibre API stub，真实引擎的 GPU 绘制、浏览器排版、原生拖动/触屏手感尚未验收，不能用模拟检查替代这些视觉验证。
+
+没有操作 Git，没有停止或重启用户的 4000 服务，没有上传或发布网站。
+
+本地记录：`.jekyll-cache/travel-map-qa/maplibre-report.json`、`.jekyll-cache/travel-map-v2/http-report.json`、`asset-verification-report.json`；构建日志 `.jekyll-cache/visual-review/travel-map-v2-build.log`。
+
+## 2026-12-04：修复旅行地图被旧 SVG 遮挡、无法拖动与点击的问题
+
+用户反馈新版地图没有生效，地图不能拖动、地点点击无响应。本次在用户允许后，使用 computer-use 查看并操作已有的本地 Edge 网站窗口，复现并修复了问题。
+
+### 原因与修改
+
+1. MapLibre 的 CSS 延迟加载，里面的 `.maplibregl-map { position: relative }` 与网站原来的 `.travel-map__interactive { position: absolute }` 具有相同优先级，后加载的插件规则覆盖了绝对定位。真实交互画布因此被排在旧 SVG 后面，又被外层 `overflow: hidden` 裁掉。
+   - `_sass/minimal-mistakes/_travel-map.scss`：将定位选择器改为 `.travel-map .travel-map__interactive`，提高优先级，确保后加载的插件 CSS 无法把交互画布挤出视口；添加注释解释原因。
+2. SVGElement 没有 HTMLElement 的 `hidden` 反射属性。`overview.hidden = true` 只添加 JavaScript 普通属性，没有设置实际 HTML 特性，旧 SVG 始终没有隐藏。
+   - `assets/js/travel-map.js`：地图就绪时改为 `overview.setAttribute("hidden", "")`，降级时改为 `overview.removeAttribute("hidden")`，与现有 `[hidden] { display: none !important }` 配合。
+
+上一轮模拟测试没有载入插件 CSS，也没有添加真实引擎会设置的 `maplibregl-map` 类；对 SVG 隐藏状态仅检查 `.hidden` 普通属性，因此漏掉了这两个真实浏览器问题。此次改为检查真实特性，并加入编译后的站点 CSS 与后加载插件 CSS 的优先级契约检查。
+
+### 验证
+
+- 真实 Edge 中，修复前地点点击没有改变选择；修复后已看到带国家、城市、街道标注的底图。
+- 实际点击 Japan 筛选，地图平滑定位日本；实际点击地图上的 Tokyo 标记，选择标题更新为 Tokyo，并显示正确的中英文 Japan 游记链接。
+- 在 Tokyo 放大视图中实际横向拖动，地图与标记位置随之移动；加号与减号都能改变地图比例，并观察到过渡画面。
+- 实际切换 Dark 后地图可见、Tokyo 选择保留；点击世界视图按钮，筛选恢复 All places，重新显示完整世界地图与全部旅行标记。检查后恢复进入时的 Light 偏好。
+- Jekyll 构建和 JS 语法检查通过；Pagefind 仍为 21 条记录，搜索验证通过。55 项更新后的 DOM/API 与 CSS 契约检查通过。
+- 模拟测试仍不代表真实触屏验收；本轮实际交互验证为现有 Windows Edge 桌面窗口。
+
+本轮正式源码只修改上述 JS、SCSS 与本记录。没有改动游记、数据、插件版本、Git 或线上网站，没有停止或重启 4000 服务。
+
+本地检查记录：`.jekyll-cache/travel-map-qa/maplibre-report.json`、`bootstrap-contract.cjs`；构建日志 `.jekyll-cache/visual-review/travel-map-fix-build.log`。
