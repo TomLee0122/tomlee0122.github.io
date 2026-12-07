@@ -1,9 +1,8 @@
-﻿/* Progressive travel atlas. MapLibre loads only near the map; the local Natural
-   Earth overview and journal list remain available without a basemap service.
+/* Travel atlas. MapLibre loads only near the map; the place and journal list
+   remains available when the interactive map cannot load.
    Engine/data attribution and maintenance: assets/maps/NOTICE.txt. */
 (() => {
   "use strict";
-  const SVG = "http://www.w3.org/2000/svg";
   const styleCache = new Map(), cssCache = new Map();
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const animation = duration => ({ duration: reducedMotion.matches ? 0 : duration });
@@ -59,19 +58,11 @@
     return style;
   }
 
-  // Same Natural Earth I projection as the offline geography generator.
-  function overviewPoint(lon, lat) {
-    const lambda = lon * Math.PI / 180, phi = lat * Math.PI / 180;
-    const p2 = phi * phi, p4 = p2 * p2;
-    return { x: 500 + 174 * lambda * (0.8707 - 0.131979 * p2 + p4 * (-0.013791 + p4 * (0.003971 * p2 - 0.001529 * p4))),
-      y: 260 - 174 * phi * (1.007226 + p2 * (0.015085 + p4 * (-0.044475 + 0.028874 * p2 - 0.005916 * p4))) };
-  }
-
   document.querySelectorAll("[data-travel-map]").forEach(root => {
     if (root.dataset.initialized) return;
     root.dataset.initialized = "true";
     const canvas = root.querySelector(".travel-map__canvas"), mount = root.querySelector("[data-travel-interactive]");
-    const overview = root.querySelector(".travel-map__world"), pins = root.querySelector("[data-travel-pins]");
+    const placeholder = root.querySelector("[data-travel-placeholder]");
     const filters = [...root.querySelectorAll("[data-travel-filter]")], groups = [...root.querySelectorAll("[data-country-group]")];
     const buttons = [...root.querySelectorAll("[data-travel-city]")];
     const countryNames = new Map(groups.map(group => [group.dataset.countryGroup, group.dataset.countryName]));
@@ -95,27 +86,6 @@
         ink: css.getPropertyValue("--site-ink").trim(), water: css.getPropertyValue("--travel-water").trim() };
     };
 
-    function renderOverview() {
-      pins.replaceChildren();
-      const unit = 1000 / (overview.getBoundingClientRect().width || 800), clusters = [];
-      visibleCities().forEach(city => {
-        const point = overviewPoint(...city.coordinates);
-        const group = clusters.find(item => item.country === city.country && Math.hypot(item.x - point.x, item.y - point.y) < 28 * unit);
-        if (group) group.items.push(city);
-        else clusters.push({ ...point, country: city.country, items: [city] });
-      });
-      clusters.forEach(cluster => {
-        const group = document.createElementNS(SVG, "g");
-        group.setAttribute("class", "travel-map__pin"); group.setAttribute("transform", `translate(${cluster.x} ${cluster.y})`);
-        const dot = document.createElementNS(SVG, "circle"); dot.setAttribute("r", (cluster.items.length > 1 ? 12 : 5) * unit); group.append(dot);
-        if (cluster.items.length > 1) {
-          const text = document.createElementNS(SVG, "text"); text.setAttribute("font-size", 11 * unit); text.textContent = cluster.items.length; group.append(text);
-        }
-        pins.append(group);
-      });
-      overview.querySelectorAll("[data-country-code]").forEach(path => path.classList.toggle("is-current", path.dataset.countryCode === country));
-    }
-
     function renderSelection() {
       selectionRevision++;
       const city = cities.find(item => item.id === selected);
@@ -129,7 +99,6 @@
       if (country === "all") {
         const help = document.createElement("p"); help.textContent = "Find the travel journal behind each place."; storyPanel.append(help);
       } else tripIds.forEach(id => { if (stories.has(id)) storyPanel.append(stories.get(id).cloneNode(true)); });
-      renderOverview();
       if (styleReady && map?.getSource("travel-places")) {
         map.getSource("travel-places").setData(cityData());
         map.setPaintProperty("travel-points", "circle-radius", ["case", ["==", ["get", "id"], selected || ""], 8, 5.5]);
@@ -192,22 +161,25 @@
       const features = map.queryRenderedFeatures(point, { layers });
       return features.find(f => f.layer.id === "travel-clusters") || features.find(f => f.layer.id === "travel-point-hit") || features[0];
     }
-    function fallBack() {
+    function showMapError() {
       generation++; themeGeneration++; window.clearTimeout(startupTimer);
       ready = false; starting = false; styleReady = false;
       if (map) { map.remove(); map = null; }
       mount.replaceChildren(); mount.hidden = true; controls.hidden = true;
-      canvas.setAttribute("aria-busy", "false"); root.classList.remove("is-loading", "is-interactive"); overview.removeAttribute("hidden");
-      status.textContent = "Detailed map unavailable. The local overview and travel journals are still here.";
-      retry.hidden = false; renderOverview();
+      canvas.setAttribute("aria-busy", "false"); root.classList.remove("is-loading", "is-interactive");
+      placeholder.hidden = false;
+      placeholder.textContent = "The map could not be loaded. Retry, or browse the cities and travel journals below.";
+      status.textContent = "Map unavailable. The place list and travel journals are still available.";
+      retry.hidden = false;
     }
 
     async function start() {
       if (starting || ready) return;
       starting = true; const attempt = ++generation;
       retry.hidden = true; canvas.setAttribute("aria-busy", "true"); root.classList.add("is-loading");
-      status.textContent = "Loading the detailed map…";
-      startupTimer = window.setTimeout(() => { if (generation === attempt) fallBack(); }, 22000);
+      placeholder.hidden = false; placeholder.textContent = "Loading the interactive map…";
+      status.textContent = "Loading the interactive map…";
+      startupTimer = window.setTimeout(() => { if (generation === attempt) showMapError(); }, 22000);
       try {
         currentTheme = theme();
         const [engine, , initialStyle, countryData] = await Promise.all([
@@ -226,8 +198,7 @@
           if (generation !== attempt) return;
           window.clearTimeout(startupTimer); addTravelLayers(); ready = true; starting = false;
           root.classList.remove("is-loading"); root.classList.add("is-interactive"); canvas.setAttribute("aria-busy", "false");
-          // SVGElement has no reflected HTMLElement.hidden property.
-          overview.setAttribute("hidden", ""); controls.hidden = false;
+          placeholder.hidden = true; controls.hidden = false;
           status.textContent = "Drag to explore · + / − to zoom · Ctrl / ⌘ + scroll, or use two fingers on touchscreens.";
           moveToSelection(0); updateZoom(); if (theme() !== currentTheme) changeTheme();
         });
@@ -243,9 +214,9 @@
             } catch (_) { return false; }
           };
           if ((!event.sourceId && !ready && !styleReady) ||
-            (source?.type === "vector" && source.url && failedURL && sameResource(source.url, failedURL))) fallBack();
+            (source?.type === "vector" && source.url && failedURL && sameResource(source.url, failedURL))) showMapError();
         });
-        map.on("webglcontextlost", event => { event.originalEvent?.preventDefault(); fallBack(); });
+        map.on("webglcontextlost", event => { event.originalEvent?.preventDefault(); showMapError(); });
         map.on("zoom", updateZoom);
         map.on("click", async event => {
           const feature = featureAt(event.point); if (!feature) return;
@@ -259,7 +230,7 @@
           else if (countryNames.has(feature.properties.code)) selectCountry(feature.properties.code);
         });
         map.on("mousemove", event => { map.getCanvas().style.cursor = featureAt(event.point) ? "pointer" : ""; });
-      } catch (_) { if (generation === attempt) fallBack(); }
+      } catch (_) { if (generation === attempt) showMapError(); }
     }
 
     async function changeTheme() {
@@ -282,10 +253,10 @@
     zoomIn.addEventListener("click", () => { if (ready) map.zoomIn(animation(400)); });
     zoomOut.addEventListener("click", () => { if (ready) map.zoomOut(animation(400)); });
     root.querySelector("[data-travel-reset]").addEventListener("click", () => { selectCountry("all"); places.open = false; });
-    retry.addEventListener("click", () => { if (map) fallBack(); start(); });
+    retry.addEventListener("click", () => { if (map) showMapError(); start(); });
     new MutationObserver(changeTheme).observe(document.body, { attributes: true, attributeFilter: ["class"] });
-    if ("ResizeObserver" in window) new ResizeObserver(() => { if (map) map.resize(); else renderOverview(); }).observe(canvas);
-    else window.addEventListener("resize", () => { if (map) map.resize(); else renderOverview(); });
+    if ("ResizeObserver" in window) new ResizeObserver(() => { if (map) map.resize(); }).observe(canvas);
+    else window.addEventListener("resize", () => { if (map) map.resize(); });
     if ("IntersectionObserver" in window) {
       const observer = new IntersectionObserver(entries => {
         if (entries.some(entry => entry.isIntersecting)) { observer.disconnect(); start(); }

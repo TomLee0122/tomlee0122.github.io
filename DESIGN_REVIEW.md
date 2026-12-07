@@ -576,3 +576,26 @@ Follow system 继续使用当前生效主题的选区颜色；没有新增 JavaS
 本轮正式源码只修改上述 JS、SCSS 与本记录。没有改动游记、数据、插件版本、Git 或线上网站，没有停止或重启 4000 服务。
 
 本地检查记录：`.jekyll-cache/travel-map-qa/maplibre-report.json`、`bootstrap-contract.cjs`；构建日志 `.jekyll-cache/visual-review/travel-map-fix-build.log`。
+
+## 2026-12-06：清除最初版本的 SVG 旅行地图
+
+根据要求，移除最初设计的静态 SVG 世界地图及其残留逻辑。当前 Travel 面板只使用已有的 MapLibre 交互地图；原有国家/城市数据、地点清单、中英文游记入口、拖动缩放和主题功能继续使用。此节取代前文有关“保留旧 SVG 作为降级地图”的当前行为描述，历史记录保留供审阅。
+
+| 文件 | 本次改动 |
+| --- | --- |
+| `_includes/travel-world.svg` | 删除约 122 KB 的旧版世界轮廓源文件，不再内联到 Personal 页面。 |
+| `_includes/travel-map.html` | 删除旧世界地图、国家填色和标记 SVG 容器；加入简单的加载/失败文字占位，更新帮助与来源说明。 |
+| `assets/js/travel-map.js` | 删除 Natural Earth I 投影、SVG 标记聚合与绘制、旧地图选中高亮、尺寸变化重绘和切回旧图的全部代码。MapLibre 就绪时隐藏文字占位；失败时显示提示与重试，地点/游记列表仍可用。 |
+| `_sass/minimal-mistakes/_travel-map.scss` | 删除旧地图、国家轮廓、标记和专用颜色变量及打印回显规则；加入简洁文字占位样式，打印时隐藏交互画布。保留新版画布的定位优先级修复。 |
+| `scripts/build-travel-geography.py` | 只生成新版使用的国家 GeoJSON；删除世界 SVG 生成、投影公式、路径处理和仅供旧投影使用的 d3 许可下载。今后运行脚本也不会重新生成旧地图。 |
+| `assets/maps/NOTICE.txt` | 更新为单一 MapLibre 渲染方案；保留引擎、在线底图及国家边界的来源与许可，移除已删除投影和 SVG 的维护说明。 |
+| `DESIGN_REVIEW.md` | 记录清除范围、当前失败状态与验证结果。 |
+
+验证：
+
+- 新 JS 语法检查、Jekyll 构建、Pagefind 搜索验证通过，仍为 21 条索引记录。
+- 离线重新运行地理数据脚本，国家 GeoJSON 与修改前的 SHA-256 完全一致，旧 SVG 文件没有重新出现。
+- 在既有 MapLibre API stub/DOM 检查上更新占位节点契约并增加旧版残留检查，共 **56 项通过、0 项失败**；覆盖国家/城市选择、游记链接、聚合、缩放/重置、主题往返、延迟加载、失败/超时/重试、WebGL context loss、重复初始化和 CSS 定位优先级。此检查没有重新执行真实 GPU 绘制或实体触屏交互。
+- 实际请求 `localhost:4000`：Personal 页已无旧世界轮廓、国家路径和 SVG 标记层，新 JS 与源码字节一致；17 个地点、12 个中英文游记链接和 4 项新版地图资产正常。首页、Research、Academic 不额外加载地图。没有停止或重启用户的 4000 服务。
+
+游记正文、文章内的 Google 地图、新版 MapLibre 发行文件及 Git 均未改动。本地记录：`.jekyll-cache/travel-map-qa/maplibre-cleanup-report.json`、`cleanup-http-report.json`；构建日志 `.jekyll-cache/visual-review/travel-map-cleanup-build.log`。

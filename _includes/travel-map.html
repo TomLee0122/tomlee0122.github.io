@@ -24,11 +24,7 @@
     {% endfor %}
   </div>
   <div class="travel-map__canvas" aria-busy="false">
-    <svg class="travel-map__world" viewBox="0 0 1000 520" aria-hidden="true" focusable="false">
-      <style>{% for country in atlas.countries %}.travel-map__world [data-country-code="{{ country.code }}"] { fill: var(--travel-visited); }{% endfor %}</style>
-      <g class="travel-map__land">{% include travel-world.svg %}</g>
-      <g class="travel-map__pins" data-travel-pins></g>
-    </svg>
+    <p class="travel-map__placeholder" data-travel-placeholder aria-hidden="true">Browse the cities and travel journals below. The interactive map requires JavaScript and a network connection.</p>
     <div class="travel-map__interactive" data-travel-interactive role="region" aria-label="Interactive travel map" aria-describedby="travel-map-help" hidden></div>
     <div class="travel-map__controls" role="group" aria-label="Map view" hidden>
       <button type="button" data-travel-zoom="in" aria-label="Zoom in" title="Zoom in">+</button>
@@ -38,7 +34,7 @@
     <span class="travel-map__legend"><i aria-hidden="true"></i>Visited places <span aria-hidden="true">·</span> Nearby pins are grouped</span>
   </div>
   <div class="travel-map__help">
-    <p id="travel-map-help" data-travel-status role="status">A local overview. Explore the detailed map as you scroll here.</p>
+    <p id="travel-map-help" data-travel-status role="status">Explore the destinations and travel journals in the place list below.</p>
     <button type="button" data-travel-retry hidden>Retry map</button>
   </div>
   <div class="travel-map__selection" aria-live="polite" aria-atomic="true">
@@ -69,6 +65,6 @@
       {% endfor %}
     </div>
   </details>
-  <p class="travel-map__credit">MapLibre · OpenFreeMap / OpenMapTiles / OpenStreetMap. Local overview: Natural Earth. <a href="{{ '/assets/maps/NOTICE.txt' | relative_url }}">Map credits</a></p>
+  <p class="travel-map__credit">MapLibre · OpenFreeMap / OpenMapTiles / OpenStreetMap. Country overlay: Natural Earth. <a href="{{ '/assets/maps/NOTICE.txt' | relative_url }}">Map credits</a></p>
   <noscript><p class="travel-map__fallback">Open the place list above to browse the destinations and their journals.</p></noscript>
 </section>

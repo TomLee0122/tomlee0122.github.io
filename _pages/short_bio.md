@@ -35,4 +35,4 @@ Bachelor of Science in Statistics, Department of Probability and Statistics, Sch
 
 &bull; Second prize, Chinese Mathematics Competition for College Students (class A) (2020, 2021)
 
-&bull; Third Class Scholarships, 2019-2020 (2020, 2021, 2022)
+&bull; Third Class Scholarships (2020, 2021, 2022)
