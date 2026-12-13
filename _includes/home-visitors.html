@@ -1,0 +1,45 @@
+{% assign visitors_api = site.home_visitors.endpoint | default: '' | strip %}
+{% if jekyll.environment != 'production' or visitors_api != '' %}
+  {% assign visitors_lang = 'en' %}
+  {% if page.url == '/home_CN/' %}{% assign visitors_lang = 'zh' %}{% endif %}
+  <section class="home-visitors" id="home-visitors" lang="{{ visitors_lang }}" aria-labelledby="visitors-title"
+           data-pagefind-ignore hidden
+           {% if jekyll.environment == 'production' %}
+             data-origin="{{ site.url | escape }}" data-endpoint="{{ visitors_api | escape }}"
+           {% endif %}>
+    <div class="home-visitors__header">
+      <h2 id="visitors-title">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.65" stroke-linecap="round" aria-hidden="true">
+          <circle cx="9" cy="8" r="3.5"/>
+          <path d="M2.5 20v-1.5c0-3 3-5 6.5-5s6.5 2 6.5 5V20M16 5a3.5 3.5 0 0 1 0 6.5M18 14c2.4.9 3.5 2.5 3.5 4.5V20"/>
+        </svg>
+        {% if visitors_lang == 'zh' %}主页访客{% else %}Homepage visitors{% endif %}
+      </h2>
+      <div class="home-visitors__ranges" role="group" aria-label="{% if visitors_lang == 'zh' %}统计时段{% else %}Time range{% endif %}">
+        <button type="button" data-days="7" aria-pressed="false">{% if visitors_lang == 'zh' %}近 7 天{% else %}7 Days{% endif %}</button>
+        <button type="button" data-days="30" aria-pressed="false">{% if visitors_lang == 'zh' %}近 30 天{% else %}30 Days{% endif %}</button>
+        <button type="button" data-days="all" aria-pressed="true">{% if visitors_lang == 'zh' %}全部{% else %}All Time{% endif %}</button>
+      </div>
+    </div>
+    <div class="home-visitors__body">
+      <div class="home-visitors__total" aria-live="polite" aria-atomic="true">
+        <strong aria-hidden="true">–</strong>
+        <span class="visually-hidden"></span>
+        <small></small>
+      </div>
+      <div class="home-visitors__plot" hidden>
+        <svg class="home-visitors__chart" aria-hidden="true" width="100%" height="70"></svg>
+        <div class="home-visitors__axis" aria-hidden="true"><span></span><span></span></div>
+        <output hidden></output>
+      </div>
+    </div>
+    {% unless jekyll.environment == 'production' %}
+      <small class="home-visitors__preview" hidden>
+        <span></span>
+        <button type="button" hidden></button>
+      </small>
+    {% endunless %}
+  </section>
+  <script defer src="{{ '/assets/js/home-visitors.js' | relative_url }}"></script>
+{% endif %}

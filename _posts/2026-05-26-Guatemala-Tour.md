@@ -172,13 +172,70 @@ permalink: /personal-tags/guatemala-tour
 
 ### 帕纳哈切尔 (Panajachel)
 
+帕纳哈切尔留给我最深的印象是这里有着众多手工艺品商店，商品中罗列着从纺织品（衣服、帽子、毛巾、地毯等等）到木制品（木头家具、雕塑、玩偶），再到陶瓷制品（陶瓷餐具和其他装饰物）等一应俱全。这些商品大多是当地的居民手工制作的，十分有当地特色和旅游纪念价值，价格也并不算很贵（不过作为游客会有一定的砍价空间）。
+
+<div id="lightgallery">
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_5861.webp" class="gallery-item" style="max-width:47.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_5861.webp" alt="Image 1">
+  </a>
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_0375.webp" class="gallery-item" style="max-width:47.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_0375.webp" alt="Image 2">
+  </a>
+</div>
+
+<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左</b>：帕纳哈切尔街头一景；<b>右</b>：街边的小店中当地人在下国际象棋。</figcaption>
+
 ### 圣地亚哥－阿蒂特兰 (Santiago Atitlán)
+
+印象中圣地亚哥－阿蒂特兰小镇是最接近火山的一个小镇：这片湖泊和周围的文明的起源就在眼前。这里的宗教氛围很浓厚，小镇上有许多教堂与宗教故事中的人物的雕像。与帕纳哈切尔小镇相似，这里也分布着许多手工制品商店。
+
+<div id="lightgallery">
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_5865.webp" class="gallery-item" style="max-width:34.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_5865.webp" alt="Image 1">
+  </a>
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_0393.webp" class="gallery-item" style="max-width:60.5%;">
+    <img src="/assets/images/Travel/Guatemala Tour/IMG_0393.webp" alt="Image 2">
+  </a>
+</div>
+
+<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左</b>：街上一个不起眼的人家中的宗教雕像；<b>右</b>：从圣地亚哥－阿蒂特兰小镇湖边观望火山。火山仿佛触手可及。</figcaption>
 
 ## 安提瓜 (Antigua)
 
+从阿蒂特兰湖离开后，我们前往此次危地马拉之旅的第二站：安提瓜。安提瓜位于危地马拉城的西南方向，是危地马拉的前首都。在1773年的圣玛尔塔地震后，彼时的危地马拉的首都从安提瓜转移到现在的危地马拉城。
+
+安提瓜还是一座典型的受西班牙殖民时期影响的城市。从1543年安提瓜的城市格局基本形成以来，它长期出于西班牙的殖民统治之下，因此整个城市的风貌也颇具西班牙殖民时期的特色。安提瓜的城市中心呈棋盘状排列，石板街、彩色外墙、庭院花园、巴洛克式教堂与地震留下的废墟，都属于它的城市特色。拉梅尔塞德教堂 (La Merced)、圣克拉拉修道院和嘉布遣修道院 (Las Capuchinas) 等建筑，展现了殖民时期的宗教与建筑文化。有些保存或修复完整，有些仍保留断墙、拱廊和露天空间，让地震历史直接呈现在眼前。
+
+安提瓜于1979年被列入联合国教科文组织世界遗产名录。
+
+<blockquote>
+  <p style="font-size:0.8em">
+  <b>你知道吗？</b>
+  </p>
+  <p style="font-size:0.8em">
+  &bull; Antigua，在西班牙语里就是“古老的、从前的”之意。
+  </p>
+</blockquote>
+
 ### 安提瓜小镇 (Antigua Town)
 
+圣卡塔利娜拱门是安提瓜小镇的标志性建筑，它建于1693年。天气晴朗时，可以从拱门的一侧透过拱门看到远处的水火山 (Volcán de Agua)。
+
+<div style="text-align: center;">
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_6119.webp">
+  <img src="/assets/images/Travel/Guatemala Tour/IMG_6119.webp" alt="" style="max-width: 70%; height: auto;"></a>
+  <figcaption style="margin-top: 1em;">圣卡塔利娜拱门和身后的水火山。拱门下一对新人正享受着他们的爱情。整个安提瓜小镇的道路都由照片中的石板铺成。</figcaption>
+</div>
+
 ### 后山 (Cerro de la Cruz)
+
+安提瓜的后山又称为十字架山，位于安提瓜小镇的西北方向。顾名思义，这座山上有一座巨大的十字架，它和山脚下的安提瓜小镇与远处的火山同框。
+
+<div style="text-align: center;">
+  <a href="/assets/images/Travel/Guatemala Tour/IMG_6098.webp">
+  <img src="/assets/images/Travel/Guatemala Tour/IMG_6098.webp" alt="" style="max-width: 90%; height: auto;"></a>
+  <figcaption style="margin-top: 1em;">后山的十字架、山脚的安提瓜小镇与远处的火山。</figcaption>
+</div>
 
 ### 阿卡特南戈火山 (Volcán Acatenango)
 

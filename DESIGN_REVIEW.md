@@ -599,3 +599,35 @@ Follow system 继续使用当前生效主题的选区颜色；没有新增 JavaS
 - 实际请求 `localhost:4000`：Personal 页已无旧世界轮廓、国家路径和 SVG 标记层，新 JS 与源码字节一致；17 个地点、12 个中英文游记链接和 4 项新版地图资产正常。首页、Research、Academic 不额外加载地图。没有停止或重启用户的 4000 服务。
 
 游记正文、文章内的 Google 地图、新版 MapLibre 发行文件及 Git 均未改动。本地记录：`.jekyll-cache/travel-map-qa/maplibre-cleanup-report.json`、`cleanup-http-report.json`；构建日志 `.jekyll-cache/visual-review/travel-map-cleanup-build.log`。
+
+## 2026-12-13 · 主页访客计数器
+
+英文与中文主页的 News 下方新增访客卡片。两个主页共用按浏览器去重的统计，其他页面不加载计数器。原有 News、文章、图片、导航和发布工作流保持不变。
+
+| 文件 | 改动 |
+| --- | --- |
+| `_layouts/home.html` | 在原有内容之后仅为 `/` 和 `/home_CN/` 引入组件。 |
+| `_includes/home-visitors.html` | 提供中英文标题、三档时段选择、访客数与图表区域。排除搜索索引，生产环境关闭示例入口。 |
+| `assets/css/main.scss`、`_sass/minimal-mistakes/_home-visitors.scss` | 引入独立样式，沿用主题颜色、圆角与阴影。适配深浅色、手机、小屏和减少动态效果偏好。数据不足两个点时采用紧凑布局。 |
+| `assets/js/home-visitors.js` | 默认显示全部时段。7 天和 30 天显示每日访客及可用时的环比，全部时段按月累计。数字和曲线在进入视口时呈现，支持指针、触摸及键盘。时段切换复用一次请求的结果。 |
+| `_config.yml` | 添加 `home_visitors.endpoint`。留空时正式构建隐藏组件。开发版不使用该地址。 |
+| `scripts/home-visitors/worker.mjs` | 校验来源及主页路径，常见爬虫和禁用存储的浏览器仅读取数据。用随机浏览器标识的哈希去重，按芝加哥日历日统计。 |
+| `scripts/home-visitors/schema.sql` | D1 保存访客哈希及首访日期，通过触发器累计每月新访客。有效写入时保留最近 60 天日明细，用于本期与上期分别去重。 |
+| `scripts/home-visitors/wrangler.jsonc`、`scripts/home-visitors/.gitignore` | 定义 Worker、D1 绑定名及正式站点来源，排除 Wrangler 本地状态和环境文件。 |
+| [部署说明](scripts/home-visitors/README.md) | 记录普通预览、本地 D1 联调、线上启用与关闭步骤，以及统计范围和局限。 |
+
+**本地验收**
+
+- 通过现有 4000 端口检查两个主页及 Academic、Personal、Research 页面，只有两个主页在 News 后各加载一次脚本。普通预览只统计当前浏览器，可切换到明确标注的示例数据。
+- 使用临时 Edge 配置验证 1440、360、320 像素宽度、深浅色、中英文、时段切换、键盘提示、示例切换及本地 D1。无脚本异常或横向溢出。截图保存在 `.jekyll-cache/visual-review/visitors-*.png`。
+- 本地 Wrangler 与 D1 验证重复访问、跨语言、跨日、并发、7 天与 30 天边界、历史累计、60 天清理、只读及错误来源和路径拒绝。临时 8787 服务已关闭，4000 服务未重启。
+- Jekyll 分别检查空地址和临时测试地址的生产构建。通过模拟请求验证域名隔离、存储禁用和服务错误。Worker 打包预检、JS 语法与 Pagefind 验证通过，搜索索引仍为 21 条。
+
+**上线状态**　当前未登录 Cloudflare，未创建远端 D1 或部署 Worker，公开地址留空。未操作 Git 或发布网站。首次启用后开始累计，无法还原之前的历史访客。清空浏览器存储或换设备后，访客可能再次计入。
+
+## 2026-12-13 · Guatemala Tour 新增照片
+
+- `assets/images/Travel/Guatemala Tour/` 中新增的 6 张正文照片使用 F 盘 ImageMagick 以 `-auto-orient -quality 80` 编码为 WebP，未缩放或裁剪。两张 HEIC 沿用上次的 pillow-heif 无损解码流程。合计从 20,511,607 字节降至 8,890,192 字节，减少 56.66%。
+- `IMG_0375.HEIC`、`IMG_0393.HEIC` 输出为 5712×4284，`IMG_5861.JPG`、`IMG_6098.JPG` 为 4032×3024，`IMG_5865.JPG`、`IMG_6119.JPG` 为 3024×4032。核对方向、尺寸、ICC 配置和 [压缩前后对照图](.jekyll-cache/visual-review/guatemala-2026-12-13/before-after.jpg) 后删除 6 张原图。
+- `_posts/2026-05-26-Guatemala-Tour.md` 仅更新 6 个图片地址与 6 个放大链接。英文版、两张封面、其余图片及 SVG 的哈希均未变化。
+- 删除原图后，4000 端口的 6 张 WebP 均返回 200，文件哈希及 12 处引用正确，生成目录已无旧图，Pagefind 验证通过。未修改网站样式或操作 Git。

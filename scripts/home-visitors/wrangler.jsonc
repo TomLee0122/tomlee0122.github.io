@@ -1,0 +1,17 @@
+{
+  "name": "yikun-home-visitors",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-05-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": {
+    "SITE_ORIGIN": "https://tomlee0122.github.io"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "50309cad-3bcb-40a5-9d31-73de30b017a1",
+      "database_name": "yikun-home-visitors"
+    }
+  ]
+}

@@ -91,6 +91,11 @@ social:
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
 
+# Homepage visitors. Set the public HTTPS Worker URL after deployment.
+# Local previews never use this endpoint. See scripts/home-visitors/README.md.
+home_visitors:
+  endpoint: "https://yikun-home-visitors.liyikun0122.workers.dev/"
+
 # Analytics
 analytics:
   provider               : false # false (default), "google", "google-universal", "google-gtag", "custom"

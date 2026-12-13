@@ -3,3 +3,7 @@ layout: archive
 ---
 
 {{ content }}
+
+{% if page.url == '/' or page.url == '/home_CN/' %}
+  {% include home-visitors.html %}
+{% endif %}

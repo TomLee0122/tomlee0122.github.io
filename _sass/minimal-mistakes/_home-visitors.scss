@@ -1,0 +1,185 @@
+.home-visitors {
+  margin: 2.25em 0 1em;
+  padding: 1.35em 1.6em;
+  background: var(--site-surface);
+  color: var(--site-ink);
+  border: 1px solid var(--site-border);
+  border-radius: 22px;
+  box-shadow: var(--site-shadow);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+
+  &[hidden], [hidden] { display: none; }
+
+  &__header, h2, &__ranges, &__body, &__axis {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__header { flex-wrap: wrap; gap: .85em; }
+
+  h2 {
+    gap: .5em;
+    justify-content: flex-start;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 1.05em;
+
+    svg { color: var(--site-accent); }
+  }
+
+  &__ranges {
+    gap: 2px;
+    padding: 3px;
+    border-radius: 12px;
+    background: var(--site-soft);
+    font-size: .78em;
+  }
+
+  &__ranges button {
+    flex: 1 0 auto;
+    padding: .48em .9em;
+    min-height: 34px;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    color: var(--site-muted);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color .18s, color .18s, box-shadow .18s;
+
+    &:hover { color: var(--site-ink); }
+
+    &[aria-pressed="true"] {
+      color: var(--site-accent);
+      background: var(--site-surface);
+      box-shadow: 0 1px 5px rgba(15, 42, 31, .1);
+    }
+  }
+
+  &__body {
+    gap: 1.5em;
+    margin-top: 1.25em;
+    align-items: flex-end;
+  }
+
+  &__total strong {
+    display: block;
+    font-size: 2.55em;
+    font-weight: 600;
+    letter-spacing: -.04em;
+    line-height: 1.15;
+    margin-bottom: .15em;
+  }
+
+  &__total small { display: block; }
+
+  small, &__axis {
+    color: var(--site-muted);
+    font-size: .76em;
+  }
+
+  // Until there are two real points, keep the first day's count compact.
+  &.is-compact {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: .55em 1em;
+  }
+
+  &.is-compact &__header { display: contents; }
+  &.is-compact &__ranges { grid-area: 1 / 2 / 3 / 3; }
+  &.is-compact &__preview { margin-top: .45em; }
+  &.is-compact &__body { margin-top: 0; }
+  &.is-compact &__total {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .65em;
+
+    strong { margin-bottom: 0; }
+  }
+
+  &__preview {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .35em;
+    margin-top: 1em;
+    border-top: 1px solid var(--site-border);
+    padding-top: .8em;
+
+    button {
+      padding: .3em 0;
+      border: 0;
+      background: none;
+      color: var(--site-accent);
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+
+      &:hover { text-decoration: underline; }
+    }
+  }
+
+  &__plot {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    max-width: 68%;
+    color: var(--site-accent);
+    touch-action: pan-y;
+  }
+
+  &__chart {
+    display: block;
+    overflow: visible;
+    cursor: crosshair;
+    border-bottom: 1px solid var(--site-border);
+  }
+
+  &__axis { margin-top: .35em; }
+
+  output {
+    position: absolute;
+    top: -.75em;
+    transform: translateX(-50%);
+    background: var(--site-ink);
+    color: var(--site-surface);
+    padding: .4em .7em;
+    border-radius: 8px;
+    font-size: .75em;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    &__line {
+      stroke-dasharray: 1;
+      animation: home-visitors-draw .6s ease-out;
+    }
+  }
+
+  @media (max-width: 38em) {
+    padding: 1.15em;
+    border-radius: 18px;
+    &__ranges { width: 100%; }
+    &__ranges button { min-height: 38px; padding-inline: .5em; }
+    &__body { display: block; }
+    &__plot { max-width: none; margin-top: 1.25em; }
+    &__total strong { font-size: 2.1em; }
+    &.is-compact { display: block; }
+    &.is-compact &__header { display: flex; }
+    &.is-compact &__body { margin-top: 1em; }
+  }
+}
+
+@keyframes home-visitors-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
