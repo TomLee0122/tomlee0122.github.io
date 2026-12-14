@@ -17,6 +17,13 @@ my_wide_image:
   subtitle: '历史、文化、现代科技的交融之处'
 # primary_tag: Travel
 layout: single
+map_set: japan
+photo_dir: "/assets/images/Travel/Japan Tour Plan/"
+heading_colors:
+  h1: { light: "#863E31", dark: "#EEAE9A" }
+  h2: { light: "#635777", dark: "#C9BBDE" }
+  h3: { light: "#77472C", dark: "#E7BC98" }
+  h4: { light: "#955625", dark: "#DDA77B" }
 classes: wide
 author_profile: true
 authors: 
@@ -34,11 +41,11 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 <b><a href="/personal-tags/Japan-Tour-Plan_EN/" class="custom-link-3">English version</a> of the blog.</b>
 
-# <span style="color: #8E403A;">前言</span>
+# 前言
 
 这篇 blog 记录了 ptr 与我在2025年6月18日至6月27日的日本之行。全文包含了我们在最初规划时的主要旅行景点与详细日程，以及旅游过程中的诸多见闻，还包含了我们准备的有关日本交通出行的信息、各景区门票的预订情况与周边餐饮信息。 Blog 中各景点的介绍综合了网络上的信息与旅行中的了解。 ptr 在旅行之前查询了诸多有关日程、景点、住宿等等的信息，为整段旅程的框架奠定了良好基础。即使如此，异国之旅难免时有计划之外之变。整段旅程能较为顺利地完成，实属荣幸，在此要感谢 ptr. 此次旅程虽长达10天9晚，但日本仍有丰富的景点、文化、美食只能等日后再来探索。谨以纪念。
 
-# <span style="color: #8E403A;">主要旅行景点</span>
+# 主要旅行景点
 
 ## 东京都
 
@@ -64,17 +71,16 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 
 <div id="tokyo_route" class="collapse-panel" hidden>
-  <div style="text-align: center;">
-    <a href="/assets\images\Travel\Japan Tour Plan\tokyo_brief.jpg">
-    <img src="/assets\images\Travel\Japan Tour Plan\tokyo_brief.jpg" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">东京日程与景区地图。Credit: Vincent.</figcaption>
-  </div>
+  {% photos type="diagram" %}
+- tokyo_brief.jpg
+caption: 东京日程与景区地图。Credit: Vincent.
+{% endphotos %}
 </div>
 
 ### 东北区域
 
 
-#### <span style="color: orange">东京国立博物馆 (not visited)</span>
+#### 东京国立博物馆 (not visited)
 
 东京国立博物馆位于东京市中心东北方向，是日本最大、藏品数量最多的博物馆。
 
@@ -98,48 +104,24 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 50-5541-8600；<br>
 网站：<a href="https://www.tnm.jp/" class="custom-link-3">东京国立博物馆</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.3001919158232!2d139.77394657664894!3d35.71883507257512!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188e8314d77d11%3A0x232fd618bd4977dd!2z5Lic5Lqs5Zu956uL5Y2a54mp6aaG!5e0!3m2!1szh-CN!2s!4v1751514878666!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的东京国立博物馆。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/jp8j8Kv8ZMoxD3ds6" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">东京国立博物馆</div>
-      <div class="map-card-address">13-9 Uenokoen, Taito City, Tokyo 110-8712日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="tokyo-national-museum" %}
 
 
-#### <span style="color: orange">国立西洋美术馆</span>
+#### 国立西洋美术馆
 
 最先提出建设国立西洋美术馆计划的是日本川崎造船所（现在的川崎重工业）的社长、企业家松方幸次郎（1865年－1950年）。他于1916年开始在伦敦、巴黎等地购买和收集各种欧洲的艺术品，并在随后将这些艺术品运输回国内，以期望在日本建设一座能够展示西方艺术的博物馆。然而，事情进展并不顺利，川崎造船所在1927年陷入了经营危机，松方也在次年辞去了社长职务。很多已经抵达日本的艺术品被拍卖用作还债，仍然存留在伦敦仓库中的作品则又在1939年的一次火灾中被烧毁。在历经种种变故后，国立西洋美术馆终于在1959年4月开馆。不幸的是，松方在1950年6月已离开人世，彼时的国立西洋美术馆仍未建成，松方并没有看到它开馆的一天。有关更多国立西洋美术馆的历史，可参阅<a href="https://www.nmwa.go.jp/qrcode/matsukata/2023_1/index_zh.html" class="custom-link-3">国立西洋美术馆与松方收藏品</a>。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3630.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_3630.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em;">国立西洋美术馆的正门。</figcaption>
-</div>
+{% photos %}
+- IMG_3630.webp
+caption: 国立西洋美术馆的正门。
+{% endphotos %}
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3634.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3634.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3640.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3640.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-19 160456.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-19 160456.webp" alt="Image 3">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">馆中的部分藏品。从左至右分别为：《圣安东尼的诱惑》、《意大利风景》、《圣特罗佩港》。</figcaption>
+{% photos %}
+- IMG_3634.webp
+- IMG_3640.webp
+- 2025-06-19 160456.webp
+caption: 馆中的部分藏品。按顺序分别为：《圣安东尼的诱惑》、《意大利风景》、《圣特罗佩港》。
+{% endphotos %}
 
 <b>开放时间</b>：<br>
 周一：闭馆（若周一为节假日，则周一开馆，并在当周周二闭馆）；<br>
@@ -160,25 +142,9 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 50-5541-8600；<br>
 网站：<a href="https://www.nmwa.go.jp/jp/" class="custom-link-3">国立西洋美术馆</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.440368317011!2d139.77323887664878!3d35.71538687257634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188e9cfa41cc7f%3A0xbb23dcd494e13c8b!2z5Zu956uL6KW_5rSL576O5pyv6aaG!5e0!3m2!1szh-CN!2s!4v1751645725838!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的国立西洋美术馆。</figcaption>
-</div>
+{% include place-map.html id="national-museum-of-western-art" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/UgcBDBZNxWHSBBSd6" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">国立西洋美术馆</div>
-      <div class="map-card-address">7-7 Uenokoen, Taito City, Tokyo 110-0007日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">上野公园 (not visited)</span>
+#### 上野公园 (not visited)
 
 上野公园全称是上野恩赐公园，位于东京都上野区，于1876年开园，是日本真正意义上的第一座公园。之所以称之为“恩赐”，是因为上野公园本来归属于日本皇室，1924年大正天皇将公园下赐（恩赐）给东京市管理，后有此名。
 
@@ -192,44 +158,18 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 3-3828-5644；<br>
 网站：<a href="https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno" class="custom-link-3">上野恩赐公园</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.4660266209703!2d139.77085627664866!3d35.714755672576544!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188e9b45906ac3%3A0xb1cb3623124e645a!2z5LiK6YeO5oGp6LWQ5YWs5Zut!5e0!3m2!1szh-CN!2s!4v1751734437383!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的上野公园。</figcaption>
-</div>
+{% include place-map.html id="ueno-park" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/QYkESVkhj5ZwLDL49" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">上野公园</div>
-      <div class="map-card-address">Uenokoen, Taito City, Tokyo 110-0007日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">浅草寺</span>
+#### 浅草寺
 
 浅草寺全称为金龙山浅草寺，位于东京都台东区，山号为金龙山。浅草寺是东京都内历史最悠久的寺院。雷门与内部的五重塔都是旅游打卡圣地。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3563.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3563.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3565.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3565.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-19 211743.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-19 211743.webp" alt="Image 3">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-19 211821.jpg" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-19 211821.jpg" alt="Image 4">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左上、左下</b>：浅草寺的雷门；<b>右上、右下</b>：寺内的五重塔。</figcaption>
+{% photos %}
+- IMG_3563.webp | 浅草寺的雷门。
+- IMG_3565.webp | 寺内的五重塔。
+- 2025-06-19 211743.webp | 浅草寺的雷门。
+- 2025-06-19 211821.jpg | 寺内的五重塔。
+{% endphotos %}
 
 <b>开放时间（正殿）</b>：<br>
 3月至10月：6:30 a.m.-5:00 p.m.；<br>
@@ -246,26 +186,10 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 3-3842-0181；<br>
 网站：<a href="https://www.senso-ji.jp/" class="custom-link-3">浅草寺</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.4656445181486!2d139.79407501255918!3d35.71476507246211!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188ec1a4463df1%3A0x6c0d289a8292810d!2zU2Vuc8WNLWpp!5e0!3m2!1sen!2s!4v1754241297244!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的浅草寺。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/UC94hWMV7DfSxppy9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">浅草寺</div>
-      <div class="map-card-address">2 Chome-3-1 Asakusa, Taito City, Tokyo 111-0032日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="senso-ji-temple" %}
 
 
-#### <span style="color: orange">东京晴空塔（天空树） (not visited)</span>
+#### 东京晴空塔（天空树） (not visited)
 
 <b>开放时间</b>：<br>
 周一-周五：10:00 a.m.-10:00 p.m.；<br>
@@ -276,11 +200,9 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 <b>门票</b>：详见下图。<br>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-04-17-20-02-53.png">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-04-17-20-02-53.png" alt="" style="max-width: 90%; height: auto; margin-bottom: 1.5em;}">
-  </a>
-</div>
+{% photos type="diagram" alt="东京晴空塔门票价格" %}
+- 2025-04-17-20-02-53.png
+{% endphotos %}
 
 <b>预计游览时间</b>：1小时。
 
@@ -288,54 +210,21 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 570-550-634；<br>
 网站：<a href="https://www.tokyo-skytree.jp/" class="custom-link-3">东京晴空塔</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.6567877856546!2d139.80583485696576!3d35.710062602088655!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188ed0d12f9adf%3A0x7d1d4fb31f43f72a!2sTokyo%20Skytree!5e0!3m2!1sen!2s!4v1754241425588!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的东京晴空塔。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/XUPAcMT578ER65zK7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">东京晴空塔</div>
-      <div class="map-card-address">1 Chome-1-2 Oshiage, Sumida City, Tokyo 131-0045日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="tokyo-skytree" %}
 
 
-#### <span style="color: orange">秋叶原</span>
+#### 秋叶原
 
 闻名世界，著名的二次元文化圣地，拥有众多动漫、游戏主题相关的周边商店以及<span class="reveal-on-hover">女仆咖啡厅</span>。秋叶原同时是购买（二手）电子产品的好去处！<span class="reveal-on-hover">（对不起，显卡还是太贵了…）</span>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3624.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_3624.webp" alt="" style="max-width: 70%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">秋叶原的街景。</figcaption>
-</div>
+{% photos %}
+- IMG_3624.webp
+caption: 秋叶原的街景。
+{% endphotos %}
 
 <b>开放时间</b>：全天开放。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.0680993208657!2d139.76973092664824!3d35.699941772581184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c1d829dd5cd%3A0x772f5995da208987!2zQWtpaGFiYXJhIEVsZWN0cmljIFRvd24sIOS4nOS6rOmDveaXpeacrA!5e0!3m2!1szh-CN!2s!4v1751811323749!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的秋叶原。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/R9x1MYS6jtPcVLTz8" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">秋叶原</div>
-      <div class="map-card-address">Akihabara, Taito City, Tokyo 110-0007日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="akihabara" %}
 
 <div style="text-align: center; margin-bottom: 1em;">
   <button class="collapse-toggle real_or_virtual" style="width: 90%;"
@@ -346,36 +235,26 @@ permalink: /personal-tags/Japan-Tour-Plan
 </div>
 
 <div id="real_or_virtual_Akihabara" class="collapse-panel" hidden>
-  <div style="text-align: center;">
-    <a href="/assets/images/Travel/Japan Tour Plan/Screenshot 2025-07-06 220003.webp">
-    <img src="/assets/images/Travel/Japan Tour Plan/Screenshot 2025-07-06 220003.webp" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em;">女神异闻录5：皇家版中的秋叶原。</figcaption>
-  </div>
+  {% photos %}
+- Screenshot 2025-07-06 220003.webp
+caption: 女神异闻录5：皇家版中的秋叶原。
+{% endphotos %}
 </div>
 
 ### 中部区域
 
 
-#### <span style="color: orange">皇居</span>
+#### 皇居
 
 皇居即日本天皇的宫殿，同时也是天皇居住与办公的场所。现在的皇居位于东京都千代田区，原是江户幕府时代历代将军所居住的江户城。皇居内部环境幽静精美，园区内的植物与建筑的位置、作用都经过细心推敲。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 101816.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 101816.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 105248.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 105248.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 104705.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 104705.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 105734.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 105734.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">皇居景观。<b>左上</b>：富士見櫓。富士見櫓是皇居中的防御性设施之一。由于它从众多角度看上去都相同，因此又被称为“八面前塔”。在明雷基大火后，它取代了废弃的天守阁，成为江户城的象征。<b>右上</b>：長和殿。長和殿是皇居内部最重要的宫殿之，它是天皇接待接待贵宾以及平日办公的场所。<b>左下</b>：正门铁桥（二重桥）。<b>右下</b>：松塔。</figcaption>
+{% photos %}
+- 2025-06-20 101816.webp | 富士見櫓。富士見櫓是皇居中的防御性设施之一。由于它从众多角度看上去都相同，因此又被称为“八面前塔”。在明雷基大火后，它取代了废弃的天守阁，成为江户城的象征。
+- 2025-06-20 105248.webp | 長和殿。長和殿是皇居内部最重要的宫殿之，它是天皇接待接待贵宾以及平日办公的场所。
+- 2025-06-20 104705.webp | 正门铁桥（二重桥）。
+- 2025-06-20 105734.webp | 松塔。
+caption: 皇居景观。
+{% endphotos %}
 
 
 <b>开放时间与预约信息</b>：<br>
@@ -389,41 +268,23 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 3-3213-1111；<br>
 网站：<a href="https://sankan.kunaicho.go.jp/" class="custom-link-3">宫内厅</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5244.265198259066!2d139.75107505812076!3d35.68489960592537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c0d02d8064d%3A0xd11a5f0b379e6db7!2z5rGf5oi35Z-O!5e0!3m2!1szh-CN!2s!4v1751887174954!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的皇居。</figcaption>
-</div>
+{% include place-map.html id="imperial-palace" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/YNVwVxUjAkqhUod4A" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">皇居</div>
-      <div class="map-card-address">1-1 Chiyoda, Chiyoda City, Tokyo 100-8111日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">国会议事堂</span>
+#### 国会议事堂
 
 日本的政治制度为君主立宪制，国会是国家的立法机关与最高权力机构，由众议院与参议院组成。国会议事堂位于东京都千代田区，是日本国会的所在地。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 160550.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 160550.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">位于东京都千代田区的国会议事堂。</figcaption>
-</div>
+{% photos %}
+- 2025-06-20 160550.webp
+caption: 位于东京都千代田区的国会议事堂。
+{% endphotos %}
 
 众议院与参议院均位于国会议事堂内部，但二者对于国会议事堂的管理范围并不对称，众议院拥有更大的管理范围。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 151823.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 151823.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">国会议事堂内部的众议院。</figcaption>
-</div>
+{% photos %}
+- 2025-06-20 151823.webp
+caption: 国会议事堂内部的众议院。
+{% endphotos %}
 
 
 <b>开放时间与预约信息</b>：可以提前两个月通过邮件方式预约<a href="https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/guide/tours.htm" class="custom-link-3">众议院参观英文导览</a>；（仅有当天下午三点场次为英文，其它日文场大约是一小时一次）。
@@ -436,33 +297,16 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 3-3581-5111；<br>
 网站：<a href="https://www.sangiin.go.jp/" class="custom-link-3">日本参议院</a>与<a href="https://www.shugiin.go.jp/" class="custom-link-3">日本众议院</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.04524249877!2d139.74228307664742!3d35.675887972588946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b89b2e1b089%3A0x48c7d4fa5e528690!2z5Zu95Lya6K6u5LqL5aCC!5e0!3m2!1szh-CN!2s!4v1752141430887!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的国会议事堂。</figcaption>
-</div>
+{% include place-map.html id="national-diet-building" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/8sCae7Y2LchvBP9N7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">国会议事堂</div>
-      <div class="map-card-address">1 Chome-7-1 Nagatachō, Chiyoda City, Tokyo 100-0014日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">东京车站</span>
+#### 东京车站
 
 东京车站位于日本东京都千代田区丸之内一丁目，为东日本旅客铁道（JR东日本）、东海旅客铁道（JR东海）、东京地铁的铁路车站。开业于1914年，是日本多条铁路干线的端点站，也是东京主要交通枢纽之一，拥有东京都市中央车站的地位，被誉为“表玄关”。更多信息可参阅<a href="https://zh.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E7%AB%99" class="custom-link-3">维基百科</a>。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 091817.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 091817.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">东京车站。</figcaption>
-</div>
+{% photos %}
+- 2025-06-20 091817.webp
+caption: 东京车站。
+{% endphotos %}
 
 <b>开放时间</b>：全天开放。
 
@@ -474,28 +318,12 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 3-3211-0001；<br>
 网站：<a href="https://www.tokyostationcity.com/tc/" class="custom-link-3">东京车站</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.8254555927247!2d139.76449087664756!3d35.681299572587314!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bfbd89f700b%3A0x277c49ba34ed38!2z5Lic5Lqs56uZ!5e0!3m2!1szh-CN!2s!4v1752143038490!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的东京车站。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/8sCae7Y2LchvBP9N7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">东京车站</div>
-      <div class="map-card-address">1 Chome-9 Marunouchi, Chiyoda City, Tokyo 100-0005日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="tokyo-station" %}
 
 
 ### 西部区域
 
-#### <span style="color: orange;">涩谷</span>
+#### 涩谷
 
 广义上说，涩谷 (Shibuya) 其实指东京的涩谷区，包含很大一片区域。但为人们熟知的涩谷则是狭义上的，以涩谷站为中心辐射的由若干个街道组成的区域。人头攒动的涩谷站与涩谷中央广场几乎是东京最繁华的商业区，在节假日（寒暑假、新年）时尤为凸出。涩谷的中央广场每天都伴随着红绿灯在上演着人潮交错之戏。
 
@@ -510,23 +338,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 地址：Shibuya, Tokyo, Japan。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.7699875254775!2d139.69906087661167!3d35.6580382312464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b563b00109f%3A0x337328def1e2ab26!2sShibuya%20Station!5e0!3m2!1sen!2sus!4v1756436702527!5m2!1sen!2sus" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的涩谷站。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/ioYPwqh983sqYnzk8" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">涩谷站</div>
-      <div class="map-card-address">Shibuya, Tokyo, Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="shibuya-station" %}
 
 <div style="text-align: center; margin-bottom: 1em;">
   <button class="collapse-toggle real_or_virtual" style="width: 90%;"
@@ -537,39 +349,15 @@ permalink: /personal-tags/Japan-Tour-Plan
 </div>
 
 <div id="real_or_virtual_Shibuya" class="collapse-panel" hidden>
-  <div style="text-align: center;">
-    <a href="">
-    <img src="" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">涩谷站前广场。</figcaption>
-  </div>
-  <div style="text-align: center;">
-    <a href="">
-    <img src="" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">女神异闻录5：皇家版中的涩谷站前广场。</figcaption>
-  </div>
-  <div style="text-align: center;">
-    <a href="">
-    <img src="" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">涩谷中央大街。</figcaption>
-  </div>
-  <div style="text-align: center;">
-    <a href="">
-    <img src="" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">女神异闻录5：皇家版中的涩谷中央大街。</figcaption>
-  </div>
-    <div style="text-align: center;">
-    <a href="">
-    <img src="" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">涩谷忠犬八公像。</figcaption>
-  </div>
-  <div style="text-align: center;">
-    <a href="">
-    <img src="" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">女神异闻录5：皇家版中的涩谷忠犬八公像。</figcaption>
-  </div>
+  <p class="photo-gallery-note"><strong>图片待补</strong> · 涩谷站前广场。</p>
+  <p class="photo-gallery-note"><strong>图片待补</strong> · 女神异闻录5：皇家版中的涩谷站前广场。</p>
+  <p class="photo-gallery-note"><strong>图片待补</strong> · 涩谷中央大街。</p>
+  <p class="photo-gallery-note"><strong>图片待补</strong> · 女神异闻录5：皇家版中的涩谷中央大街。</p>
+    <p class="photo-gallery-note"><strong>图片待补</strong> · 涩谷忠犬八公像。</p>
+  <p class="photo-gallery-note"><strong>图片待补</strong> · 女神异闻录5：皇家版中的涩谷忠犬八公像。</p>
 </div>
 
-#### <span style="color: orange">明治神宫 (not visited)</span>
+#### 明治神宫 (not visited)
 
 明治神宫位于东京都涩谷区，是为了纪念明治天皇（即施行明治维新的天皇）与昭宪皇太后而建的神社。
 
@@ -583,23 +371,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 3-3379-5511；<br>
 网站与参拜指南：<a href="https://www.meijijingu.or.jp/" class="custom-link-3">明治神宫</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.024546820186!2d139.6967509766473!3d35.67639757258882!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cb79a4c26e5%3A0x8fca893849103f73!2z5piO5rK756We5a6r!5e0!3m2!1szh-CN!2s!4v1752253329868!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的明治神宫。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/2HoAxQHESBpLzvb46" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">明治神宫</div>
-      <div class="map-card-address">1-1 Yoyogikamizonocho, Shibuya, Tokyo 151-8557日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="meiji-shrine" %}
 
 <div style="text-align: center; margin-bottom: 1em;">
   <button class="collapse-toggle real_or_virtual" style="width: 90%;"
@@ -610,22 +382,20 @@ permalink: /personal-tags/Japan-Tour-Plan
 </div>
 
 <div id="real_or_virtual_Meiji_Shrine" class="collapse-panel" hidden>
-  <div style="text-align: center;">
-    <a href="/assets/images/Travel/Japan Tour Plan/Screenshot 2025-07-06 232155.webp">
-    <img src="/assets/images/Travel/Japan Tour Plan/Screenshot 2025-07-06 232155.webp" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em;">女神异闻录5：皇家版中的明治神宫。</figcaption>
-  </div>
+  {% photos %}
+- Screenshot 2025-07-06 232155.webp
+caption: 女神异闻录5：皇家版中的明治神宫。
+{% endphotos %}
 </div>
 
-#### <span style="color: orange">新宿</span>
+#### 新宿
 
 新宿 (Shinjuku), 即新宿区，是东京都的一个特别区，位于东京都中心以西，是东京都最为繁华的区之一。新宿区以新宿站为中心，在周围纵横数个街区内聚集了大量的购物中心、酒吧、棋牌室等娱乐场所，<span class="reveal-on-hover">作为新宿的特色，它还拥有东京最大的红灯区，</span>著名的歌舞伎町一番街就位于新宿。新宿与涩谷 (Shibuya), 池袋 (Ikebukuro) 并称为东京的三大副都心。
 
-<div style="text-align: center;">    
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-21 101401.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-21 101401.webp" alt="" style="max-width: 70%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">新宿的歌舞伎町一番街。</figcaption>
-</div>
+{% photos %}
+- 2025-06-21 101401.webp
+caption: 新宿的歌舞伎町一番街。
+{% endphotos %}
 
 <b>开放时间</b>：全天开放。<span class="reveal-on-hover">（当然是夜晚开放了！）</span>
 
@@ -635,23 +405,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 地址：〒160-0021 东京都新宿区<br>
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.246847669134!2d139.70057457664808!3d35.69554267258274!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cd84e865c35%3A0x33418e00dfeefac!2z5pel5pys44CSMTYwLTAwMjEg5Lic5Lqs6YO95paw5a6_5Yy65q2M6Iie5LyO55S6!5e0!3m2!1szh-CN!2s!4v1752335113818!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的新宿。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/EcsZzn3aJvGNF6r58" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">新宿</div>
-      <div class="map-card-address">Shinjuku, Tokyo 160-0021日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="shinjuku" %}
 
 <div style="text-align: center; margin-bottom: 1em;">
   <button class="collapse-toggle real_or_virtual" style="width: 90%;"
@@ -662,16 +416,14 @@ permalink: /personal-tags/Japan-Tour-Plan
 </div>
 
 <div id="real_or_virtual_Shinjuku" class="collapse-panel" hidden>
-  <div style="text-align: center;">
-    <a href="/assets/images/Travel/Japan Tour Plan/Screenshot 2025-07-06 231819.webp">
-    <img src="/assets/images/Travel/Japan Tour Plan/Screenshot 2025-07-06 231819.webp" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">女神异闻录5：皇家版中的新宿商业街。</figcaption>
-  </div>
-  <div style="text-align: center;">
-    <a href="/assets/images/Travel/Japan Tour Plan/2025-06-21 094702.webp">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-21 094702.webp" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em;">新宿街角一景。</figcaption>
-  </div>
+  {% photos %}
+- Screenshot 2025-07-06 231819.webp
+caption: 女神异闻录5：皇家版中的新宿商业街。
+{% endphotos %}
+  {% photos %}
+- 2025-06-21 094702.webp
+caption: 新宿街角一景。
+{% endphotos %}
 </div>
 
 <blockquote>
@@ -683,7 +435,7 @@ permalink: /personal-tags/Japan-Tour-Plan
   </p>
 </blockquote>
 
-#### <span style="color: orange">代代木公园 (not visited)</span>
+#### 代代木公园 (not visited)
 
 代代木公园位于东京都涩谷区，坐落在涩谷站北偏西的方位，是一座环境优美的大型城市公园。春天时，可在代代木公园赏樱花，平日也可以在代代木公园发现东京市井的各种活动与风情。
 
@@ -697,66 +449,29 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 3-3469-6081；<br>
 网站：<a href="https://www.tokyo-park.or.jp/park/format/index039.html" class="custom-link-3">代代木公园</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.2817097854436!2d139.6923906766472!3d35.670064872590835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cb479620a33%3A0x34bcc78ce7f8bf3e!2z5Luj5Luj5pyo5YWs5Zut!5e0!3m2!1szh-CN!2s!4v1752416802286!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的代代木公园。</figcaption>
-</div>
+{% include place-map.html id="yoyogi-park" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/Ybzah8j5Lu96B2iG6" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">代代木公园</div>
-      <div class="map-card-address">2 Chome-1 Yoyogikamizonocho, Shibuya City, Tokyo 151-0052日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">三轩茶屋 (not visited)</span>
+#### 三轩茶屋 (not visited)
 
 一个位于东京都世田谷区的看起来非常平常的区域，但同时又是人气非常高的住宅区。<span class="reveal-on-hover">（同时也是雨宫莲打工的卢布朗咖啡店所在地，“四轩茶屋”的现实原型。</span><span class="reveal-on-hover">可惜这次没有来得及去！！）</span>
 
 地址：〒154-0024 东京都世田谷区
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6484.899875553955!2d139.66283964789346!3d35.641284690400646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f49927231ef9%3A0xcc2931a04ac73fe6!2z5pel5pys44CSMTU0LTAwMjQg5Lic5Lqs6YO95LiW55Sw6LC35Yy65LiJ6L2p6Iy25bGL!5e0!3m2!1szh-CN!2s!4v1752418086506!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的三轩茶屋。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/2QHwGUoqTCcFEewG9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">三轩茶屋</div>
-      <div class="map-card-address">Setagaya City, Tokyo 154-0024日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="sangenjaya" %}
 
 
 
 ### 南部区域
 
-#### <span style="color: orange">东京塔</span>
+#### 东京塔
 
-东京塔（又称东京铁塔，日本电波塔），是东京都的一座电波塔，主要用于发射电视与广播信号。东京塔建于1958年，高332.9米，是日本第二高的建筑物，仅次于<a href="/tags/travel/Japan-Tour-Plan/#东京晴空塔天空树" class="custom-link-3">东京晴空塔</a>。东京塔以其简洁优美的外形，每年吸引了众多游客参观。<span class="reveal-on-hover">（同时也是众多日本电视剧、动漫、游戏的取景地！）</span>
+东京塔（又称东京铁塔，日本电波塔），是东京都的一座电波塔，主要用于发射电视与广播信号。东京塔建于1958年，高332.9米，是日本第二高的建筑物，仅次于<a href="#东京晴空塔天空树-not-visited" class="custom-link-3">东京晴空塔</a>。东京塔以其简洁优美的外形，每年吸引了众多游客参观。<span class="reveal-on-hover">（同时也是众多日本电视剧、动漫、游戏的取景地！）</span>
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 082811.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 082811.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 083211.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 083211.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">东京塔。</figcaption>
+{% photos %}
+- 2025-06-20 082811.webp
+- 2025-06-20 083211.webp
+caption: 东京塔。
+{% endphotos %}
 
 <b>开放时间</b>：9:00 a.m.-11:00 p.m.（最后入场时间为10:30 p.m.）
 
@@ -773,23 +488,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 3-3433-5111；<br>
 网站：<a href="https://cn.tokyotower.co.jp/" class="custom-link-3">东京塔</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.7479757770852!2d139.74285797664683!3d35.65858047259467!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bbd9009ec09%3A0x481a93f0d2a409dd!2z5Lic5Lqs6ZOB5aGU!5e0!3m2!1szh-CN!2s!4v1752419833639!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的东京塔。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/z1BtzYrJRSbMdN5s7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">东京塔</div>
-      <div class="map-card-address">4 Chome-2-8 Shibakoen, Minato City, Tokyo 105-0011日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="tokyo-tower" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -803,15 +502,14 @@ permalink: /personal-tags/Japan-Tour-Plan
   </p>
 </blockquote>
 
-#### <span style="color: orange">增上寺</span>
+#### 增上寺
 
 增上寺位于东京都港区，临近东京塔，是一座净土宗寺院，山号为三缘山。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 085532.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 085532.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">传统与现代：增上寺与其后的东京塔。</figcaption>
-</div>
+{% photos %}
+- 2025-06-20 085532.webp
+caption: 传统与现代：增上寺与其后的东京塔。
+{% endphotos %}
 
 <b>开放时间</b>：9:00 a.m.-5:00 p.m.
 
@@ -823,62 +521,27 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 3-3432-1431；<br>
 网站：<a href="https://www.zojoji.or.jp/" class="custom-link-3">增上寺</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.7926897702123!2d139.74571787664684!3d35.657478972594916!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bbe91676c0b%3A0x88a4a86ddb1dbd24!2z5aKe5LiK5a-6!5e0!3m2!1szh-CN!2s!4v1752666666548!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的增上寺。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/SrmvTkYAVRPvugb76" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">增上寺</div>
-      <div class="map-card-address">4 Chome-7-35 Shibakoen, Minato City, Tokyo 105-0011日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="zojoji-temple" %}
 
 ### 其他区域
 
 
-#### <span style="color: orange">日本航空与全日空航空机库</span>
+#### 日本航空与全日空航空机库
 
 参观位于东京羽田空港的日本航空 (JAL) 和全日空 (ANA) 的机库，实地探索机库的组成、作用，了解飞机的维护和保养过程，近距离感受代表了人类现代航空工业技术的天空机器！
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3570.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3570.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3585.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3585.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3590.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3590.webp" alt="Image 3">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3593.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3593.webp" alt="Image 4">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3595.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3595.webp" alt="Image 5">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3601.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3601.webp" alt="Image 6">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3603.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3603.webp" alt="Image 7">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3606.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3606.webp" alt="Image 8">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3610.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3610.webp" alt="Image 9">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">日本航空机库之旅。</figcaption>
+{% photos %}
+- IMG_3570.webp
+- IMG_3585.webp
+- IMG_3590.webp
+- IMG_3593.webp
+- IMG_3595.webp
+- IMG_3601.webp
+- IMG_3603.webp
+- IMG_3606.webp
+- IMG_3610.webp
+caption: 日本航空机库之旅。
+{% endphotos %}
 
 <div style="margin-bottom: 0.5em;"><b>开放时间与预约信息</b>：</div>
 
@@ -896,23 +559,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 3-5460-3755；<br>
 网站：<a href="https://www.jal.co.jp/kengaku/" class="custom-link-3">日本航空官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3246.493231819025!2d139.78404829013283!3d35.541519002068206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601865c4fe3606d1%3A0x113bcf8ac76912ec!2sJAL%20Sky%20Museum!5e0!3m2!1szh-CN!2s!4v1752668669629!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的日本航空机库。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/J8zNUWcRrvZ5UC5k9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">日本航空机库</div>
-      <div class="map-card-address">JALメインテナンスセンタ, 1, 3 Chome-5-1 Hanedakuko, Ota City, Tokyo 144-0041日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="japan-airlines-hangar" %}
 
 <div style="margin-bottom: 0.5em;"><b>全日空航空机库 (ANA Blue Hanger)</b>：</div>
 
@@ -931,25 +578,9 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 3-6700-2222；<br>
 网站：<a href="https://www.anahd.co.jp/group/tour/ana-blue-hangar/" class="custom-link-3">全日空航空官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3246.648287094472!2d139.79091277664264!3d35.537688272634114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018641346eb558f%3A0xfc2324997c40613f!2sANA%20Aircraft%20Hangar!5e0!3m2!1szh-CN!2s!4v1752668535570!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的全日空航空机库。</figcaption>
-</div>
+{% include place-map.html id="ana-aircraft-hangar" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/YnATACjY5Hjq5Fzr5" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">全日空航空机库。</div>
-      <div class="map-card-address">Component Maintenance Building, 3 Chome-5-5 Hanedakuko, Ota City, Tokyo 144-0041日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">三鹰之森吉卜力美术馆</span>
+#### 三鹰之森吉卜力美术馆
 
 三鹰之森吉卜力美术馆位于东京都三鹰市，是由著名动画制作工作室吉卜力工作室的创始人宫崎骏所创办的动画美术馆与博物馆，其中包含了大量宫崎骏动画元素。<span class="reveal-on-hover">绝对是能让宫崎骏动画的粉丝怦然心动的美术馆！！</span>
 
@@ -971,25 +602,9 @@ permalink: /personal-tags/Japan-Tour-Plan
 地址：1 Chome-1-83 Shimorenjaku, Mitaka, Tokyo 181-0013日本；<br>
 网站：<a href="https://www.ghibli-museum.jp/" class="custom-link-3">三鹰之森吉卜力美术馆</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.2185968597164!2d139.567856776648!3d35.69623797258247!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018ee34e5038c2d%3A0x4de155903f849205!2z5LiJ6bmw5LmL5qOu5ZCJ5Y2c5Yqb576O5pyv6aaG!5e0!3m2!1szh-CN!2s!4v1752769921672!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的三鹰之森吉卜力美术馆。</figcaption>
-</div>
+{% include place-map.html id="ghibli-museum-mitaka" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/eExLDwS6VNPnjZXS9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">三鹰之森吉卜力美术馆</div>
-      <div class="map-card-address">1 Chome-1-83 Shimorenjaku, Mitaka, Tokyo 181-0013日本</div>
-    </div>
-  </a>
-</div>
-
-## <span style="color: #7F82BB;">富士山地区</span>
+## 富士山地区
 
 <div class="my_section_hero" style="">
   <div class="my_section_hero_image image-light" style="background-image: url('/assets/images/Travel/Japan Tour Plan/IMG_3969_revised.webp')"></div>
@@ -1003,7 +618,7 @@ permalink: /personal-tags/Japan-Tour-Plan
   <b>富士山，位于日本中部的静冈县、山梨县，距离东京约80公里。“<em>谁能凭爱意要富士山私有。</em>”走在富士山前，你知道她永远是浪漫的，携樱花飘过一春又一春；你知道她永远是真诚的，将自己完整地展现在每一个欣赏它她的人面前；你也知道，她永远是善良的，静静地就在那里，纵然听着山脚下来去的人们对她的是非议论，将自己的祝福送到她喜欢的城市、村庄中。</b>
 </div>
 
-### <span style="color: orange">富士山</span>
+### 富士山
 
 <div style="margin-top: 1em; margin-bottom: 1em; color: gray;">
   <em >攀登富士山一次的人是智者，再攀登一次的人则是愚者。——日本谚语</em>
@@ -1011,24 +626,18 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 闻名世界的富士山 (ふじさん, the Mount Fuji) 位于东京西南方向约80公里处，横跨静冈县与山梨县，主峰海拔3776米，是日本的最高峰。富士山是日本的象征之一，自古就在日本人民心中拥有崇高的地位，出现在大量日本古代的文献、诗歌、绘画等作品中。富士山与浅间神社于2013年被列入世界文化遗产。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-22 110128.jpg">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-22 110128.jpg" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">封面图之一：富士山与浅间神社同框。据 (ptr) 称是谈起日本时大多数人脑海中第一个浮现出的画面。</figcaption>
-</div>
+{% photos %}
+- 2025-06-22 110128.jpg
+caption: 封面图之一：富士山与浅间神社同框。据 (ptr) 称是谈起日本时大多数人脑海中第一个浮现出的画面。
+{% endphotos %}
 
 “合目”是日语中的一个单位，一合目表示从山脚到山顶高度的十分之一。富士山拥有路况良好的上山公路，可从山脚乘车（或自驾）到达富士山五合目，一路上有众多标志与观景台可打卡。富士山五合目是富士山景区最大的休息、补充营地，有着许多食品店与纪念品商店，同时还拥有富士邮便局与富士山小御岳神社！<span class="info_span" style="">对于不要求到达富士山顶的游客而言，富士山五合目非常适合作为富士山景区的最终目的地。</span>
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-22 133115.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-22 133115.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-22 134414.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-22 134414.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">从富士山五合目拍摄的天空与富士山。<em >所见宛如天境。</em></figcaption>
+{% photos %}
+- 2025-06-22 133115.webp
+- 2025-06-22 134414.webp
+caption: 从富士山五合目拍摄的天空与富士山。<em >所见宛如天境。</em>
+{% endphotos %}
 
 富士山同时是观赏日出与日落的好去处，对于喜欢挑战的登山者，富士山顶也是值得发起挑战的地点。登顶富士山的路线大致有四条：须走路线、富士宫路线、御殿场路线和吉田路线。所有路线都从富士山的五合目开始。（并不一定是上述提到的富士山五合目！富士山的五合目可以有很多个。）下述有关路线的内容摘选自<a href="https://www.japan-travel.cn/spot/1308/" class="custom-link-3">日本国家旅游局</a>。
 
@@ -1194,66 +803,26 @@ permalink: /personal-tags/Japan-Tour-Plan
 鎌岩馆位于七合目，海拔高度为2790米。距离吉田五合目，仅有一两个小时的路程。平日的住宿价格从7300日元起，包含一餐。双层床宿舍、私人房间或单人间均提供睡袋与床垫。</p>
 </div>
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13015.197565360477!2d138.71706367403974!3d35.360624563076406!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6019629a42fdc899%3A0xa6a1fcc916f3a4df!2sMount%20Fuji!5e0!3m2!1sen!2s!4v1753872264241!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的富士山。</figcaption>
-</div>
+{% include place-map.html id="mount-fuji" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/myDySTzYZpiHhhnZ7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">富士山</div>
-      <div class="map-card-address">Kitayama, Fujinomiya, Shizuoka 418-0112日本</div>
-    </div>
-  </a>
-</div>
-
-### <span style="color: orange">富士五湖</span>
+### 富士五湖
 
 富士五湖是位于富士山靠近山梨县一侧的五个由富士山喷发而行程的湖泊，包括河口湖、山中湖、西湖、精进湖和本栖湖。其中山中湖附近有许多度假酒店与餐馆，可作为游玩富士山地区时的落脚点。（另一可能的行程规划则是居住在东京，白天乘坐巴士前往富士山地区游玩。）
 
 富士五湖同时是极佳的、恰到好处的欣赏富士山的地点，非常适合作为富士山之旅的“前菜”。富士五湖附近有修建良好的公路，对于拥有国际驾照 (international driving permit, IDP) 的游客而言，自驾富士五湖无疑是绝佳的选择。（富士山五合目也可自驾到达。）<span class="reveal-on-hover">（对不起, ptr!）</span>
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3940.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3940.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3954.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3954.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-21 201158.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-21 201158.webp" alt="Image 3">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3969.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3969.webp" alt="Image 4">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">山中湖附近景观。</figcaption>
+{% photos %}
+- IMG_3940.webp
+- IMG_3954.webp
+- 2025-06-21 201158.webp
+- IMG_3969.webp
+caption: 山中湖附近景观。
+{% endphotos %}
 
 <b>地图位置（以山中湖为例）</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d52022.584524549064!2d138.8287975802826!3d35.41983427485513!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6019656f7e289dd5%3A0xee8e28a0ba717347!2sYamanakako%2C%20Minamitsuru%20District%2C%20Yamanashi%2C%20Japan!5e0!3m2!1sen!2s!4v1754158261533!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的山中湖。</figcaption>
-</div>
+{% include place-map.html id="lake-yamanaka" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/S3R2TjDgFzLANr6s7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">山中湖</div>
-      <div class="map-card-address">Minamitsuru District, Yamanashi, Yamanashi 401-0304日本</div>
-    </div>
-  </a>
-</div>
-
-<span class="warning_span" style=""><span style="color: red"><b>注</b></span>：国际驾照仅由日内瓦公约框架内的国家颁发。中国既不在日内瓦公约框架内，其驾照也不被日本认可。因此仅持有中国驾照的游客无法在日本租车。</span>
+<div class="warning_span" markdown="span"><strong>注：</strong>国际驾照仅由日内瓦公约框架内的国家颁发。中国既不在日内瓦公约框架内，其驾照也不被日本认可。因此仅持有中国驾照的游客无法在日本租车。</div>
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -1295,24 +864,22 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 
 <div id="kyoto_route" class="collapse-panel" hidden>
-  <div style="text-align: center;">
-    <a href="/assets/images/Travel/Japan Tour Plan/kyoto_brief.jpg">
-    <img src="/assets/images/Travel/Japan Tour Plan/kyoto_brief.jpg" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">京都日程与景区地图。Credit: Vincent.</figcaption>
-  </div>
+  {% photos type="diagram" %}
+- kyoto_brief.jpg
+caption: 京都日程与景区地图。Credit: Vincent.
+{% endphotos %}
 </div>
 
 ### 中部区域
 
-#### <span style="color: orange;">清水寺</span>
+#### 清水寺
 
 清水寺位于京都市东山区，建于公元778年，是京都最古老的寺院。它山号为音羽山，主要供奉千手观音。清水寺是京都最为有名的景点之一，它的本堂（即正殿）是每个前往清水寺的游客必然打卡的地点。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-23 081428.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-23 081428.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">清水寺的本堂。</figcaption>
-</div>
+{% photos %}
+- 2025-06-23 081428.webp
+caption: 清水寺的本堂。
+{% endphotos %}
 
 从清水寺本堂旁的小路下去，有清水寺后山的山泉水可以喝。请遵守使用寺院中泉水的礼仪！
 
@@ -1330,33 +897,16 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-551-1234；<br>
 网站：<a href="https://www.kiyomizudera.or.jp/" class="custom-link-3">清水寺</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3268.4808590851726!2d135.78208071255537!3d34.994666172703305!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600108d385dcfb07%3A0x62af658650c434ba!2sKiyomizu-dera!5e0!3m2!1sen!2s!4v1754407421557!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的清水寺。</figcaption>
-</div>
+{% include place-map.html id="kiyomizu-dera" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/tAz1KwzppXXDf5fs9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">清水寺</div>
-      <div class="map-card-address">1 Chome-294 Kiyomizu, Higashiyama Ward, Kyoto, 605-0862日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange;">三十三间堂</span>
+#### 三十三间堂
 
 三十三间堂位于京都市东山区，建于1164年，是天台宗妙法院的境外佛堂。“间”是日本的长度单位，一间约合1.8米。江户年代以前三十三间堂约59.4米长，故得名。三十三间堂的本堂中展出了大量保存完好的木制雕刻千手观音像，是难得一见的珍品。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4147.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4147.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">雨中，三十三间堂外庭院景色。<span class="warning_span" style="">三十三间堂内部禁止拍照摄影</span>。</figcaption>
-</div>
+{% photos %}
+- IMG_4147.webp
+caption: 雨中，三十三间堂外庭院景色。<span class="warning_span">三十三间堂内部禁止拍照摄影</span>。
+{% endphotos %}
 
 <b>开放时间</b>：8:30 a.m.-5:00 p.m.
 
@@ -1370,41 +920,23 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-561-0467；<br>
 网站：<a href="https://www.sanjusangendo.jp/" class="custom-link-3">三十三间堂</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3268.7516698360705!2d135.76913231255503!3d34.98788447270555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600108ca8f9b80b3%3A0xaa2b01ebdb651688!2sSanj%C5%ABsangend%C5%8D%20Temple!5e0!3m2!1sen!2s!4v1754408152609!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的三十三间堂。</figcaption>
-</div>
+{% include place-map.html id="sanjusangendo" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/aiZ2Ekoynu9AkZW27" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">三十三间堂</div>
-      <div class="map-card-address">657 Sanjusangendo Mawaricho, Higashiyama Ward, Kyoto, 605-0941日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange;">南禅寺</span>
+#### 南禅寺
 
 南禅寺位于京都市东山区，建于1291年，侍奉释迦如来，山号为瑞龙山。三门是南禅寺的正门，雄伟且富有日本、中国的古代建筑的气息，其房梁上的固定结构也值得观察一番。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4159.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4159.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">南禅寺的三门。</figcaption>
-</div>
+{% photos %}
+- IMG_4159.webp
+caption: 南禅寺的三门。
+{% endphotos %}
 
 南禅寺院内的琵琶湖疏水水路阁遗迹也颇有意思。它最初由田边朔郎设计用于给周边众多的日本庭院供水，并在1888年建造完成。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4165.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4165.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">琵琶湖疏水水路阁遗迹。</figcaption>
-</div>
+{% photos %}
+- IMG_4165.webp
+caption: 琵琶湖疏水水路阁遗迹。
+{% endphotos %}
 
 <b>开放时间</b>：8:40 a.m.-5:00 p.m.
 
@@ -1418,36 +950,19 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-771-0365；<br>
 网站：<a href="https://nanzenji.or.jp/" class="custom-link-3">南禅寺</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.8118881128767!2d135.79190381255577!3d35.011413772697665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600109217397fbfd%3A0x38b339a4c7e7004d!2sNanzen-ji!5e0!3m2!1sen!2s!4v1754504328683!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的南禅寺。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/AEVKm8zcWM6o5pMZ8" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">南禅寺</div>
-      <div class="map-card-address">86 Nanzenji Fukuchicho, Sakyo Ward, Kyoto, 606-8435日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="nanzen-ji" %}
 
 
-#### <span style="color: orange;">禅林寺（永观堂）</span>
+#### 禅林寺（永观堂）
 
 禅林寺又称永观堂、无量寿院，它位于京都市左京区，与南禅寺相距不远。禅林寺的具体的建造时间不详，但最早的有关它的历史记载可追溯到853年。禅林寺侍奉阿弥陀如来，山号为圣众来迎山。
 
 禅林寺最为美丽的季节是秋季，届时禅林寺内枫叶飘飘，使人恍如隔世。禅林寺内有可以进入的日式建筑，在内部可以仔细地揣摩它置身其中的日本庭园。建筑还通往南禅寺的本堂，可以欣赏幽静庄严的僧人修习之所与精美的佛像。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4190.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4190.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">在建筑内拍摄的南禅寺内的庭院。</figcaption>
-</div>
+{% photos %}
+- IMG_4190.webp
+caption: 在建筑内拍摄的南禅寺内的庭院。
+{% endphotos %}
 
 <b>开放时间</b>：9:00 a.m.-4:00 p.m
 
@@ -1474,25 +989,9 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-761-0007；<br>
 网站：<a href="https://www.eikando.or.jp/" class="custom-link-3">禅林寺</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.6744252151934!2d135.79157851255573!3d35.014854272696375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60010918b2b38d17%3A0x1c9705a093b0ad54!2sEikand%C5%8D%20Temple!5e0!3m2!1sen!2s!4v1754506227013!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的禅林寺。</figcaption>
-</div>
+{% include place-map.html id="zenrin-ji" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/eVs4Jq1rjByPCeZK7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">禅林寺</div>
-      <div class="map-card-address">48 Eikandocho, Sakyo Ward, Kyoto, 606-8445日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">平安神宫 (not visited)</span>
+#### 平安神宫 (not visited)
 
 平安神宫是位于京都市左京区的神宫。“平安”，即平安京，是京都的旧称。它于1895年庆祝平安京建立1100周年时建成，是平安京大内里正厅朝堂院的八分之五比例的复制品。
 
@@ -1506,25 +1005,9 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-761-0221；<br>
 网站：<a href="https://www.heianjingu.or.jp/" class="custom-link-3">平安神宫</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.629354157871!2d135.7798460125557!3d35.01598227269595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600108e5187cc88d%3A0x75bed992d897454f!2sHeian%20Jingu%20Shrine!5e0!3m2!1sen!2s!4v1754589374143!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的平安神宫。</figcaption>
-</div>
+{% include place-map.html id="heian-shrine" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/4aihFpCUbGHRe8sa8" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">平安神宫</div>
-      <div class="map-card-address">97 Okazaki Nishitennocho, Sakyo Ward, Kyoto, 606-8341日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">八坂神社 (not visited)</span>
+#### 八坂神社 (not visited)
 
 八坂神社是位于京都市东山区的神社，建于656年。总本社的祇园祭是日本最大的祭典之一。八坂神社夜晚有漂亮的灯笼可以观赏。
 
@@ -1538,23 +1021,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-561-6155；<br>
 网站：<a href="https://www.yasaka-jinja.or.jp/" class="custom-link-3">八坂神社</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3495.9384310754117!2d135.7759138611646!3d35.00390686112349!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60010879a010eca9%3A0xc77ac89d5a241ae9!2sYasaka%20Shrine!5e0!3m2!1sen!2s!4v1754589610364!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的京都八坂神社。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/CfY57nFVCXSq7sr3A" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">京都八坂神社</div>
-      <div class="map-card-address">625 Gionmachi Kitagawa, Higashiyama Ward, Kyoto, 605-0073日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="yasaka-shrine" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -1572,41 +1039,26 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 ### 北部区域
 
-#### <span style="color: orange">京都御苑-京都迎宾馆</span>
+#### 京都御苑-京都迎宾馆
 
 京都的国宾馆，位于京都市上京区京都御苑内部。京都迎宾馆建于2005年，用于接待外国元首等重要访客，在不接待重要来宾时也开放给公众参观。
 
 京都迎宾馆内部装饰是十分典型的日本和室风格。大到挂画、地板、屋顶，小到花纹、灯光角度、桌椅排布，京都迎宾馆可以称为无微不至地精心装饰了每一个细节。迎宾馆内有多个房间，它们的用途在访客来临时不尽相同，但都以“XX之间”命名。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4560.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4560.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4581.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4581.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4580.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4580.webp" alt="Image 3">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4559.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4559.webp" alt="Image 4">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左上</b>：夕映之间。夕映之间是访客来访时落脚休息的地方，其左右两面墙上各绘有一幅山与夕阳同框之景，两座山是京都市东西边真实存在的两座山。<b>右上</b>：藤之间。藤之间是宾客来访时召开会议的场所。“藤”即紫藤，与房间内的画相呼应（即图片中的画）。<b>左下</b>：藤之间的侧面墙。墙上有由传统手艺人亲手刻画的“截金”。<b>右下</b>：迎宾馆内的走廊，各种物品摆放考究。</figcaption>
+{% photos %}
+- IMG_4560.webp | 夕映之间。夕映之间是访客来访时落脚休息的地方，其左右两面墙上各绘有一幅山与夕阳同框之景，两座山是京都市东西边真实存在的两座山。
+- IMG_4581.webp | 藤之间。藤之间是宾客来访时召开会议的场所。“藤”即紫藤，与房间内的画相呼应（即图片中的画）。
+- IMG_4580.webp | 藤之间的侧面墙。墙上有由传统手艺人亲手刻画的“截金”。
+- IMG_4559.webp | 迎宾馆内的走廊，各种物品摆放考究。
+{% endphotos %}
 
 除室内的各种精美装饰，迎宾馆也拥有相当丰富的日式庭院景观。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4583.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4583.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4585.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4585.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">迎宾馆内的日本庭园。庭院内的池塘、石头、树木、鱼都由专人打理。</figcaption>
+{% photos %}
+- IMG_4583.webp
+- IMG_4585.webp
+caption: 迎宾馆内的日本庭园。庭院内的池塘、石头、树木、鱼都由专人打理。
+{% endphotos %}
 
 京都迎宾馆在历史上曾接待了众多国家元首等政府高官，具体历史可参见<a href="https://www.geihinkan.go.jp/zh-cn/kyoto/" class="custom-link-3">京都迎宾馆官网</a>。
 
@@ -1620,38 +1072,16 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-223-2301；<br>
 网站：<a href="https://www.geihinkan.go.jp/zh-cn/kyoto/" class="custom-link-3">京都迎宾馆</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.2697992094318!2d135.76288801255603!3d35.02497977269289!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600109142639b8df%3A0x2bb6a17e05508b21!2sKyoto%20State%20Guest%20House!5e0!3m2!1sen!2s!4v1754672380969!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的京都迎宾馆。</figcaption>
-</div>
+{% include place-map.html id="kyoto-state-guest-house" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/PChVQuwrHAdMiEbB9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">京都迎宾馆</div>
-      <div class="map-card-address">23 Kyotogyoen, Kamigyo Ward, Kyoto, 602-0881日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">二条城</span>
+#### 二条城
 
 二条城建于1603年，位于京都市中京区。二条城是江户幕府初代德川家康在京都落脚、住宿以及拜见天皇的地方。1867年，著名的“大政奉还”仪式在二条城举行，标志着日本长达682年的幕府时代结束。广义上，二条城代指每一任幕府将军在京都的住所，因此其位置上在历史上发生过多次变化。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4348.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4348.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4350.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4350.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左</b>：二条城的“唐门”，据称是仿照唐代时的大门的结构建造的。<b>右</b>：二条城的“二之丸御殿”外景。<span class="warning_span" style="">二之丸御殿内部禁止拍照摄影</span>。</figcaption>
+{% photos %}
+- IMG_4348.webp | 二条城的“唐门”，据称是仿照唐代时的大门的结构建造的。
+- IMG_4350.webp | 二条城的“二之丸御殿”外景。<span class="warning_span">二之丸御殿内部禁止拍照摄影</span>。
+{% endphotos %}
 
 <b>开放时间</b>：8:45 a.m.-5:00 p.m. （4:00 p.m.停止入城。）
 
@@ -1673,25 +1103,9 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-841-0096；<br>
 网站：<a href="https://nijo-jocastle.city.kyoto.lg.jp/" class="custom-link-3">元离宫二条城官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.7068722629842!2d135.74354952957026!3d35.014042196021265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600107d40a2b9b0b%3A0x106b8759906a2f2f!2sNij%C5%8D%20Castle!5e0!3m2!1sen!2s!4v1754759290023!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的二条城。</figcaption>
-</div>
+{% include place-map.html id="former-imperial-palace-nijo-castle" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/E7XMFzifom2FykNE9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">元离宫二条城</div>
-      <div class="map-card-address">541 Nijojocho, Nakagyo Ward, Kyoto, 604-8301日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">晴明神社 (not visited)</span>
+#### 晴明神社 (not visited)
 
 晴明神社是位于京都市上京区，供奉阴阳师安倍晴明的神社。
 
@@ -1705,38 +1119,16 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-441-6460；<br>
 网站：<a href="https://www.seimeijinja.jp/" class="custom-link-3">晴明神社官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.1585059593817!2d135.74859991268823!3d35.02776436547812!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600107df798f7951%3A0xf28aea911a6811d0!2sSeimei%20Shrine!5e0!3m2!1sen!2s!4v1754760474467!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的晴明神社。</figcaption>
-</div>
+{% include place-map.html id="seimei-shrine" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/kSCpds5PYwUfdQ5x6" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">晴明神社</div>
-      <div class="map-card-address">806 Seimeicho, Kamigyo Ward, Kyoto, 602-8222日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">北野天满宫</span>
+#### 北野天满宫
 
 北野天满宫是位于京都市上京区的神社。它供奉学问之神菅原道真，相当于日本的文庙，适合在此求学业御守り。<span class="reveal-on-hover">你会许什么愿呢？</span>
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4337.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4337.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4343.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4343.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左</b>：北野天满宫的主殿；<b>右</b>：北野天满宫的大门。</figcaption>
+{% photos %}
+- IMG_4337.webp | 北野天满宫的主殿。
+- IMG_4343.webp | 北野天满宫的大门。
+{% endphotos %}
 
 <b>开放时间</b>：7:00 a.m.-8:00 p.m.
 
@@ -1748,33 +1140,16 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-461-0005；<br>
 网站：<a href="https://kitanotenmangu.or.jp/" class="custom-link-3">北野天满宫官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.022061143062!2d135.73024642957301!3d35.031177995079325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600107ed7bf0e06d%3A0x5b26fec16c2eee1a!2sKitano%20Tenmangu%20Shrine!5e0!3m2!1sen!2s!4v1754842182882!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的北野天满宫。</figcaption>
-</div>
+{% include place-map.html id="kitano-tenmangu-shrine" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/jXHedqrnDZP3rLK36" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">北野天满宫</div>
-      <div class="map-card-address">Bakurocho, Kamigyo Ward, Kyoto, 602-8386日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">金阁寺（鹿苑寺）</span>
+#### 金阁寺（鹿苑寺）
 
 金阁寺（又称鹿苑寺）位于京都市北区。它是足利义满的别墅，后改为禅寺。金阁寺的最主要建筑物是舍利殿，其外层在20世纪80年代使用金漆与金箔重新装饰，使用了约1.6吨纯黄金，现价值约1.7亿美元。如此高价值的的物体赫然出现在眼前，很难不让人感叹！
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4315.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4315.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">金阁寺的舍利殿。</figcaption>
-</div>
+{% photos %}
+- IMG_4315.webp
+caption: 金阁寺的舍利殿。
+{% endphotos %}
 
 <b>开放时间</b>：9:00 a.m.-5:00 p.m.
 
@@ -1786,23 +1161,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-461-0013；<br>
 网站：<a href="https://www.shokoku-ji.jp/kinkakuji/" class="custom-link-3">金阁寺官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3266.694399992132!2d135.72666281268883!3d35.039374364849955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001a820c0eb46bd%3A0xee4272b1c22645f!2sKinkaku-ji!5e0!3m2!1sen!2s!4v1754845869173!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的金阁寺。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/819gp3mqFrvK6TNs6" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">鹿苑金阁寺</div>
-      <div class="map-card-address">1 Kinkakujicho, Kita Ward, Kyoto, 603-8361日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="rokuon-ji-kinkaku-ji" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -1813,30 +1172,23 @@ permalink: /personal-tags/Japan-Tour-Plan
   </p>
 </blockquote>
 
-#### <span style="color: orange">银阁寺（慈照寺）</span>
+#### 银阁寺（慈照寺）
 
 银阁寺（本名慈照寺）位于京都市左京区，创立者为室町幕府将军足利义政，山号为东山。由于寺内的观音殿被称为“银阁”，因此得名，与金阁寺（鹿苑寺）遥相呼应。相较于金阁寺的辉煌，银阁寺则以它朴素而优雅的建筑与庭院闻名。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4244.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4244.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4239.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4239.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左</b>：银阁寺。<b>右</b>：于银阁寺后山拍摄的银阁寺全貌。</figcaption>
+{% photos %}
+- IMG_4244.webp | 银阁寺。
+- IMG_4239.webp | 于银阁寺后山拍摄的银阁寺全貌。
+{% endphotos %}
 
 <b>开放时间</b>：8:30 a.m.-5:00 p.m. <span class="warning_span" style="">（观音殿内部不对外开放。）</span>
 
 <b>门票</b>：¥500 （中小学生与行动不便人士可携带证件或提前邮递申请以获得减免。）
 
 <b>景区地图</b>：
-<div style="text-align: center; margin-bottom: 1.3em;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-23 150637.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-23 150637.webp" alt="" style="max-width: 90%; height: auto;"></a>
-</div>
+{% photos type="diagram" alt="银阁寺景区地图" %}
+- 2025-06-23 150637.webp
+{% endphotos %}
 
 <b>预计游览时间</b>：1小时。
 
@@ -1844,27 +1196,11 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-771-5725；<br>
 网站：<a href="https://www.shokoku-ji.jp/ginkakuji/" class="custom-link-3">银阁寺官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.188033518328!2d135.79332952957245!3d35.02702559530773!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600109050b426fe1%3A0x258aca1ce888abc9!2sHigashiyama%20Jisho-ji!5e0!3m2!1sen!2s!4v1754845204919!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的银阁寺。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/thxqfDr1KJyEvKv49" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">慈照银阁寺</div>
-      <div class="map-card-address">Kyoto, Sakyo Ward, 606-8402日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="jisho-ji-ginkaku-ji" %}
 
 ### 东北区域
 
-#### <span style="color: orange">三千院 (not visited)</span>
+#### 三千院 (not visited)
 
 三千院位于京都市左京区，建于8世纪，侍奉药师如来，山号为鱼山，拥有美丽典雅的庭院。
 
@@ -1881,25 +1217,9 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-744-2531；<br>
 网站：<a href="http://www.sanzenin.or.jp/" class="custom-link-3">三千院官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.4785192309564!2d135.83182551269053!3d35.119730360498494!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001a0d6590baa13%3A0x532a08b9f00f2f34!2sSanzen-in%20Temple!5e0!3m2!1sen!2s!4v1754931944382!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的三千院。</figcaption>
-</div>
+{% include place-map.html id="sanzen-in" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/cfpdUtn6czHemEQn9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">三千院</div>
-      <div class="map-card-address">540 Ohararaikoincho, Sakyo Ward, Kyoto, 601-1242日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">寂光院 (not visited)</span>
+#### 寂光院 (not visited)
 
 寂光院是位于京都市左京区的寺院，侍奉地藏菩萨，山号为清香山。同样拥有美丽典雅的庭院，且其位置恰在三千院对面，可以顺便一去。
 
@@ -1917,44 +1237,19 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-744-3341；<br>
 网站：<a href="https://www.jakkoin.jp/" class="custom-link-3">寂光院官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.303288465459!2d135.81616872958853!3d35.124104289964855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001a6d1d12f79d5%3A0xe7ccd5037dd114a2!2sJakk%C5%8D-in%20Temple!5e0!3m2!1sen!2s!4v1754932792585!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的寂光院。</figcaption>
-</div>
+{% include place-map.html id="jakkoin" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/TnEP3VbNctRuZkYg9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">寂光院</div>
-      <div class="map-card-address">676 Oharakusaocho, Sakyo Ward, Kyoto, 601-1248日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">贵船神社</span>
+#### 贵船神社
 
 位于京都市左京区北边的神社。贵船神社被京都北部的群山环绕，环境颇为幽静。走在山路两旁，不时有色彩鲜明的灯笼出现，给人柳暗花明之感。位于最高处的奥宫（贵船神社的主殿）更是被数棵参天大树隐匿其中。站在神社前，似能被神明点醒。这里还有特色的<span class="info_span" style="">水占卜</span>可供体验。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4383.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4383.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4388.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4388.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4398.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4398.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4395.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4395.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">贵船神社景观。<b>左上</b>：贵船神社前的山路；<b>右上</b>：贵船神社的其中一间；<b>左下</b>：奥宫（即贵船神社的主殿）的正门；<b>右下</b>：奥宫。</figcaption>
+{% photos %}
+- IMG_4383.webp | 贵船神社前的山路。
+- IMG_4388.webp | 贵船神社的其中一间。
+- IMG_4398.webp | 奥宫（即贵船神社的主殿）的正门。
+- IMG_4395.webp | 奥宫。
+caption: 贵船神社景观。
+{% endphotos %}
 
 <b>开放时间</b>：6:00 a.m.-8:00 p.m.
 
@@ -1966,28 +1261,12 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-741-2016；<br>
 网站：<a href="https://kifunejinja.jp/" class="custom-link-3">贵船神社官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.3837776744354!2d135.76032981269046!3d35.12209526037053!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001a608f30a9109%3A0x1d021ae4b564548b!2sKifune%20Shrine!5e0!3m2!1sen!2s!4v1755019916880!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的贵船神社。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/jHT3vJD548Kb87h78" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">贵船神社</div>
-      <div class="map-card-address">180 Kuramakibunecho, Sakyo Ward, Kyoto, 601-1112日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="kifune-shrine" %}
 
 
 ### 西部区域
 
-#### <span style="color: orange">嵯峨岚山</span>
+#### 嵯峨岚山
 
 岚山是位于京都市西北部的一片区域，拥有低矮的丘陵和茂密的竹林。岚山地区是观赏樱花与枫叶的好地点。整个岚山地区包含多个景点。
 
@@ -2002,11 +1281,10 @@ permalink: /personal-tags/Japan-Tour-Plan
 <div id="arashiyama_scenery_1" class="collapse-panel" hidden>
 <p>岚山竹林小径位于天龙寺旁，距离地铁站约15分钟步行距离。竹林小径是岚山的必打卡景点之一，（在没有人时）曲径幽深，颇有美感。</p>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4282.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4282.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1em;">岚山竹林小径。</figcaption>
-</div>
+{% photos %}
+- IMG_4282.webp
+caption: 岚山竹林小径。
+{% endphotos %}
 
 <p><b>开放时间</b>：全天开放。</p>
 
@@ -2017,29 +1295,14 @@ permalink: /personal-tags/Japan-Tour-Plan
 <p>地址：Sagaogurayama Tabuchiyamacho, Ukyo Ward, Kyoto, 616-8394日本；<br>
 网站：<a href="https://ja.kyoto.travel/tourism/single01.php?category_id=8&tourism_id=2683" class="custom-link-3">竹林小径介绍</a>。</p>
 
-<p><b>地图位置</b>：</p>
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.5957580801587!2d135.6687210126882!3d35.01682306606968!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001abebbf5c8bad%3A0xfb9ffc7bbdd67cdd!2sArashiyama%20Bamboo%20Forest!5e0!3m2!1sen!2s!4v1755101147879!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的竹林小径。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/VkErgiFfPBG3ydV37" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">竹林小径</div>
-      <div class="map-card-address">Sagaogurayama Tabuchiyamacho, Ukyo Ward, Kyoto, 616-8394日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="arashiyama-bamboo-grove" %}
 
 </div>
 
 <div style="text-align: center; margin-bottom: 1em;">
   <button class="collapse-toggle" style=""
         aria-expanded="false"
+        id="天龙寺"
         aria-controls="arashiyama_scenery_2">
   <span style="font-family: 'ChineseFont';"><b>天龙寺</b></span>
 </button>
@@ -2048,11 +1311,10 @@ permalink: /personal-tags/Japan-Tour-Plan
 <div id="arashiyama_scenery_2" class="collapse-panel" hidden>
 <p>天龙寺位于地铁岚山站西北边步行约10分钟处。天龙寺建于1339年，其等级位列京都市五大禅寺之首。其内有诸堂参拜区、法堂云龙图等观光景点。天龙寺曾经规模庞大，由一系列建筑组成。然而部分建筑在历史中已被毁坏，现存建筑只是天龙寺建成时的一小部分。天龙寺的本堂可进入参观，零距离感受日本和室。</p>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4275.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4275.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1em;">天龙寺外景。</figcaption>
-</div>
+{% photos %}
+- IMG_4275.webp
+caption: 天龙寺外景。
+{% endphotos %}
 
 <p><b>开放时间</b>：8:30 a.m.-5:00 p.m.</p>
 
@@ -2071,29 +1333,14 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-881-1235<br>
 网站：<a href="https://www.tenryuji.com/" class="custom-link-3">天龙寺官网</a>。</p>
 
-<p><b>地图位置</b>：</p>
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.634948414915!2d135.67118511268836!3d35.01584226612272!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001aa01b80f9e93%3A0xcd9c3edaff3348c0!2sTenryu-ji!5e0!3m2!1sen!2s!4v1755102768702!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的天龙寺。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/AGnKAzvqCLf8yQpW8" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">天龙寺</div>
-      <div class="map-card-address">68 Saga Tenryuji Susukinobabacho, Ukyo Ward, Kyoto, 616-8385日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="tenryu-ji" %}
 
 </div>
 
 <div style="text-align: center; margin-bottom: 1em;">
   <button class="collapse-toggle" style=""
         aria-expanded="false"
+        id="渡月桥"
         aria-controls="arashiyama_scenery_3">
   <span style="font-family: 'ChineseFont';"><b>渡月桥</b></span>
 </button>
@@ -2103,19 +1350,17 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 <p>渡月桥位于天龙寺东南方向约5分钟步行距离之处。它最初建于836年，后经多次维护重修。现在的渡月桥建于1934年。渡月桥全长仅155米，横跨岚山旁的桂川。渡月桥是岚山景区的标志性景点之一，在春秋季时同样是赏樱与赏红叶的绝佳观景点。</p>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4308.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4308.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1em;">岚山景区的渡月桥，桥下即是桂川。</figcaption>
-</div>
+{% photos %}
+- IMG_4308.webp
+caption: 岚山景区的渡月桥，桥下即是桂川。
+{% endphotos %}
 
 <p>可以乘坐人力车游览渡月桥，亦可以租船在桥下的桂川中游玩。渡月桥附近还有周恩来纪念碑，值得一去。</p>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4307.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4307.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1em;">位于渡月桥附近的周恩来纪念碑。</figcaption>
-</div>
+{% photos %}
+- IMG_4307.webp
+caption: 位于渡月桥附近的周恩来纪念碑。
+{% endphotos %}
 
 <p><b>开放时间</b>：全天开放。</p>
 
@@ -2126,23 +1371,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 <p>地址：1-5 Sagatenryuji Susukinobabacho, Ukyo Ward, Kyoto, 616-8384日本；<br>
 网站介绍：<a href="https://ja.kyoto.travel/tourism/single01.php?category_id=8&tourism_id=2682" class="custom-link-3">渡月桥介绍</a>。</p>
 
-<p><b>地图位置</b>：</p>
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4279.305903172885!2d135.67607014690032!3d35.011944800836176!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001075300916977%3A0xec14f8e82496283d!2sTogetsuky%C5%8D%20Bridge!5e0!3m2!1sen!2s!4v1755274226109!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的渡月桥。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/TYXSB9fGm3sEJmJb9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">渡月桥</div>
-      <div class="map-card-address">1-5 Sagatenryuji Susukinobabacho, Ukyo Ward, Kyoto, 616-8384日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="togetsukyo-bridge" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -2157,20 +1386,14 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 ### 南部区域
 
-#### <span style="color: orange">伏见稻荷大社</span>
+#### 伏见稻荷大社
 
 伏见稻荷大社是位于京都市伏见区的神社，亦是伏见稻荷社的本社，供奉稻荷大神。适宜求商业和爱情的御守り。<span class="info_span" style="">内有著名的千本鸟居</span>。据传说称，稻荷大神在奈良时代的711年就已镇座于稻荷山，至今已有超过1300年历史。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4525.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4525.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4529.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4529.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左</b>：伏见稻荷大社的正门；<b>右</b>：千本鸟居一景。</figcaption>
+{% photos %}
+- IMG_4525.webp | 伏见稻荷大社的正门。
+- IMG_4529.webp | 千本鸟居一景。
+{% endphotos %}
 
 伏见稻荷大社内的鸟居数不胜数，其从山下一直排列到山上。如果想拍摄一幅无人的千本鸟居，不妨多向山上爬爬。
 
@@ -2184,51 +1407,23 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-641-7331；<br>
 网站：<a href="https://inari.jp/" class="custom-link-3">伏见稻荷大社官网</a>、<a href="https://inari.jp/zh-cn/map/" class="custom-link-3">伏见稻荷大社地图</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3269.557637413282!2d135.77661267615903!3d34.967694472825954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60010f153d2e6d21%3A0x7b1aca1c753ae2e9!2sFushimi%20Inari%20Taisha!5e0!3m2!1sen!2s!4v1755275936655!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的伏见稻荷大社。</figcaption>
-</div>
+{% include place-map.html id="fushimi-inari-taisha" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/bAyVwdohUs9txKTj9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">伏见稻荷大社</div>
-      <div class="map-card-address">68 Fukakusa Yabunouchicho, Fushimi Ward, Kyoto, 612-0882日本</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">东寺</span>
+#### 东寺
 
 东寺位于京都市南区，又名教王护国寺，侍奉药师如来，山号为八幡山。东寺建于794年的平安时代，是桓武天皇迁都平安京后兴建的寺院。
 
 东寺内的主要建筑包括金堂（国宝）、讲堂（重要文化财）、五重塔（国宝），其中最著名的非其五重塔莫属，它是日本最高的木制塔，被视为京都的象征。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4269.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4269.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4268.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4268.webp" alt="Image 2">
-  </a>
-</div>
+{% photos %}
+- IMG_4269.webp | 东寺的金堂。
+- IMG_4268.webp | 东寺的讲堂。
+{% endphotos %}
 
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左</b>：东寺的金堂；<b>右</b>：东寺的讲堂。</figcaption>
-
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4265.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4265.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4270.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4270.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左</b>：东寺的五重塔；<b>右</b>：五重塔与金堂的屋檐的合影。</figcaption>
+{% photos %}
+- IMG_4265.webp | 东寺的五重塔。
+- IMG_4270.webp | 五重塔与金堂的屋檐的合影。
+{% endphotos %}
 
 虽然东寺在历史中扮演了非常重要的角色，但在旅游业中似乎不及京都其他一些更加知名的景点流行。但这也恰是推荐前往东寺参观的原因！
 
@@ -2242,23 +1437,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 75-691-3325；<br>
 网站：<a href="https://toji.or.jp/" class="custom-link-3">东寺官网</a>、<a href="https://toji.or.jp/guide/" class="custom-link-3">东寺境内地图</a>、<a href="https://toji.or.jp/admission/" class="custom-link-3">东寺活动日程表</a>（东寺的五重塔一般不开放参观，但每年会有一些日期有特别参拜活动）。
 
-<b>地图位置</b>：<br>
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1158.8149267792567!2d135.7469944301372!3d34.98039683566092!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001060485fbaa4d%3A0xd3ee2dd9b0177910!2sTo-ji%20Temple!5e0!3m2!1sen!2s!4v1755361504075!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的东寺。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/qDU8P9yUoC1Nv4TH9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">东寺</div>
-      <div class="map-card-address">1 Kujocho, Minami Ward, Kyoto, 601-8473日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="to-ji-temple" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -2269,7 +1448,7 @@ permalink: /personal-tags/Japan-Tour-Plan
   </p>
 </blockquote>
 
-#### <span style="color: orange">京都铁道博物馆 (not visited)</span>
+#### 京都铁道博物馆 (not visited)
 
 京都铁道博物馆位于京都市下京区，是日本最大的铁道博物馆。京都铁道博物馆拥有非常丰富的铁道、火车以及相关藏品，大到日本的不同铁轨，各种火车头与车厢，小到曾经列车上职员的服饰，京都铁道博物馆应有尽有，是火车迷的必去之地！馆内还有托马斯蒸汽小火车和模拟驾驶舱可以体验。
 
@@ -2288,23 +1467,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 地址：Kankijicho, Shimogyo Ward, Kyoto, 600-8835日本；<br>
 网站：<a href="https://www.kyotorailwaymuseum.jp/" class="custom-link-3">京都铁道博物馆官网</a>。
 
-<b>地图位置</b>：<br>
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3268.783049882159!2d135.73969827615966!3d34.987098572819335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001061746adc243%3A0x899ffa889ace79ed!2sKyoto%20Railway%20Museum!5e0!3m2!1sen!2s!4v1755362376393!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的京都铁道博物馆。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/weyWPeCaQpngV4PH9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">京都铁道博物馆</div>
-      <div class="map-card-address">Kankijicho, Shimogyo Ward, Kyoto, 600-8835日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="kyoto-railway-museum" %}
 
 ## 奈良县
 
@@ -2320,26 +1483,20 @@ permalink: /personal-tags/Japan-Tour-Plan
   <b>位于日本本州岛中南部的奈良市，虽然少了些东京与大阪泛有的灯红酒绿，却多了些独属于奈良的古色古香。公元8世纪自元明天皇迁都奈良而开启的奈良时代，是日本历史上与中国交往最为友好、频繁的一段时期。在奈良，你不仅能看到属于那个时代的日本遗留下来的种种古迹与工艺，甚至还能在暗中一瞥中国盛唐时期的风采。</b>
 </div>
 
-### <span style="color: orange">唐招提寺</span>
+### 唐招提寺
 
 唐招提寺位于奈良市五条町，<span class="info_span" style="">是759年中国唐代高僧鉴真东渡日本期间亲自规划修建的寺院</span>。寺院整体采用了盛唐时期的建筑风格。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4444.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4444.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">唐招提寺的金堂。</figcaption>
-</div>
+{% photos %}
+- IMG_4444.webp
+caption: 唐招提寺的金堂。
+{% endphotos %}
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4448.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4448.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4450.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4450.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">唐招提寺内的庭院，是修生养性的好场所。</figcaption>
+{% photos %}
+- IMG_4448.webp
+- IMG_4450.webp
+caption: 唐招提寺内的庭院，是修生养性的好场所。
+{% endphotos %}
 
 <b>开放时间</b>：8:30 a.m.-4:30 p.m.
 
@@ -2355,33 +1512,16 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 74-233-7900；<br>
 网站：<a href="https://www.toshodaiji.jp/" class="custom-link-3">唐招提寺官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.1738714514668!2d135.7822584761474!3d34.67556097292855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60013b040778f7e9%3A0x57c638784fa5da2e!2sToshodai-ji!5e0!3m2!1sen!2s!4v1755448948963!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的唐招提寺。</figcaption>
-</div>
+{% include place-map.html id="toshodai-ji-temple" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/EH4uXetDLK693hVs5" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">唐招提寺</div>
-      <div class="map-card-address">13-46 Gojocho, Nara, 630-8032日本</div>
-    </div>
-  </a>
-</div>
-
-### <span style="color: orange">东大寺</span>
+### 东大寺
 
 东大寺位于奈良市杂司町，由日本圣武天皇建于728年。东大寺正面宽度57米，深50米，是<span class="info_span" style="">世界上最大的木质建筑</span>。东大寺内的佛像也十分巨大，令人震撼而敬畏。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4462.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4462.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">东大寺的正面，其建筑之庞大一目了然。</figcaption>
-</div>
+{% photos %}
+- IMG_4462.webp
+caption: 东大寺的正面，其建筑之庞大一目了然。
+{% endphotos %}
 
 <b>开放时间</b>：<br>
 7:30 a.m.-5:30 p.m. （四月至十月）；<br>
@@ -2398,23 +1538,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 74-222-5511；<br>
 网站：<a href="https://www.todaiji.or.jp/" class="custom-link-3">东大寺官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.6419504817063!2d135.8372408761481!3d34.68898507292373!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600139907a0876dd%3A0xf890ac3f9dd53c8f!2zVMWNZGFpLWpp!5e0!3m2!1sen!2s!4v1755449668780!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的东大寺。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/tiSteCXDhEULQ9fK7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">东大寺</div>
-      <div class="map-card-address">406-1 Zoshicho, Nara, 630-8587日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="todai-ji-temple" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -2425,15 +1549,14 @@ permalink: /personal-tags/Japan-Tour-Plan
   </p>
 </blockquote>
 
-### <span style="color: orange">奈良公园</span>
+### 奈良公园
 
 奈良公园位于奈良市若草山麓。除了一般的公园拥有的景色外，奈良公园最大的特色是可以免费撸小鹿，有兴趣的话还可以在旁边的商铺买200日元一份的鹿饼投喂。此外，奈良公园位于奈良市近乎中心的区域，距离奈良的几个重要景点（如东大寺、春日大社、若草山等）距离不远，是很方便前往的公园。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4467.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4467.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">奈良公园的可爱小鹿。</figcaption>
-</div>
+{% photos %}
+- IMG_4467.webp
+caption: 奈良公园的可爱小鹿。
+{% endphotos %}
 
 
 <b>开放时间</b>：全天开放。
@@ -2445,25 +1568,10 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 742-222-0375；<br>
 网站：<a href="https://www3.pref.nara.jp/park/" class="custom-link-3">奈良公园官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.7978389278496!2d135.84043171268104!3d34.6850513839373!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60013996bd8c6061%3A0xf96cacf357447456!2sNara%20Park!5e0!3m2!1sen!2s!4v1755541239260!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的奈良公园。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/L4TQhUuaYdLAasx7A" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">奈良公园</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="nara-park" %}
 
 
-### <span style="color: orange">若草山 (not visited)</span>
+### 若草山 (not visited)
 
 若草山是位于奈良市奈良公园东部的一座小山，有一片大草地，其上可以俯瞰奈良市区的全景。如果想拍摄以草地为背景的人像照，若草山是不错的选择。若草山每年还有特殊的烧山仪式，若恰巧遇上，不妨一去。
 
@@ -2475,25 +1583,9 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 地址：Zoshicho, Nara, 630-8211日本；<br>
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13122.222021870468!2d135.84411332376445!3d34.691166258202244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600139bbcae1062f%3A0x3ffe7797efcbb75e!2sMount%20Wakakusa!5e0!3m2!1sen!2s!4v1755541750215!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的若草山。</figcaption>
-</div>
+{% include place-map.html id="mount-wakakusa" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/vCL5i12DjRFgAnj3A" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">若草山</div>
-      <div class="map-card-address">Zoshicho, Nara, 630-8211日本</div>
-    </div>
-  </a>
-</div>
-
-### <span style="color: orange">春日大社 (not visited)</span>
+### 春日大社 (not visited)
 
 春日大社位于奈良公园内，建于710年，是春日社的总本社。春日大社与一般其他神社不同之处在于它供奉了四位神明（一般的神社最多只供奉两位神明）。春日大社颜色艳丽，社内建筑多采用朱红色外漆，与周围的植被相映成趣，是摄影打卡的绝佳地点。
 
@@ -2525,23 +1617,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 74-222-7788；<br>
 网站：<a href="https://www.kasugataisha.or.jp/" class="custom-link-3">春日大社官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.9365910710712!2d135.845891612681!3d34.68154978412466!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600139c06bb06ad5%3A0x4c97e78382e39596!2sKasugataisha%20Shrine!5e0!3m2!1sen!2s!4v1755618950369!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的春日大社。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/cptjV5qpPBz9XP9V7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">春日大社</div>
-      <div class="map-card-address">160 Kasuganocho, Nara, 630-8212日本</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="kasuga-taisha-shrine" %}
 
 ## 大阪府
 
@@ -2557,9 +1633,9 @@ permalink: /personal-tags/Japan-Tour-Plan
   <b>关西的大阪，与东京一齐，被称为日本城市的代表。自奈良时代起，大阪就已是日本关西地方的最重要城市之一。身处大阪，或许你想品尝一下大阪烧，感受“天下的厨房”中的美食；或许你想置身心斋桥，短暂地漂浮在欲望之海之上；又或许你想站在天守阁上，似曾经的统治者一般眺望这片关西要地。</b>
 </div>
 
-<span class="info_span" style="">由于临时机票调整，大阪区域的游览被基本砍掉，预计只会有半天用以参观大阪城。</span> 
+<div class="info_span">由于临时机票调整，大阪区域的游览被基本砍掉，预计只会有半天用以参观大阪城。</div>
 
-### <span style="color: orange">大阪城</span>
+### 大阪城
 
 大阪城位于大阪市中央区，是日本的一大名城。它建于丰臣秀吉的桃山时代，是彼时丰臣秀吉的居所。后在被德川家族打败后成为了德川幕府的重要关西据点。
 
@@ -2567,16 +1643,10 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 如今的大阪城从本质上并不是真正的历史古迹，但它的结构与样貌都参照了丰臣与德川时代的大阪城原迹。如今的大阪城天守阁更像是一个讲述大阪城与天守阁的历史博物馆，内有非常丰富的有关历史资料。在天守阁的顶楼还可一览大阪市区的风采。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4642.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4642.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4624.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4624.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左</b>：现大阪城的样貌；<b>右</b>：大阪城天守阁内部讲述曾经发生的战事的模型。</figcaption>
+{% photos %}
+- IMG_4642.webp | 现大阪城的样貌。
+- IMG_4624.webp | 大阪城天守阁内部讲述曾经发生的战事的模型。
+{% endphotos %}
 
 <b>开放时间</b>：9:00 a.m.-6:00 p.m. （5:30 p.m.停止入馆）
 
@@ -2606,27 +1676,11 @@ permalink: /personal-tags/Japan-Tour-Plan
 电话：+81 66-941-3044；<br>
 网站：<a href="https://www.osakacastle.net/" class="custom-link-3">大阪城官网</a>。
 
-<b>地图位置</b>：
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.710256622803!2d135.52327431268094!3d34.68726148381854!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e0cd5c283afd%3A0xf01d07d5ca11e41!2sOsaka%20Castle!5e0!3m2!1sen!2s!4v1755794405271!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">地图上的大阪城。</figcaption>
-</div>
+{% include place-map.html id="osaka-castle" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/dGeNrpy4qAMTMVW98" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">大阪城</div>
-      <div class="map-card-address">1-1 Osakajo, Chuo Ward, Osaka, 540-0002日本</div>
-    </div>
-  </a>
-</div>
+# 附录 I: 交通
 
-# <span style="color: #8E403A;">附录 I: 交通</span>
-
-主要通过铁道进行（除铁道交通较少的京都外）。关于日本铁道票券规则的综述见<a href="/tags/travel/Japan-Tour-Plan/#%E6%97%A5%E6%9C%AC%E9%93%81%E8%B7%AF%E4%BA%A4%E9%80%9A%E7%A5%A8%E5%88%B8%E7%BB%BC%E8%BF%B0" class="custom-link-3">附录</a>。下面是一些常用的城际火车的指引。
+主要通过铁道进行（除铁道交通较少的京都外）。关于日本铁道票券规则的综述见<a href="#日本铁路交通票券综述" class="custom-link-3">附录</a>。下面是一些常用的城际火车的指引。
 
 ## 东京-富士山
 
@@ -2645,7 +1699,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 有很多公司提供服务，最便宜且（名义上）比较快的，但是要小心晚点和高峰期拥堵问题。
 
-## <span style="color: #7F82BB;">富士山-京都</span>
+## 富士山-京都
 
 先乘坐 <a href="https://sekitori.jp/" class="custom-link-3">Sekitori</a> 巴士从河口湖到三岛站，然后转乘新干线前往京都。4小时左右到。
 
@@ -2669,7 +1723,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 
 
-## <span style="color: #7F82BB;">京都-大阪-奈良-宇治-琵琶湖</span>
+## 京都-大阪-奈良-宇治-琵琶湖
 
 在此区域的交通基本无需特别预定。较特殊的路线包括：
 
@@ -2740,7 +1794,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 - 京都-志贺：JR, 耗时约30分钟，花费 ¥400.
 - 京都-彦根：JR, 耗时约1小时，花费 ¥1000.
 
-## <span style="color: #7F82BB;">日本铁路交通票券综述</span>
+## 日本铁路交通票券综述
 
 日本铁道与大多数国家不同，是有多个公司分别运营，主要包括 JR （其中 JR 还按照地域划分为 JR 东日本、JR 西日本等）、一些城铁、私铁等。它们可能会共用一些车站实现线路之间的乘换，所以会出现需要在同一车站内先出 A 公司铁路的闸机再进 B 公司铁路的闸机的情况。为了减轻买票的压力，各铁路公司承认一些铁路通票，广为认知的西瓜卡 Suica (JR 东日本发行) 和 ICOCA (JR 西日本发行) 就是一些例子，虽然是由其中一个公司发行，但在其他公司的线路上也可以使用。
 
@@ -2808,7 +1862,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 
 ### 例子
 
-以 <a href="/tags/travel/Japan-Tour-Plan/#京都-大阪-奈良-宇治-琵琶湖" class="custom-link-3">交通方式</a> 中提到的关西地区诸交通方式为例：
+以 <a href="#京都-大阪-奈良-宇治-琵琶湖" class="custom-link-3">交通方式</a> 中提到的关西地区诸交通方式为例：
 
 - JR 新干线需要在 JR 新干线车站买乘车券 + 新干线特急券；如果前后程刷了 IC 卡要注意按上述使用方法操作；
 - Haruka 作为特急车，也需要买乘车券/IC卡 + 特急券（注：对于这班车来说，提前网上买好二合一的票券或在柜台出示护照对外国人有优惠）；
@@ -2818,18 +1872,18 @@ permalink: /personal-tags/Japan-Tour-Plan
 - 近铁的线路如果是普通 / 急行只需刷卡入场或买乘车券，特急需要进站后在红色特急券机器额外买特急券（带指定席）；
 - JR 奈良等普通 JR 车只需买乘车券/IC卡；
 
-# <span style="color: #8E403A;">附录 II: 预约日程与旅行日程（实际）</span>
+# 附录 II: 预约日程与旅行日程（实际）
 
 ## 预约日程
 
-- ✅<b>已预定</b>6月20日，2:45 p.m. 预约号：231，带护照与申请表。4月18日起可以预定<a href="/tags/travel/Japan-Tour-Plan/#参观众议院" class="custom-link-3">众议院参观</a>（即提前两个月）。
-- ✅<b>已预定</b>6月26日，11:35 a.m. 预约号：L06261145q00T，出示预约邮件。4月30日开始可以预定<a href="/tags/travel/Japan-Tour-Plan/#京都御苑---京都迎宾馆" class="custom-link-3">京都御苑-京都国宾馆</a>参观。
-- ✅<b>已预定</b>6月20日，9:50 a.m. 预约号：506130880，带护照并出示预约邮件。4月30日可以预定<a href="/tags/travel/Japan-Tour-Plan/#皇居参观" class="custom-link-3">皇居参观</a>。
-- ✅<b>已预定</b>6月20日，12:00 p.m. 提前去 Lawson 换票或直接电子票入场。5月9日 8:00 p.m. Chicago time 可以预约下个月的<a href="/tags/travel/Japan-Tour-Plan/#三鹰之森吉卜力美术馆" class="custom-link-3">三鹰之森吉卜力美术馆</a>。
-- ✅<b>已预定</b>6月19日，9:30 a.m. 带护照。5月18日 (JAL), 5月19日 (ANA), 每晚 Chicago time 7:30 p.m. 预约<a href="/tags/travel/Japan-Tour-Plan/#jal--ana-机库参观" class="custom-link-3">机库参观</a>。
+- ✅<b>已预定</b>6月20日，2:45 p.m. 预约号：231，带护照与申请表。4月18日起可以预定<a href="#国会议事堂" class="custom-link-3">众议院参观</a>（即提前两个月）。
+- ✅<b>已预定</b>6月26日，11:35 a.m. 预约号：L06261145q00T，出示预约邮件。4月30日开始可以预定<a href="#京都御苑-京都迎宾馆" class="custom-link-3">京都御苑-京都国宾馆</a>参观。
+- ✅<b>已预定</b>6月20日，9:50 a.m. 预约号：506130880，带护照并出示预约邮件。4月30日可以预定<a href="#皇居" class="custom-link-3">皇居参观</a>。
+- ✅<b>已预定</b>6月20日，12:00 p.m. 提前去 Lawson 换票或直接电子票入场。5月9日 8:00 p.m. Chicago time 可以预约下个月的<a href="#三鹰之森吉卜力美术馆" class="custom-link-3">三鹰之森吉卜力美术馆</a>。
+- ✅<b>已预定</b>6月19日，9:30 a.m. 带护照。5月18日 (JAL), 5月19日 (ANA), 每晚 Chicago time 7:30 p.m. 预约<a href="#日本航空与全日空航空机库" class="custom-link-3">机库参观</a>。
 - 5月18日至5月20日可以预约 Shibuya Sky/晴空塔/麻布台 Hills 之类的票。
 <!-- - 5.20 左右可以开始预约 [富士洄游](/tags/travel/Japan-Tour-Plan/#富士洄游)。（不约应该问题也不大，可以坐其它种类的铁路） -->
-- 5月23日左右可以开始预约富士山-三岛-京都的 <a href="/tags/travel/Japan-Tour-Plan/#富士山-京都" class="custom-link-3">Sekitori 巴士和新干线</a>。
+- 5月23日左右可以开始预约富士山-三岛-京都的 <a href="#富士山-京都" class="custom-link-3">Sekitori 巴士和新干线</a>。
 - ✅<b>已预定</b>6月21日 12:00 p.m. 至6月22日 12:00 p.m. 富士山租车。带美国驾照与国际驾照。
 - 提前若干天预定热门饭馆/热门景点。
   - 例子：岚山小火车，<del>琉璃光院（六月不开门）</del>，大阪城公园天守阁，二条城本丸，京都御苑，京都仙洞御所。
@@ -2854,8 +1908,7 @@ permalink: /personal-tags/Japan-Tour-Plan
 
   <tr>
     <td rowspan="8"><b>东京</b><br>
-    <a href="/assets\images\Travel\Japan Tour Plan\tokyo_brief.jpg">
-        <img src="/assets\images\Travel\Japan Tour Plan\tokyo_brief.jpg" alt=""></a>
+    <a href="/assets/images/Travel/Japan Tour Plan/tokyo_brief.jpg" data-image-viewer><img src="/assets/images/Travel/Japan Tour Plan/tokyo_brief.jpg" alt="东京日程与景区地图"></a>
     </td>
     <td rowspan="2">6月18日<br>（三/水）</td>
     <td><b>下午</b>：从香港国际机场起飞前往日本成田国际机场。航班号：HB322.</td>
@@ -2863,25 +1916,25 @@ permalink: /personal-tags/Japan-Tour-Plan
     <td rowspan="2"><br></td>
   </tr>
 
-  <tr><td><b>晚上</b>：<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="/tags/travel/Japan-Tour-Plan/#%E6%B5%85%E8%8D%89%E5%AF%BA" class="custom-link-3">浅草寺</a></span></td></tr>
+  <tr><td><b>晚上</b>：<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="#浅草寺" class="custom-link-3">浅草寺</a></span></td></tr>
 
   <tr>
     <td rowspan="3">6月19日<br>（四/木）</td>
-    <td><b>上午</b>：<a href="/tags/travel/Japan-Tour-Plan/#浅草寺" class="custom-link-3">浅草寺</a>（早起）、日本航空 (JAL) 机库</td>
+    <td><b>上午</b>：<a href="#浅草寺" class="custom-link-3">浅草寺</a>（早起）、日本航空 (JAL) 机库</td>
     <td rowspan="3"><br></td>
   </tr>
 
-  <tr><td><b>下午</b>：<a href="/tags/travel/Japan-Tour-Plan/#秋叶原" class="custom-link-3">秋叶原</a>、<a href="/tags/travel/Japan-Tour-Plan/#国立西洋美术馆" class="custom-link-3">国立西洋美术馆</a></td></tr>
-  <tr><td><b>晚上</b>：<a href="/tags/travel/Japan-Tour-Plan/#浅草寺" class="custom-link-3">浅草寺</a></td>
+  <tr><td><b>下午</b>：<a href="#秋叶原" class="custom-link-3">秋叶原</a>、<a href="#国立西洋美术馆" class="custom-link-3">国立西洋美术馆</a></td></tr>
+  <tr><td><b>晚上</b>：<a href="#浅草寺" class="custom-link-3">浅草寺</a></td>
   </tr>
 
   <tr>
     <td rowspan="3">6月20日<br>（五/金）</td>
-    <td><b>上午</b>：东京电视塔、<a href="/tags/travel/Japan-Tour-Plan/#东京车站" class="custom-link-3">东京车站</a>、<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan/#皇居" class="custom-link-3">皇居</a></span></td>
+    <td><b>上午</b>：东京电视塔、<a href="#东京车站" class="custom-link-3">东京车站</a>、<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#皇居" class="custom-link-3">皇居</a></span></td>
     <td rowspan="3"><br></td>
   </tr>
 
-  <tr><td><b>下午</b>：<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan/#三鹰之森吉卜力美术馆" class="custom-link-3">三鹰之森吉卜力美术馆</a></span>、<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan/#众议院" class="custom-link-3">日本众议院</a></span></td></tr>
+  <tr><td><b>下午</b>：<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#三鹰之森吉卜力美术馆" class="custom-link-3">三鹰之森吉卜力美术馆</a></span>、<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#国会议事堂" class="custom-link-3">日本众议院</a></span></td></tr>
 
   <tr><td><b>晚上（仅限 Tom）</b>：吉祥寺、新宿</td></tr>
 
@@ -2902,46 +1955,45 @@ permalink: /personal-tags/Japan-Tour-Plan
     <td rowspan="2"><br></td>
   </tr>
   <tr>
-    <td><b>下午</b>：还车，<a href="/tags/travel/Japan-Tour-Plan/#%E5%AF%8C%E5%A3%AB%E5%B1%B1-%E4%BA%AC%E9%83%BD" class="custom-link-3">前往京都</a></td>
+    <td><b>下午</b>：还车，<a href="#富士山-京都" class="custom-link-3">前往京都</a></td>
     <td rowspan="11">京都 (4)</td>
   </tr>
 
   <tr>
     <td rowspan="6"><b>京都</b><br>
-    <a href="/assets\images\Travel\Japan Tour Plan\kyoto_brief.jpg">
-        <img src="/assets\images\Travel\Japan Tour Plan\kyoto_brief.jpg" alt=""></a></td>
+    <a href="/assets/images/Travel/Japan Tour Plan/kyoto_brief.jpg" data-image-viewer><img src="/assets/images/Travel/Japan Tour Plan/kyoto_brief.jpg" alt="京都日程与景区地图"></a></td>
     <td rowspan="3">6月23日<br>（一/月）</td>
-    <td><b>上午</b>：<a href="/tags/travel/Japan-Tour-Plan/#清水寺" class="custom-link-3">清水寺</a>、<a href="/tags/travel/Japan-Tour-Plan/#三十三间堂" class="custom-link-3">三十三间堂</a>、智寂院</td>
+    <td><b>上午</b>：<a href="#清水寺" class="custom-link-3">清水寺</a>、<a href="#三十三间堂" class="custom-link-3">三十三间堂</a>、智寂院</td>
     <td rowspan="3"><br></td>
   </tr>
 
   <tr>
-    <td><b>下午</b>：<a href="/tags/travel/Japan-Tour-Plan/#南禅寺" class="custom-link-3">南禅寺</a>、<a href="/tags/travel/Japan-Tour-Plan/#禅林寺 - 永观堂" class="custom-link-3">永观堂</a>、哲学之道、银阁寺</td>
+    <td><b>下午</b>：<a href="#南禅寺" class="custom-link-3">南禅寺</a>、<a href="#禅林寺永观堂" class="custom-link-3">永观堂</a>、哲学之道、银阁寺</td>
   </tr>
 
   <tr><td><b>晚上</b>：四条商业街</td></tr>
 
   <tr>
     <td rowspan="3">6月24日<br>（二/火）</td>
-    <td><b>上午</b>：<a href="/tags/travel/Japan-Tour-Plan/#嵯峨岚山" class="custom-link-3">岚山</a>、<a href="/tags/travel/Japan-Tour-Plan/#天龙寺" class="custom-link-3">天龙寺</a>、<a href="/tags/travel/Japan-Tour-Plan/#渡月桥" class="custom-link-3">渡月桥</a></td>
+    <td><b>上午</b>：<a href="#嵯峨岚山" class="custom-link-3">岚山</a>、<a href="#天龙寺" class="custom-link-3">天龙寺</a>、<a href="#渡月桥" class="custom-link-3">渡月桥</a></td>
     <td rowspan="3"><br></td>
   </tr>
-  <tr><td><b>下午</b>：<a href="/tags/travel/Japan-Tour-Plan/#金阁寺" class="custom-link-3">金阁寺</a>、<a href="/tags/travel/Japan-Tour-Plan/#北野天满宫" class="custom-link-3">北野天满宫</a>、<a href="/tags/travel/Japan-Tour-Plan/#二条城" class="custom-link-3">二条城</a></td></tr>
-  <tr><td><b>晚上</b>：<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="/tags/travel/Japan-Tour-Plan/#贵船神社" class="custom-link-3">贵船神社</a></span></td></tr>
+  <tr><td><b>下午</b>：<a href="#金阁寺鹿苑寺" class="custom-link-3">金阁寺</a>、<a href="#北野天满宫" class="custom-link-3">北野天满宫</a>、<a href="#二条城" class="custom-link-3">二条城</a></td></tr>
+  <tr><td><b>晚上</b>：<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="#贵船神社" class="custom-link-3">贵船神社</a></span></td></tr>
 
   <tr>
     <td rowspan="3"><b>奈良</b></td>
     <td rowspan="3">6月25日<br>（三/水）</td>
-    <td><b>上午</b>：<a href="/tags/travel/Japan-Tour-Plan/#唐招提寺" class="custom-link-3">唐招提寺</a></td>
+    <td><b>上午</b>：<a href="#唐招提寺" class="custom-link-3">唐招提寺</a></td>
     <td rowspan="3"></td>
   </tr>
-  <tr><td><b>下午</b>：<a href="/tags/travel/Japan-Tour-Plan/#东大寺" class="custom-link-3">东大寺</a>、<a href="/tags/travel/Japan-Tour-Plan/#奈良公园" class="custom-link-3">奈良公园</a></td></tr>
+  <tr><td><b>下午</b>：<a href="#东大寺" class="custom-link-3">东大寺</a>、<a href="#奈良公园" class="custom-link-3">奈良公园</a></td></tr>
   <tr><td><b>晚上</b>：返回京都</td></tr>
 
   <tr>
     <td rowspan="3"><b>京都</b></td>
     <td rowspan="3">6月26日<br>（四/木）</td>
-    <td><b>上午</b>：伏见稻荷大社、<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan/#京都迎宾馆" class="custom-link-3">京都御苑-京都迎宾馆</a></span></td>
+    <td><b>上午</b>：伏见稻荷大社、<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#京都御苑-京都迎宾馆" class="custom-link-3">京都御苑-京都迎宾馆</a></span></td>
     <td rowspan="3"></td>
   </tr>
 
@@ -2955,7 +2007,7 @@ permalink: /personal-tags/Japan-Tour-Plan
   <tr>
     <td rowspan="2"><b>大阪</b></td>
     <td rowspan="2">6月27日<br>（五/金）</td>
-    <td><b>上午</b>：<a href="/tags/travel/Japan-Tour-Plan/#大阪城" class="custom-link-3">大阪城</a></td>
+    <td><b>上午</b>：<a href="#大阪城" class="custom-link-3">大阪城</a></td>
     <td rowspan="2">/</td>
     <td rowspan="2"></td>
   </tr>
@@ -2964,7 +2016,8 @@ permalink: /personal-tags/Japan-Tour-Plan
 </div>
 
 
-# <span style="color: #8E403A;"> 附录 III: 旅行日程（原定）</span>
+# 附录 III: 旅行日程（原定）
+{: id="-附录-iii-旅行日程原定"}
 <div style="max-width: 90%; text-align: center; margin: 0 auto; margin-bottom: 2em">
 <table class="my_table_1" border="1">
   <col style="width: 15%;">
@@ -2983,32 +2036,31 @@ permalink: /personal-tags/Japan-Tour-Plan
   <!-- 东京：6月18–20 -->
   <tr>
     <td rowspan="8"><b>东京</b><br>
-    <a href="/assets\images\Travel\Japan Tour Plan\tokyo_brief.jpg">
-        <img src="/assets\images\Travel\Japan Tour Plan\tokyo_brief.jpg" alt=""></a>
+    <a href="/assets/images/Travel/Japan Tour Plan/tokyo_brief.jpg" data-image-viewer><img src="/assets/images/Travel/Japan Tour Plan/tokyo_brief.jpg" alt="东京日程与景区地图"></a>
     </td>
     <td rowspan="3">6月18日<br>（三/水）</td>
     <td><b>上午</b>：从香港飞往东京</td>
     <td rowspan="8">东京(3)</td>
     <td rowspan="3"><br></td>
   </tr>
-  <tr><td><b>下午</b>：抵达东京，<a href="/tags/travel/Japan-Tour-Plan/#增上寺" class="custom-link-3">增上寺</a></td></tr>
-  <tr><td><b>晚上</b>：<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="/tags/travel/Japan-Tour-Plan/#东京塔" class="custom-link-3">东京塔</a></span> </td></tr>
+  <tr><td><b>下午</b>：抵达东京，<a href="#增上寺" class="custom-link-3">增上寺</a></td></tr>
+  <tr><td><b>晚上</b>：<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="#东京塔" class="custom-link-3">东京塔</a></span> </td></tr>
 
   <tr>
     <td rowspan="3">6月19日<br>（四/木）</td>
-    <td><b>上午</b>：<a href="/tags/travel/Japan-Tour-Plan/#浅草寺" class="custom-link-3">浅草寺</a>（早起）、<a href="/tags/travel/Japan-Tour-Plan/#国立西洋美術館" class="custom-link-3">国立西洋美术馆</a></td>
+    <td><b>上午</b>：<a href="#浅草寺" class="custom-link-3">浅草寺</a>（早起）、<a href="#国立西洋美术馆" class="custom-link-3">国立西洋美术馆</a></td>
     <td rowspan="3"><br></td>
   </tr>
-  <tr><td><b>下午</b>：<a href="/tags/travel/Japan-Tour-Plan/#東京国立博物館" class="custom-link-3">东京国立博物馆</a>、<a href="/tags/travel/Japan-Tour-Plan/#上野公園" class="custom-link-3">上野公园</a>、<a href="/tags/travel/Japan-Tour-Plan/#秋叶原" class="custom-link-3">秋叶原</a></td></tr>
-  <tr><td><b>晚上</b>：<a href="/tags/travel/Japan-Tour-Plan/#东京天空树" class="custom-link-3">晴空塔</a></td>
+  <tr><td><b>下午</b>：<a href="#东京国立博物馆-not-visited" class="custom-link-3">东京国立博物馆</a>、<a href="#上野公园-not-visited" class="custom-link-3">上野公园</a>、<a href="#秋叶原" class="custom-link-3">秋叶原</a></td></tr>
+  <tr><td><b>晚上</b>：<a href="#东京晴空塔天空树-not-visited" class="custom-link-3">晴空塔</a></td>
   </tr>
 
   <tr>
     <td rowspan="2">6月20日<br>（五/金）</td>
-    <td><b>上午</b>：<a href="/tags/travel/Japan-Tour-Plan/#东京车站" class="custom-link-3">东京车站</a>、<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan/#皇居参观" class="custom-link-3">皇居</a></span></td>
+    <td><b>上午</b>：<a href="#东京车站" class="custom-link-3">东京车站</a>、<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#皇居" class="custom-link-3">皇居</a></span></td>
     <td rowspan="2"><br></td>
   </tr>
-  <tr><td><b>下午</b>：<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan/#三鹰之森吉卜力美术馆" class="custom-link-3">三鹰之森吉卜力美术馆</a></span>、<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan/#参观众议院" class="custom-link-3">众议院参观</a></span>、<a href="/tags/travel/Japan-Tour-Plan/#新宿" class="custom-link-3">新宿</a>、<a href="/tags/travel/Japan-Tour-Plan/#明治神宫" class="custom-link-3">明治神宫</a>、<a href="/tags/travel/Japan-Tour-Plan/#代代木公园" class="custom-link-3">代代木公园</a>，</td>
+  <tr><td><b>下午</b>：<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#三鹰之森吉卜力美术馆" class="custom-link-3">三鹰之森吉卜力美术馆</a></span>、<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#国会议事堂" class="custom-link-3">众议院参观</a></span>、<a href="#新宿" class="custom-link-3">新宿</a>、<a href="#明治神宫-not-visited" class="custom-link-3">明治神宫</a>、<a href="#代代木公园-not-visited" class="custom-link-3">代代木公园</a>，</td>
   <!-- <tr><td><b>晚上</b>：</td> -->
   <!-- <td rowspan="3"></td> -->
   </tr>
@@ -3017,7 +2069,7 @@ permalink: /personal-tags/Japan-Tour-Plan
   <tr>
     <td rowspan="4"><b>富士山</b></td>
     <td rowspan="2">6月21日<br>（六/土）</td>
-    <td><b>上午</b>：前往<a href="/tags/travel/Japan-Tour-Plan/#%E4%B8%9C%E4%BA%AC-%E5%AF%8C%E5%A3%AB%E5%B1%B1" class="custom-link-3">河口湖</a></td>
+    <td><b>上午</b>：前往<a href="#东京-富士山" class="custom-link-3">河口湖</a></td>
     <td rowspan="2">富士山地区(1)</td>
     <td rowspan="2"><br></td>
   </tr>
@@ -3028,55 +2080,54 @@ permalink: /personal-tags/Japan-Tour-Plan
     <td><b>上午</b>：自驾游河口湖-山中湖</td>
     <td rowspan="10">京都(4)</td><td rowspan="2"><br></td>
   </tr>
-  <tr><td><b>下午</b>：还车，<a href="/tags/travel/Japan-Tour-Plan/#%E5%AF%8C%E5%A3%AB%E5%B1%B1-%E4%BA%AC%E9%83%BD" class="custom-link-3">前往京都</a></td></tr>
+  <tr><td><b>下午</b>：还车，<a href="#富士山-京都" class="custom-link-3">前往京都</a></td></tr>
 
   <!-- 京都 -->
   <tr>
     <td rowspan="5"><b>京都</b><br>
-    <a href="/assets\images\Travel\Japan Tour Plan\kyoto_brief.jpg">
-        <img src="/assets\images\Travel\Japan Tour Plan\kyoto_brief.jpg" alt=""></a></td>
+    <a href="/assets/images/Travel/Japan Tour Plan/kyoto_brief.jpg" data-image-viewer><img src="/assets/images/Travel/Japan Tour Plan/kyoto_brief.jpg" alt="京都日程与景区地图"></a></td>
     <td rowspan="2">6月23日<br>（一/月）</td>
-    <td><b>白天</b>：<a href="/tags/travel/Japan-Tour-Plan/#清水寺" class="custom-link-3">清水寺</a>、<a href="/tags/travel/Japan-Tour-Plan/#三十三间堂" class="custom-link-3">三十三间堂</a>、<a href="/tags/travel/Japan-Tour-Plan/#南禅寺" class="custom-link-3">南禅寺</a>、<a href="/tags/travel/Japan-Tour-Plan/#禅林寺 - 永观堂" class="custom-link-3">永观堂</a>、<a href="/tags/travel/Japan-Tour-Plan/#平安神宫" class="custom-link-3">平安神宫</a></td>
+    <td><b>白天</b>：<a href="#清水寺" class="custom-link-3">清水寺</a>、<a href="#三十三间堂" class="custom-link-3">三十三间堂</a>、<a href="#南禅寺" class="custom-link-3">南禅寺</a>、<a href="#禅林寺永观堂" class="custom-link-3">永观堂</a>、<a href="#平安神宫-not-visited" class="custom-link-3">平安神宫</a></td>
     <!-- <td rowspan="8">京都</td> -->
     <td rowspan="2"><br></td>
   </tr>
   <!-- <tr><td><b>下午</b>：</td></tr> -->
-  <tr><td><b>晚上</b>：<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="/tags/travel/Japan-Tour-Plan/#伏见稻荷大社" class="custom-link-3">伏见稻荷大社</a></span></td></tr>
+  <tr><td><b>晚上</b>：<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="#伏见稻荷大社" class="custom-link-3">伏见稻荷大社</a></span></td></tr>
   <tr>
     <td rowspan="3">6月24日<br>（二/火）</td>
-    <td><b>上午</b>：<a href="/tags/travel/Japan-Tour-Plan/#嵯峨岚山" class="custom-link-3">岚山</a>、<a href="/tags/travel/Japan-Tour-Plan/#天龙寺" class="custom-link-3">天龙寺</a>、<a href="/tags/travel/Japan-Tour-Plan/#渡月桥" class="custom-link-3">渡月桥</a></td>
+    <td><b>上午</b>：<a href="#嵯峨岚山" class="custom-link-3">岚山</a>、<a href="#天龙寺" class="custom-link-3">天龙寺</a>、<a href="#渡月桥" class="custom-link-3">渡月桥</a></td>
     <td rowspan="3"><br></td>
   </tr>
-  <tr><td><b>下午</b>：<a href="/tags/travel/Japan-Tour-Plan/#三千院" class="custom-link-3">三千院</a>、<a href="/tags/travel/Japan-Tour-Plan/#寂光院" class="custom-link-3">寂光院</a></td></tr>
-  <tr><td><b>晚上</b>：<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="/tags/travel/Japan-Tour-Plan/#贵船神社" class="custom-link-3">贵船神社</a></span></td></tr>
+  <tr><td><b>下午</b>：<a href="#三千院-not-visited" class="custom-link-3">三千院</a>、<a href="#寂光院-not-visited" class="custom-link-3">寂光院</a></td></tr>
+  <tr><td><b>晚上</b>：<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="#贵船神社" class="custom-link-3">贵船神社</a></span></td></tr>
 
   <!-- 奈良 -->
   <tr>
     <td rowspan="3"><b>奈良</b></td>
     <td rowspan="3">6月25日<br>（三/水）</td>
-    <td><b>上午</b>：<a href="/tags/travel/Japan-Tour-Plan/#唐招提寺" class="custom-link-3">唐招提寺</a></td>
+    <td><b>上午</b>：<a href="#唐招提寺" class="custom-link-3">唐招提寺</a></td>
     <!-- <td rowspan="3">京都</td> -->
     <td rowspan="3"></td>
   </tr>
-  <tr><td><b>下午</b>：<a href="/tags/travel/Japan-Tour-Plan/#东大寺" class="custom-link-3">东大寺</a>、<a href="/tags/travel/Japan-Tour-Plan/#奈良公园" class="custom-link-3">奈良公园</a>、<a href="/tags/travel/Japan-Tour-Plan/#若草山" class="custom-link-3">若草山</a></td></tr>
-  <tr><td><b>晚上</b>：返回京都、<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="/tags/travel/Japan-Tour-Plan/#八坂神社" class="custom-link-3">八坂神社</a></span></td></tr>
+  <tr><td><b>下午</b>：<a href="#东大寺" class="custom-link-3">东大寺</a>、<a href="#奈良公园" class="custom-link-3">奈良公园</a>、<a href="#若草山-not-visited" class="custom-link-3">若草山</a></td></tr>
+  <tr><td><b>晚上</b>：返回京都、<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="#八坂神社-not-visited" class="custom-link-3">八坂神社</a></span></td></tr>
 
   <!-- 京都 → 大阪 -->
   <tr>
     <td rowspan="3"><b>京都</b></td>
     <td rowspan="3">6月26日<br>（四/木）</td>
-    <td><b>白天</b>：<a href="/tags/travel/Japan-Tour-Plan/#金阁寺" class="custom-link-3">金阁寺</a>、<a href="/tags/travel/Japan-Tour-Plan/#北野天满宫" class="custom-link-3">北野天满宫</a>、<a href="/tags/travel/Japan-Tour-Plan/#晴明神社" class="custom-link-3">晴明神社</a>、<a href="/tags/travel/Japan-Tour-Plan/#二条城" class="custom-link-3">二条城</a>、<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan/#京都御苑---京都迎宾馆" class="custom-link-3">京都御苑-京都迎宾馆</a></span></td>
+    <td><b>白天</b>：<a href="#金阁寺鹿苑寺" class="custom-link-3">金阁寺</a>、<a href="#北野天满宫" class="custom-link-3">北野天满宫</a>、<a href="#晴明神社-not-visited" class="custom-link-3">晴明神社</a>、<a href="#二条城" class="custom-link-3">二条城</a>、<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#京都御苑-京都迎宾馆" class="custom-link-3">京都御苑-京都迎宾馆</a></span></td>
     <td rowspan="3">大阪(1)</td>
     <td rowspan="3"></td>
   </tr>
-  <tr><td><b>傍晚</b>：<a href="/tags/travel/Japan-Tour-Plan/#%E4%BA%AC%E9%83%BD-%E5%A4%A7%E9%98%AA-%E5%A5%88%E8%89%AF-%E5%AE%87%E6%B2%BB-%E7%90%B5%E7%90%B6%E6%B9%96" class="custom-link-3">前往大阪</a></td></tr>
+  <tr><td><b>傍晚</b>：<a href="#京都-大阪-奈良-宇治-琵琶湖" class="custom-link-3">前往大阪</a></td></tr>
   <tr><td><b>晚上</b>：通天阁、<span style="background-color:rgba(37, 15, 236, 0.27);">道顿堀</span></td></tr>
 
   <!-- 大阪 -->
   <tr>
     <td rowspan="2"><b>大阪</b></td>
     <td rowspan="2">6月27日<br>（五/金）</td>
-    <td><b>上午</b>：<a href="/tags/travel/Japan-Tour-Plan/#大阪城" class="custom-link-3">大阪城</a></td>
+    <td><b>上午</b>：<a href="#大阪城" class="custom-link-3">大阪城</a></td>
     <td rowspan="2">/</td>
     <td rowspan="2"></td>
   </tr>
@@ -3085,13 +2136,13 @@ permalink: /personal-tags/Japan-Tour-Plan
 </div>
 
 
-## <span style="color: gray;">说明</span>
+## 说明
 
 - 由于部分项目有预约时间/目的地制约，<span style="background-color:rgba(236, 15, 15, 0.26);">必须</span>或<span style="background-color:rgba(37, 15, 236, 0.27);">比较建议</span>在某些时段参访。
 - 基本的排班逻辑：基本认为每天上午活动时间 3 hours（特殊早起除外），下午 4 hours, 除少数博物馆性质目的地外按照每个景点 1 hour + 通勤时间计算，笼统来说上午2个景点，下午3个景点（具体数字依相对位置关系浮动，也存在特别远的目的地单列）；晚上至多1个随便逛逛性质的景点。
 - 目前总体来说我觉得目前日程比较紧张，另外有些预约还未完成，日程可能会有变化；可以等到固定预约日程稳定之后/到实地选择扔掉一些目的地。
 
-# <span style="color: #8E403A;">附录 IV: 相关链接</span>
+# 附录 IV: 相关链接
 
 <div style="width: 100%; text-align: center; margin-bottom: 1em;">
   <a href="https://github.com/TomLee0122/tomlee0122.github.io" class="btn btn--inverse"

@@ -1,83 +1,5 @@
 /* Custom CSS for my blog */
 
-// Self-defined styles of the link
-.my-custom-color_1 {
-  color: $my_custom_color_1;
-}
-
-
-/* 链接相关样式 */
-
-.custom-link-1 {
-  color: $my_gray;
-}
-
-.custom-link-1:visited {
-    color: $my_gray;
-}
-
-body.dark-mode .custom-link-1{
-  color: $my_light_dark;
-}
-
-.custom-link-1:hover {
-    color: $my_light_dark;
-}
-
-body.dark-mode .custom-link-1:hover {
-    color: $my_gray;
-}
-
-.custom-link-1:active {
-  color: $my_light_dark;
-}
-
-.custom-link-2 {
-  color: black;
-}
-
-.custom-link-2:visited {
-  color: black;
-}
-
-.custom-link-2:active {
-  color: black;
-}
-
-.page__content a.custom-link-3 {
-  color: $--color-8;
-  text-decoration: none;
-  border-bottom: 1px dashed $--color-8;
-}
-
-.page__content a.custom-link-3:visited {
-  color: $--color-8;
-  border-bottom-color: $--color-8;
-}
-
-.page__content a.custom-link-3:hover {
-  color: $--color-9;
-  border-bottom-color: $--color-9;
-  text-decoration: none;
-}
-
-.layout--home a.custom-link-3 {
-  color: $--color-8;
-  text-decoration: none;
-  border-bottom: 1px dashed $--color-8;
-}
-
-.layout--home a.custom-link-3:visited {
-  color: $--color-8;
-  border-bottom-color: $--color-8;
-}
-
-.layout--home a.custom-link-3:hover {
-  color: $--color-9;
-  border-bottom-color: $--color-9;
-  text-decoration: none;
-}
-
 // ----------------------------------------
 
 // /* 设置每个节点的宽度 */
@@ -313,134 +235,6 @@ body.dark-mode .wikitable {
 
 // ----------------------------------------
 
-// Style of the lightgallery
-
-/* 图像容器使用 Flexbox 来排列 */
-#lightgallery {
-  padding-left: 2.5%;
-  padding-right: 2.5%;
-  display: flex;
-  /* 使用 flexbox 使图像水平排列 */
-  flex-wrap: wrap;
-  /* 允许换行 */
-  // gap: 20px;
-  /* 图像之间的间距 */
-}
-
-/* 确保每个图像并排显示 */
-.gallery-item {
-  display: inline-block;
-  margin: 1%;
-  max-width: 30%;
-
-  /* 限制每个图像占据容器的最大宽度 */
-  @media (max-width: 450px) {
-    margin: 5px 1%;
-  }
-}
-
-/* 控制图像的大小 */
-.gallery-item img {
-  width: 100%;
-  /* 图像填充容器宽度 */
-  height: auto;
-  /* 保持图片比例 */
-}
-
-// ----------------------------------------
-
-// Style of the map kit
-
-.map-desktop {
-  display: block;
-  margin-bottom: 1em;
-}
-
-/* 在屏幕宽度小于等于850px时（即手机） */
-@media screen and (max-width: 850px) {
-  .map-desktop {
-    display: none;
-  }
-
-  // .map-mobile {
-  //   display: block;
-  //   font-size: 1.1em;
-  //   padding: 10px;
-  //   background-color: #f9f9f9;
-  //   border-left: 4px solid #007acc;
-  // }
-}
-
-.map-card {
-  display: none;
-  /* 默认隐藏，移动端才显示 */
-  margin: 1em 0;
-}
-
-@media screen and (max-width: 850px) {
-  .map-card {
-    display: block;
-  }
-}
-
-body.dark-mode .map-card {
-  background-color: $my_dark;
-  color: $my_gray_white;
-
-  a {
-    background-color: $my_dark;
-  }
-}
-
-.map-card-link {
-  display: flex;
-  align-items: center;
-  text-decoration: none;
-  border: 1px solid #ccc;
-  border-radius: 12px;
-  padding: 10px;
-  background-color: #f9f9f9;
-  transition: box-shadow 0.2s ease;
-}
-
-.map-card-link:hover {
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-}
-
-.map-card-thumbnail img {
-  max-width: 40px;
-  height: auto;
-  text-align: center;
-  object-fit: cover;
-  border-radius: 8px;
-  margin-right: 10px;
-}
-
-.map-card-info {
-  flex-grow: 1;
-}
-
-.map-card-title {
-  font-size: 1.1em;
-  font-weight: bold;
-  color: #333;
-}
-
-body.dark-mode .map-card-title {
-  color: $my_gray_white;
-}
-
-.map-card-address {
-  font-size: 0.9em;
-  color: #666;
-}
-
-body.dark-mode .map-card-address {
-  color: $my_gray_white;
-}
-
-// ----------------------------------------
-
 // The style of the back-to-top button
 #back-to-top {
   position: fixed;
@@ -478,10 +272,6 @@ body.dark-mode .map-card-address {
 body.dark-mode {
   background-color: $my_dark;
   color: $my_gray_white;
-}
-
-body.dark-mode a {
-  color: gray;
 }
 
 /* 按钮样式可自定义 */
@@ -635,16 +425,11 @@ body,
 .toc__menu,
 #footer,
 .wikitable,
-.map-card,
-.map-card-title,
-.map-card-address,
 .reveal-on-hover,
 .masthead,
 .page__footer::before,
 .sidebar.sticky,
-#dark-mode-toggle,
-.short_introduction_wrapper,
-.important_info_wrapper {
+#dark-mode-toggle {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
@@ -671,13 +456,6 @@ body.homepage .archive {
   width: 180px; // 你可以自定义大小
   border-radius: 8px; // 圆角，可选
   box-shadow: 0 0 6px rgba(0, 0, 0, 0.2); // 可选阴影
-}
-
-// ----------------------------------------
-
-// The styles of the titles in different orders
-.page__content h2 {
-  color: $my_custom_color_1;
 }
 
 // ----------------------------------------
@@ -738,11 +516,17 @@ body.dark-mode .image-dark {
   content: "";
   position: absolute;
   inset: 0;
-  background-color: rgba(0, 0, 0, 0.3);
+  background: linear-gradient(transparent, rgba(0, 0, 0, .28) 42% 58%, transparent),
+              rgba(0, 0, 0, .3);
   /* 黑色遮罩层 */
   z-index: 1;
 }
 
+
+.my_hero__title, .my_hero__subtitle {
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, .45);
+}
 
 .my_hero__title {
   font-size: 3rem;
@@ -816,42 +600,6 @@ body.dark-mode .image-dark {
 }
 
 // ----------------------------------------
-
-// Info-span
-
-.info_span {
-  font-family: ChineseFont;
-  background-color: $--color-6;
-  border: 2px solid;
-  border-color: gray;
-  border-radius: 8px;
-  padding: 0.2em 0.2em;
-  // font-size: 0.9em;
-  transition: color 0.3s ease;
-}
-
-body.dark-mode .info_span {
-  color: $my_dark;
-}
-
-// ----------- ----------------------------
-
-// Warning-span
-
-.warning_span {
-  font-family: ChineseFont;
-  background-color: $--color-3;
-  border: 2px solid;
-  border-color: $--color-4;
-  border-radius: 8px;
-  padding: 0.2em 0.2em;
-  // font-size: 0.9em;
-  transition: color 0.3s ease;
-}
-
-body.dark-mode .warning_span {
-  color: $my_dark;
-}
 
 // Styles of the class "collapse-panel"
 
@@ -928,37 +676,6 @@ body.dark-mode .warning_span {
   height: 0 !important;
 }
 
-.short_introduction_wrapper {
-  background-color: $my_gray_white;
-  border: 2px solid $my_gray;
-  border-radius: 8px;
-  margin-bottom: $indent-var;
-  padding: 0.5em;
-}
-
-body.dark-mode .short_introduction_wrapper {
-  color: $my_gray_white;
-  background-color: $my_light_dark;
-  border-color: $my_gray_white;
-}
-
-.important_info_wrapper {
-  background-color: $my_gray_white;
-  color: $--color-7;
-  border: 2px solid $my_gray;
-  border-radius: 8px;
-  margin-bottom: $indent-var;
-  padding: 0.5em;
-}
-
-body.dark-mode .important_info_wrapper {
-  // color: $my_gray_white;
-  background-color: $my_dark_gray_light;
-  border-color: $my_dark_gray_light;
-}
-
-// ----------------------------------------
-
 /* Dark mode switch image for the excerpt image */
 
 /* 1. 容器设置 */
@@ -990,52 +707,4 @@ body.dark-mode .excerpt-image-container .img-light {
 
 body.dark-mode .excerpt-image-container .img-dark {
   opacity: 1; /* 黑夜图淡入 */
-}
-
-/* === Blog 正文图片切换 === */
-
-/* 1. 外层容器 */
-.blog-image-wrapper {
-  position: relative;    /* 作为定位基准 */
-  display: inline-block; /* 包裹内容 */
-  line-height: 0;        /* 消除空隙 */
-}
-
-/* 2. 链接通用设置 */
-.blog-image-wrapper a {
-  transition: opacity 0.3s ease; /* 丝滑过渡放在 a 标签上 */
-  width: 100%;
-}
-
-.blog-image-wrapper img {
-  width: 100%;
-  height: auto;
-}
-
-/* 3. 白天链接（基准层） */
-.blog-image-wrapper .link-light {
-  display: block;  /* 正常流布局 */
-  opacity: 1;      /* 默认显示 */
-}
-
-/* 4. 黑夜链接（覆盖层） */
-.blog-image-wrapper .link-dark {
-  position: absolute; /* 绝对定位，盖在白天图上面 */
-  top: 0;
-  left: 0;
-  opacity: 0;           /* 默认看不见 */
-  pointer-events: none; /* 关键！看不见时，鼠标可以穿透它，点到下面的白天图 */
-}
-
-/* === 切换逻辑 === */
-
-/* 当进入黑夜模式 */
-body.dark-mode .blog-image-wrapper .link-light {
-  opacity: 0;           /* 白天图淡出 */
-  pointer-events: none; /* 白天图失效，防止误触 */
-}
-
-body.dark-mode .blog-image-wrapper .link-dark {
-  opacity: 1;           /* 黑夜图淡入 */
-  pointer-events: auto; /* 关键！恢复点击响应，现在点的是黑夜图 */
 }

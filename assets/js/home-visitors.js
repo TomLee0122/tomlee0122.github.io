@@ -21,7 +21,8 @@
   const axis = get(".home-visitors__axis");
   const tooltip = get("output");
   const buttons = card.querySelectorAll("button[data-days]");
-  let data, points, frame, range = "all";
+  let data, points, range = "all";
+  let displayedTotal, frame;
 
   const ago = (today, offset) => new Date(Date.parse(today) - offset * 86400000).toISOString().slice(0, 10);
   const dateLabel = (date, options) => new Date(date).toLocaleDateString(locale, { timeZone: "UTC", ...options });
@@ -226,20 +227,30 @@
     plot.onfocus = () => select(index);
   }
 
+  function updateTotal(total) {
+    cancelAnimationFrame(frame);
+    // Start from the number on screen, even if a previous transition was interrupted.
+    const from = displayedTotal ?? total;
+    const start = performance.now();
+    function animate(now) {
+      const t = motion.matches ? 1 : Math.min(1, Math.max(0, now - start) / 420);
+      const value = Math.round(total + (from - total) * (1 - t) ** 3);
+      if (value !== displayedTotal) {
+        displayedTotal = value;
+        number.textContent = numbers.format(value);
+      }
+      if (value !== total) frame = requestAnimationFrame(animate);
+    }
+    animate(start);
+  }
+
   function render() {
     buttons.forEach(btn => btn.setAttribute("aria-pressed", String(btn.dataset.days === range)));
     points = series();
     const total = range === "all" ? points[points.length - 1].count : data.periods[range].total;
     label.textContent = caption();
     get(".visually-hidden").textContent = zh ? `${total} 位独立访客` : `${numbers.format(total)} unique visitor${total === 1 ? "" : "s"}`;
-    cancelAnimationFrame(frame);
-    const start = performance.now();
-    function animate(now) {
-      const t = motion.matches ? 1 : Math.min(1, Math.max(0, now - start) / 420);
-      number.textContent = numbers.format(Math.round(total * (1 - (1 - t) ** 3)));
-      if (t < 1) frame = requestAnimationFrame(animate);
-    }
-    animate(start);
+    updateTotal(total);
     plot.hidden = points.length < 2;
     card.classList.toggle("is-compact", plot.hidden);
     plot.tabIndex = 0;
@@ -257,7 +268,11 @@
         render();
         buttons.forEach(btn => {
           btn.disabled = false;
-          btn.onclick = () => { range = btn.dataset.days; render(); };
+          btn.onclick = () => {
+            if (range === btn.dataset.days) return;
+            range = btn.dataset.days;
+            render();
+          };
         });
         let width = plot.clientWidth;
         if ("ResizeObserver" in window) new ResizeObserver(() => {

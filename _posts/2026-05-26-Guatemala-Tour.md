@@ -12,6 +12,12 @@ my_wide_image:
   title: '危地马拉'
   subtitle: '天外有天'
 layout: single
+map_set: guatemala
+photo_dir: "/assets/images/Travel/Guatemala Tour/"
+heading_colors:
+  h1: { light: "#215E57", dark: "#83D7C6" }
+  h2: { light: "#415A71", dark: "#AFC9E3" }
+  h3: { light: "#89603B", dark: "#E3BC90" }
 classes: wide
 author_profile: true
 authors:
@@ -27,11 +33,11 @@ permalink: /personal-tags/guatemala-tour
 
 <b><a href="/personal-tags/guatemala-tour_EN" class="custom-link-3">English version</a> of the blog.</b>
 
-# <span style="color: #8E403A;">前言</span>
+# 前言
 
 这篇 blog 记录了与 ptr, Steven 在危地马拉的旅行经历。我们于2026年5月28日抵达危地马拉城拉奥罗拉国际机场 (Aeropuerto Internacional La Aurora), 并于6月2日早上返程前往芝加哥。危地马拉的旅行多元而统一。阿蒂特兰湖 (Lake Atitlán) 与周边小镇的居民热情好客，令人流连忘返的平静与安逸的生活氛围背后，是古玛雅 (Maya) 文明的熏陶；安提瓜 (Antigua) 小镇则既保留了其西班牙殖民时期的建筑风格，又依靠它出众的旅游资源融合了许多国际元素，其身旁的三座火山：阿卡特南戈火山 (Volcán Acatenango)、火火山 (Volcán de Fuego) 与水火山 (Volcán de Agua) 从高处鸟瞰着安提瓜小镇与远处的危地马拉城，似是镇守着这片神奇的土地。无论如何，这个国度中永恒地充斥着人类与自然的对话。
 
-# <span style="color: #8E403A;">主要旅行景点</span>
+# 主要旅行景点
 
 ## 危地马拉城 (Guatemala City)
 
@@ -46,27 +52,21 @@ permalink: /personal-tags/guatemala-tour
   </p>
 </blockquote>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_5776.webp">
-  <img src="/assets/images/Travel/Guatemala Tour/IMG_5776.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em;">危地马拉城一景。</figcaption>
-</div>
+{% photos %}
+- IMG_5776.webp
+caption: 危地马拉城一景。
+{% endphotos %}
 
 
 ## 阿蒂特兰湖 (Lake Atitlán)
 
 下飞机后，我们在危地马拉城短暂停留后，就开始了前往阿蒂特兰湖的旅程。这段旅程可以说非常漫长，但又充满着沿途的风景。从危地马拉城出发，沿着 CA-1 公路一路向前，在大约三个小时后转入驶向阿蒂特兰湖的乡镇公路。最后一段公路的海拔落差很大，道路曲折，却也是最让人惊叹的一段。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_5779.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_5779.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_5781.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_5781.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">CA-1 公路一路的风景。</figcaption>
+{% photos %}
+- IMG_5779.webp
+- IMG_5781.webp
+caption: CA-1 公路一路的风景。
+{% endphotos %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -77,30 +77,14 @@ permalink: /personal-tags/guatemala-tour
   </p>
 </blockquote>
 
-<div class="map-desktop" style="text-align: center; margin-bottom: 2em;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d494459.0493314359!2d-91.19003704140134!3d14.486909834246777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x8589a15f18a23e65%3A0xa8d9f9b1ae2d4eca!2z5ouJ5aWl572X5ouJ5Zu96ZmF5py65Zy6IOWNseWcsOmprOaLiSBDZGFkLiBkZSBHdWF0ZW1hbGEsIDlhIEF2ZW5pZGEsIERpcmVjY2nDs27pgq7mlL_nvJbnoIE6IDAxMDEz!3m2!1d14.5879704!2d-90.5306907!4m5!1s0x85894ac7c083b493%3A0xa6e33f7d6b54910!2z6Zi_6JKC54m55YWw5rmWIOWNseWcsOmprOaLiQ!3m2!1d14.6906713!2d-91.2025207!5e0!3m2!1szh-CN!2sus!4v1794773685786!5m2!1szh-CN!2sus" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">从拉奥罗拉国际机场到阿蒂特兰湖的路线。</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/MCsmPcAQUuH1deGX8" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Chicago River Tour/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">拉奥罗拉国际机场 &rarr; 阿蒂特兰湖</div>
-      <div class="map-card-address">Aeropuerto Internacional La Aurora &rarr; Lake Atitlán, Guatemala</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="airport-to-lake-atitlan" %}
 
 阿蒂特兰湖湖面海拔约 1,560 米，湖水蓄在远古火山喷发后留下的盆地里，南岸耸立着阿蒂特兰、托利曼和圣佩德罗三座火山。湖边散落着各有特色的玛雅村镇。从帕纳哈切尔的码头搭船，可以一边看火山，一边去圣胡安拉拉古纳（San Juan La Laguna）逛壁画街巷和当地的织布合作社。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_5788.webp">
-  <img src="/assets/images/Travel/Guatemala Tour/IMG_5788.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em;">阿蒂特兰湖一景。</figcaption>
-</div>
+{% photos %}
+- IMG_5788.webp
+caption: 阿蒂特兰湖一景。
+{% endphotos %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -117,88 +101,50 @@ permalink: /personal-tags/guatemala-tour
 
 圣佩德罗小镇的道路都是由石砖铺砌的，但是为了交通安全，在每个石砖路的交汇处又设置了现代的红绿灯，似是古老的文明在现代科技面前不情愿地开了一道窗。小镇上的房屋大多不高，两两之间紧挨着。屋檐下时常能看到洗衣服的妇女们。我们居住的 airbnb 位于小镇的其中一条主街道上的一个咖啡店旁边。屋外的阿蒂特兰湖和相邻的小镇一览无余。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_0293.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_0293.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_0291.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_0291.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_5814.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_5814.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_0294.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_0294.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左上</b>：圣佩德罗小镇街上头顶洗衣盆的妇女们；<b>右上</b>：从我们的住处望去；<b>左下</b>：夜晚的圣佩德罗小镇；<b>右下</b>：当地人信奉的“神鸟”。</figcaption>
+{% photos %}
+- IMG_0293.webp | 圣佩德罗小镇街上头顶洗衣盆的妇女们。
+- IMG_0291.webp | 从我们的住处望去。
+- IMG_5814.webp | 夜晚的圣佩德罗小镇。
+- IMG_0294.webp | 当地人信奉的“神鸟”。
+{% endphotos %}
 
 ### 圣胡安－拉拉古纳小镇 (San Juan La Laguna)
 
 街头壁画与纺织业是圣胡安-拉拉古纳小镇的特色。这里有一条著名的“雨伞街”值得打卡。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_5833.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_5833.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_5836.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_5836.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_0327.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_0327.webp" alt="Image 3">
-  </a>
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_0318.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_0318.webp" alt="Image 4">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左上、左下</b>：圣胡安小镇的街景；<b>右上、右下</b>：街头描绘当地文化的画作与雕塑。</figcaption>
+{% photos %}
+- IMG_5833.webp | 圣胡安小镇的街景。
+- IMG_5836.webp | 街头描绘当地文化的画作与雕塑。
+- IMG_0327.webp | 圣胡安小镇的街景。
+- IMG_0318.webp | 街头描绘当地文化的画作与雕塑。
+{% endphotos %}
 
 ### 圣马科斯－拉拉古纳 (San Marcos La Laguna)
 
 圣马科斯-拉拉古纳小镇是阿蒂特兰湖西北岸的一座小镇，以瑜伽、冥想和悠闲的生活氛围闻名。小镇上可以看到不少有关瑜伽与冥想的店铺，既有单次体验，也有持续数日的短期课程。不少游客因此专程前往这里。圣马科斯小镇同时拥有着非常优美的湖景与火山景观。或许在小镇的一家咖啡馆上点一杯咖啡，静静欣赏阿蒂特兰湖的湖光山色，也是一种不错的选择。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_5848.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_5848.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_5852.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_5852.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左</b>：圣马科斯小镇上的一家瑜伽、冥想馆；<b>右</b>：从小镇眺望阿蒂特兰湖与远处的火山，<span class="reveal-on-hover">有没有一点形似富士山？</span></figcaption>
+{% photos %}
+- IMG_5848.webp | 圣马科斯小镇上的一家瑜伽、冥想馆。
+- IMG_5852.webp | 从小镇眺望阿蒂特兰湖与远处的火山，<span class="reveal-on-hover" tabindex="0">有没有一点形似富士山？</span>
+{% endphotos %}
 
 ### 帕纳哈切尔 (Panajachel)
 
 帕纳哈切尔留给我最深的印象是这里有着众多手工艺品商店，商品中罗列着从纺织品（衣服、帽子、毛巾、地毯等等）到木制品（木头家具、雕塑、玩偶），再到陶瓷制品（陶瓷餐具和其他装饰物）等一应俱全。这些商品大多是当地的居民手工制作的，十分有当地特色和旅游纪念价值，价格也并不算很贵（不过作为游客会有一定的砍价空间）。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_5861.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_5861.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_0375.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_0375.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左</b>：帕纳哈切尔街头一景；<b>右</b>：街边的小店中当地人在下国际象棋。</figcaption>
+{% photos %}
+- IMG_5861.webp | 帕纳哈切尔街头一景。
+- IMG_0375.webp | 街边的小店中当地人在下国际象棋。
+{% endphotos %}
 
 ### 圣地亚哥－阿蒂特兰 (Santiago Atitlán)
 
 印象中圣地亚哥－阿蒂特兰小镇是最接近火山的一个小镇：这片湖泊和周围的文明的起源就在眼前。这里的宗教氛围很浓厚，小镇上有许多教堂与宗教故事中的人物的雕像。与帕纳哈切尔小镇相似，这里也分布着许多手工制品商店。
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_5865.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_5865.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_0393.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Guatemala Tour/IMG_0393.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>左</b>：街上一个不起眼的人家中的宗教雕像；<b>右</b>：从圣地亚哥－阿蒂特兰小镇湖边观望火山。火山仿佛触手可及。</figcaption>
+{% photos %}
+- IMG_5865.webp | 街上一个不起眼的人家中的宗教雕像。
+- IMG_0393.webp | 从圣地亚哥－阿蒂特兰小镇湖边观望火山。火山仿佛触手可及。
+{% endphotos %}
 
 ## 安提瓜 (Antigua)
 
@@ -221,21 +167,19 @@ permalink: /personal-tags/guatemala-tour
 
 圣卡塔利娜拱门是安提瓜小镇的标志性建筑，它建于1693年。天气晴朗时，可以从拱门的一侧透过拱门看到远处的水火山 (Volcán de Agua)。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_6119.webp">
-  <img src="/assets/images/Travel/Guatemala Tour/IMG_6119.webp" alt="" style="max-width: 70%; height: auto;"></a>
-  <figcaption style="margin-top: 1em;">圣卡塔利娜拱门和身后的水火山。拱门下一对新人正享受着他们的爱情。整个安提瓜小镇的道路都由照片中的石板铺成。</figcaption>
-</div>
+{% photos %}
+- IMG_6119.webp
+caption: 圣卡塔利娜拱门和身后的水火山。拱门下一对新人正享受着他们的爱情。整个安提瓜小镇的道路都由照片中的石板铺成。
+{% endphotos %}
 
 ### 后山 (Cerro de la Cruz)
 
 安提瓜的后山又称为十字架山，位于安提瓜小镇的西北方向。顾名思义，这座山上有一座巨大的十字架，它和山脚下的安提瓜小镇与远处的火山同框。
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Guatemala Tour/IMG_6098.webp">
-  <img src="/assets/images/Travel/Guatemala Tour/IMG_6098.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em;">后山的十字架、山脚的安提瓜小镇与远处的火山。</figcaption>
-</div>
+{% photos %}
+- IMG_6098.webp
+caption: 后山的十字架、山脚的安提瓜小镇与远处的火山。
+{% endphotos %}
 
 ### 阿卡特南戈火山 (Volcán Acatenango)
 
@@ -243,7 +187,7 @@ permalink: /personal-tags/guatemala-tour
 
 ### 水火山 (Volcán de Agua)
 
-# <span style="color: #8E403A;">附录 I: 旅行日程</span>
+# 附录 I: 旅行日程
 
 <div style="max-width: 90%; text-align: center; margin: 0 auto; margin-bottom: 2em">
 <table class="my_table_1" border="1">
@@ -332,4 +276,4 @@ permalink: /personal-tags/guatemala-tour
 </table>
 </div>
 
-# <span style="color: #8E403A;">附录 II: 餐厅</span>
+# 附录 II: 餐厅

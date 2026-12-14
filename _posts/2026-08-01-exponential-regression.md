@@ -24,6 +24,8 @@ categories:
 tags:
   - Minimax
 layout: single
+photo_dir: "/assets/images/Research/exponential-regression/"
+photo_type: diagram
 classes: wide
 mathjax: true
 author_profile: true
@@ -36,7 +38,7 @@ toc: false
 permalink: /research-tags/exponential-regression
 ---
 
-# <span style="color: #8E403A;">Authors</span>
+# Authors
 
 <b><a href="https://tomlee0122.github.io/" class="custom-link-3">Yikun Li</a></b><br> 
 <b>Affiliation</b>: Department of Statistics and Data Science, Northwestern University<br>
@@ -50,7 +52,7 @@ permalink: /research-tags/exponential-regression
 <b>Affiliation</b>: Department of Statistics and Data Science, Northwestern University<br>
 <b>Email</b>: <a href="mailto:mneykov@northwestern.edu" class="custom-link-3">mneykov@northwestern.edu</a>
 
-# <span style="color: #8E403A;">Abstract</span>
+# Abstract
 
 This paper establishes the minimax estimation rate for nonparametric exponential family regression under star-shaped constraints. We consider a parameter space $K$ that is a star-shaped subset of the hypercube $[-M, M]^n$ for a known constant $M > 0$. We operate under the assumption that the underlying exponential family is nonsingular with a twice continuously differentiable log-partition function. Our main result demonstrates that the minimax rate of the $\ell _{2}$ error of such estimation problem is $\epsilon^{* 2} \wedge \operatorname{diam}(K)^2$ up to constants exclusively depending on $M$. Here, the critical radius $\epsilon^{* }$ is defined as
 \\[
@@ -62,30 +64,12 @@ Furthermore, we investigate the computational aspects of this estimation problem
 
 Finally, to illustrate the efficacy of our framework, we derive the minimax optimal rates for some concrete examples.
 
-<div style="text-align: center;">
-  
-  <div class="blog-image-wrapper" style="max-width: 75%;">
-    
-    <a href="/assets/images/Research/exponential-regression/excerpt.png" 
-       class="link-light">
-      <img src="/assets/images/Research/exponential-regression/excerpt.png" 
-           alt="Main concepts light">
-    </a>
+{% photos width="75%" dark="excerpt_invert.png" %}
+- excerpt.png
+caption: The image illustrating the main concepts of the work.
+{% endphotos %}
 
-    <a href="/assets/images/Research/exponential-regression/excerpt_invert.png" 
-       class="link-dark">
-      <img src="/assets/images/Research/exponential-regression/excerpt_invert.png" 
-           alt="Main concepts dark">
-    </a>
-    
-  </div>
-
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">
-    The image illustrating the main concepts of the work.
-  </figcaption>
-</div>
-
-# <span style="color: #8E403A;">Availability</span>
+# Availability
 
 The preprint of this work is available <a href="https://arxiv.org/abs/2503.10794v2" class="custom-link-3">here</a>, or you can find the up-to-date PDF file <a href="/assets/pdf/Research/exponential-regression/main_arXiv.pdf" class="custom-link-3">here.
 

@@ -1,0 +1,54 @@
+{%- assign place = site.data.places[page.map_set][include.id] -%}
+{%- assign english = false -%}
+{%- if page.map_language == "en" -%}{%- assign english = true -%}{%- endif -%}
+{%- assign name = place.name -%}
+{%- assign address = place.address -%}
+{%- assign note = place.note -%}
+{%- assign title = place.title -%}
+{%- assign embed = place.embed -%}
+{%- if english -%}
+  {%- assign name = place.name_en | default: name -%}
+  {%- assign address = place.address_en | default: address -%}
+  {%- assign note = place.note_en | default: note -%}
+  {%- assign title = place.title_en | default: title -%}
+  {%- assign embed = place.embed_en | default: embed -%}
+{%- endif -%}
+{%- assign query = name | append: ' ' | append: address | strip | url_encode -%}
+{%- assign search = 'https://www.google.com/maps/search/?api=1&query=' | append: query -%}
+{%- assign preview = 'https://www.google.com/maps?output=embed&q=' | append: query -%}
+{%- assign label = title | default: note | default: name -%}
+{%- if name -%}
+<figure class="place-map"{% if page.maps_collapsed %} data-collapsed{% endif %}{% if place.anchor %} id="{{ place.anchor | escape }}"{% endif %}>
+  <figcaption class="place-map__header">
+    <span class="place-map__marker" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        {% if place.route %}<circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.5 6H17a3 3 0 1 1 0 6H7a3 3 0 1 0 0 6h9.5"/>
+        {% else %}<path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/>{% endif %}
+      </svg>
+    </span>
+    <span class="place-map__info">
+      <strong>{{ name | escape }}</strong>
+      {% if address %}<span class="place-map__address">{{ address | escape }}</span>{% endif %}
+    </span>
+    <span class="place-map__actions">
+      <a href="{{ place.url | default: search | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{% if english %}Open {{ name | escape }} in Google Maps (new tab){% else %}在 Google Maps 中打开{{ name | escape }}（新标签页）{% endif %}">
+        Google Maps
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg>
+      </a>
+      <button type="button" hidden aria-expanded="false">
+        <span class="place-map__show">{% if english %}Show map{% else %}展开地图{% endif %}</span>
+        <span class="place-map__hide">{% if english %}Hide map{% else %}收起地图{% endif %}</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+      </button>
+    </span>
+  </figcaption>
+  <div class="place-map__canvas" hidden>
+    <template>
+      <iframe src="{{ embed | default: preview | escape }}" title="{{ label | escape }}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </template>
+  </div>
+  {% if note %}<p class="place-map__note">{{ note | escape }}</p>{% endif %}
+</figure>
+{%- else -%}
+  <strong>Missing map entry — {{ page.map_set | escape }}/{{ include.id | escape }}</strong>
+{%- endif -%}

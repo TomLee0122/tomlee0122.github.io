@@ -1,0 +1,137 @@
+# Use the key in {% include place-map.html id="..." %}.
+
+smith-tower:
+  name: "史密斯塔"
+  address: "506 2nd Ave, Seattle, WA 98104, USA"
+  title: "地图上的史密斯塔。"
+  url: "https://maps.app.goo.gl/cK9ExopnGLCMiE6f8"
+  embed: "https://www.google.com/maps?q=Smith+Tower,+506+2nd+Ave,+Seattle,+WA+98104&output=embed"
+  anchor: "smith_tower"
+
+central-library:
+  name: "西雅图中央图书馆"
+  address: "1000 4th Ave, Seattle, WA 98104, USA"
+  title: "地图上的西雅图中央图书馆。"
+  url: "https://maps.app.goo.gl/WhLuRymb1YF8DEjR9"
+  embed: "https://www.google.com/maps?q=Seattle+Central+Library,+1000+4th+Ave,+Seattle,+WA+98104&output=embed"
+  anchor: "central_library"
+
+art-museum:
+  name: "西雅图艺术博物馆"
+  address: "1300 1st Ave, Seattle, WA 98101, USA"
+  title: "地图上的西雅图艺术博物馆。"
+  url: "https://maps.app.goo.gl/ZfNcsSD6V97hCVSw7"
+  embed: "https://www.google.com/maps?q=Seattle+Art+Museum,+1300+1st+Ave,+Seattle,+WA+98101&output=embed"
+  anchor: "art_museum"
+
+pike-place-market:
+  name: "派克市场"
+  address: "85 Pike St, Seattle, WA 98101, USA"
+  title: "地图上的派克市场。"
+  url: "https://maps.app.goo.gl/6ymgc27aHKMoDQM19"
+  embed: "https://www.google.com/maps?q=Pike+Place+Market,+85+Pike+St,+Seattle,+WA+98101&output=embed"
+  anchor: "pike_place_market"
+
+seattle-great-wheel:
+  name: "西雅图摩天轮"
+  address: "1301 Alaskan Way, Seattle, WA 98101, USA"
+  title: "地图上的西雅图摩天轮。"
+  url: "https://maps.app.goo.gl/5VZaKUM2H1kz46b78"
+  embed: "https://www.google.com/maps?q=Seattle+Great+Wheel,+1301+Alaskan+Way,+Seattle,+WA+98101&output=embed"
+  anchor: "seattle_great_wheel"
+
+space-needle:
+  name: "太空针塔"
+  address: "400 Broad St, Seattle, WA 98109, USA"
+  title: "地图上的太空针塔。"
+  url: "https://maps.app.goo.gl/6mQmoC547CdrzAh27"
+  embed: "https://www.google.com/maps?q=Space+Needle,+400+Broad+St,+Seattle,+WA+98109&output=embed"
+  anchor: "space_needle"
+
+chihuly-garden-and-glass:
+  name: "奇胡利玻璃艺术园"
+  address: "305 Harrison St, Seattle, WA 98109, USA"
+  title: "地图上的奇胡利玻璃艺术园。"
+  url: "https://maps.app.goo.gl/5N1kcTRQZ9hSsPmw6"
+  embed: "https://www.google.com/maps?q=Chihuly+Garden+and+Glass,+305+Harrison+St,+Seattle,+WA+98109&output=embed"
+  anchor: "chihuly_garden_and_glass"
+
+kerry-park:
+  name: "凯瑞公园"
+  address: "211 W Highland Dr, Seattle, WA 98119, USA"
+  title: "地图上的凯瑞公园。"
+  url: "https://maps.app.goo.gl/9sWoa1hWTm5i6DFU6"
+  embed: "https://www.google.com/maps?q=Kerry+Park,+211+W+Highland+Dr,+Seattle,+WA+98119&output=embed"
+  anchor: "kerry_park"
+
+ballard-locks-fish-ladder:
+  name: "Ballard Locks Fish Ladder"
+  address: "2930 W Commodore Way, Seattle, WA 98199, USA"
+  title: "地图上的 Ballard Locks Fish Ladder。"
+  url: "https://maps.app.goo.gl/YqnW9dxvo5nbc3KXA"
+  embed: "https://www.google.com/maps?q=Ballard+Locks+Fish+Ladder,+2930+W+Commodore+Way,+Seattle,+WA+98199&output=embed"
+  anchor: "ballard_locks_fish_ladder"
+
+nordic-museum:
+  name: "西雅图国家北欧博物馆"
+  address: "2655 NW Market St, Seattle, WA 98107, USA"
+  title: "地图上的西雅图国家北欧博物馆。"
+  url: "https://maps.app.goo.gl/3HKoZMtKLn5FwhZ96"
+  embed: "https://www.google.com/maps?q=National+Nordic+Museum,+2655+NW+Market+St,+Seattle,+WA+98107&output=embed"
+  anchor: "nordic_museum"
+
+qiao-lin-hotpot:
+  name: "侨林火锅"
+  address: "1510 7th Ave, Seattle, WA 98101, USA"
+  title: "地图上的侨林火锅。"
+  url: "https://maps.app.goo.gl/rasTE1uQso6QC9Pu5"
+  embed: "https://www.google.com/maps?q=Qiao+Lin+Hotpot,+1510+7th+Ave,+Seattle,+WA+98101&output=embed"
+  anchor: "qiao_lin_hotpot"
+
+maneki-restaurant:
+  name: "Maneki Restaurant"
+  address: "304 6th Ave S, Seattle, WA 98104, USA"
+  title: "地图上的 Maneki Restaurant。"
+  url: "https://maps.app.goo.gl/t9yLHHA5HxjhXcEb9"
+  embed: "https://www.google.com/maps?q=Maneki+Restaurant,+304+6th+Ave+S,+Seattle,+WA+98104&output=embed"
+  anchor: "maneki_restaurant"
+
+original-starbucks:
+  name: "Original Starbucks"
+  address: "1912 Pike Pl, Seattle, WA 98101, USA"
+  title: "地图上的星巴克派克市场店。"
+  url: "https://maps.app.goo.gl/zsaTwqbXxwmTVPAHA"
+  embed: "https://www.google.com/maps?q=Original+Starbucks,+1912+Pike+Pl,+Seattle,+WA+98101&output=embed"
+  anchor: "original_starbucks"
+
+umi-sake-house:
+  name: "Umi Sake House"
+  address: "2230 1st Ave, Seattle, WA 98121, USA"
+  title: "地图上的 Umi Sake House。"
+  url: "https://maps.app.goo.gl/FYvcMNTWn5fUVUPz7"
+  embed: "https://www.google.com/maps?q=Umi+Sake+House,+2230+1st+Ave,+Seattle,+WA+98121&output=embed"
+  anchor: "umi_sake_house"
+
+carmines-on-fifth:
+  name: "Carmine’s on Fifth"
+  address: "1420 5th Ave, Seattle, WA 98101, USA"
+  title: "地图上的 Carmine’s on Fifth。"
+  url: "https://maps.app.goo.gl/9bjHnvxNDFqf569o9"
+  embed: "https://www.google.com/maps?q=Carmines+on+Fifth,+1420+5th+Ave,+Seattle,+WA+98101&output=embed"
+  anchor: "carmines_on_fifth"
+
+a-plus-hong-kong-kitchen:
+  name: "A+ Hong Kong Kitchen"
+  address: "419 6th Ave S, Seattle, WA 98104, USA"
+  title: "地图上的 A+ Hong Kong Kitchen。"
+  url: "https://maps.app.goo.gl/s4RFox3sgQNWFx9J6"
+  embed: "https://www.google.com/maps?q=A%2B+Hong+Kong+Kitchen,+419+6th+Ave+S,+Seattle,+WA+98104&output=embed"
+  anchor: "a_plus_hong_kong_kitchen"
+
+rondo-japanese-kitchen:
+  name: "Rondo Japanese Kitchen"
+  address: "224 Broadway E, Seattle, WA 98102, USA"
+  title: "地图上的 Rondo Japanese Kitchen。"
+  url: "https://maps.app.goo.gl/svfk1fLeygoPh8sw5"
+  embed: "https://www.google.com/maps?q=Rondo+Japanese+Kitchen,+224+Broadway+E,+Seattle,+WA+98102&output=embed"
+  anchor: "rondo_japanese_kitchen"

@@ -1,0 +1,25 @@
+{% assign group_caption = gallery.caption | default: '' | markdownify | strip | remove: '<p>' | remove: '</p>' -%}
+<figure class="photo-gallery photo-gallery--{{ gallery.type }}" style="--gallery-width: {{ gallery.width }}">
+  {% for row in gallery.rows %}
+    <div class="photo-gallery__row{% if row.size == 2 and row[0].ratio < 1 and row[1].ratio < 1 %} photo-gallery__row--portraits{% endif %}">
+      {% for photo in row %}
+        {% assign image_url = photo.path | relative_url | escape %}
+        {% assign filename = photo.path | split: '/' | last %}
+        {% assign caption = photo.caption | markdownify | strip | remove: '<p>' | remove: '</p>' %}
+        {% assign description = photo.alt | default: caption | default: group_caption | strip_html | strip | default: filename %}
+        {% assign extension = filename | split: '.' | last | downcase %}
+        <figure class="photo-gallery__item" style="--photo-ratio: {{ photo.ratio }}; --photo-width: {% if extension == 'svg' %}100%{% else %}{{ photo.width }}px{% endif %}">
+          <a class="photo-gallery__link" href="{{ image_url }}" data-image-viewer{% if photo.dark %} data-photo-dark="{{ photo.dark | relative_url | escape }}"{% endif %}>
+            <img src="{{ image_url }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async" alt="{{ description | escape_once }}">
+          </a>
+          {% if caption != empty %}
+            <figcaption>{{ caption }}</figcaption>
+          {% endif %}
+        </figure>
+      {% endfor %}
+    </div>
+  {% endfor %}
+  {% if group_caption != empty %}
+    <figcaption>{{ group_caption }}</figcaption>
+  {% endif %}
+</figure>

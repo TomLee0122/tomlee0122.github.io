@@ -1,0 +1,72 @@
+# Use the key in {% include place-map.html id="..." %}.
+
+chicago-river-overview:
+  name: "芝加哥河全貌"
+  name_en: "Chicago River Overview"
+  note: "芝加哥河地图。其北支、南支、干流对应于芝加哥市中心附近\"Y\"型水道的三个河道。"
+  note_en: "Chicago River map. Its North Branch, South Branch, and Main Stem correspond to the three waterways in the \"Y\"-shaped channel near downtown Chicago."
+  url: "https://maps.app.goo.gl/mmTn51sRMyiDVLHRA"
+  embed: "https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d56530.046779693985!2d-87.63987213319413!3d41.8714625153871!3m2!1i1024!2i768!4f13.1!5e0!3m2!1szh-CN!2sus!4v1743992875439!5m2!1szh-CN!2sus"
+
+the-wrigley-building:
+  name: "箭牌大厦"
+  name_en: "The Wrigley Building"
+  address: "400-410 N Michigan Ave, Chicago, IL 60611"
+  title: "地图上的箭牌大厦。"
+  title_en: "The Wrigley Building on the map."
+  url: "https://maps.app.goo.gl/nzrDSDAaWw3w31jC6"
+  embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d883.033891620474!2d-87.62437441783523!3d41.8894130667085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2caea511689f%3A0x7d92d3215f6863d5!2sThe%20Wrigley%20Building!5e0!3m2!1szh-CN!2sus!4v1744083445081!5m2!1szh-CN!2sus"
+
+marina-city:
+  name: "马利纳城"
+  name_en: "Marina City"
+  address: "300 N State St, Chicago, IL 60654"
+  title: "地图上的马利纳城。"
+  title_en: "Marina City on the map."
+  url: "https://maps.app.goo.gl/kAwHFbBrSgD7K54H6"
+  embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.20329031507!2d-87.63116137328014!3d41.88848491476284!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cb1d258ab5b%3A0x44f88e8b932916f2!2sMarina%20City!5e0!3m2!1szh-CN!2sus!4v1744251516175!5m2!1szh-CN!2sus"
+
+merchandise-mart:
+  name: "芝加哥商品市场"
+  name_en: "Merchandise Mart"
+  address: "222 W Merchandise Mart Plaza, Chicago, IL, 60654"
+  title: "地图上的芝加哥商品市场。"
+  title_en: "The Merchandise Mart on the map."
+  url: "https://maps.app.goo.gl/iJiMmqPG27qKA1LJ8"
+  embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.206793365386!2d-87.63802472354905!3d41.88840957124053!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cb6e328686d%3A0x43f86a8214e286bb!2sTHE%20MART!5e0!3m2!1szh-CN!2sus!4v1744394988412!5m2!1szh-CN!2sus"
+
+mccormick-bridgehouse-chicago-river-museum:
+  name: "McCormick Bridgehouse & Chicago River Museum"
+  address: "99 Chicago Riverwalk, Chicago, IL 60601"
+  title: "地图上的McCormick Bridgehouse & Chicago River Museum."
+  title_en: "McCormick Bridgehouse & Chicago River Museum on the map."
+  url: "https://maps.app.goo.gl/dwhmZKPSk2kM4mJ48"
+  embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.2022186186614!2d-87.62723192328012!3d41.88850796476136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2caec38f3099%3A0x8d893967f1929d0!2sMcCormick%20Bridgehouse%20%26%20Chicago%20River%20Museum!5e0!3m2!1szh-CN!2sus!4v1744500110206!5m2!1szh-CN!2sus"
+
+150-n-riverside-plaza:
+  name: "河北路150號大厦"
+  name_en: "150 N Riverside Plaza"
+  address: "150 N Riverside Plaza, Chicago, IL 60606"
+  title: "地图上的河北路150號大厦。"
+  title_en: "150 N Riverside Plaza on the map."
+  url: "https://maps.app.goo.gl/Znjrx7RvkeexE6Ap9"
+  embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.3431983752107!2d-87.63980996102148!3d41.885475689664496!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cc7ed999a0b%3A0x4fc33263be6edca3!2z5rKz5YyX6LevMTUw6Jmf!5e0!3m2!1szh-CN!2sus!4v1744763676664!5m2!1szh-CN!2sus"
+
+chicago-opera-house:
+  name: "芝加哥歌剧院"
+  name_en: "Chicago Opera House"
+  address: "20 N Wacker Dr, Chicago, IL 60606"
+  title: "地图上的芝加哥歌剧院。"
+  title_en: "The Chicago Opera House on the map."
+  url: "https://maps.app.goo.gl/ZeWpm2U1DzNrCWHu7"
+  embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5940.9783486303795!2d-87.6399726232803!3d41.88233576514791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cb8925e8fe5%3A0x1a7ed21598ee5c97!2z6Iqd5Yqg5ZOl5q2M5Ymn6Zmi!5e0!3m2!1szh-CN!2sus!4v1744771089820!5m2!1szh-CN!2sus"
+
+willis-tower:
+  name: "韦莱集团大厦"
+  name_en: "Willis Tower"
+  address: "233 S Wacker Dr, Chicago, IL 60606"
+  title: "地图上的韦莱集团大厦。"
+  title_en: "Willis Tower on the map."
+  url: "https://maps.app.goo.gl/hrAofC3xDSkRsGLL7"
+  embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5941.299612949914!2d-87.63848982328044!3d41.878880365364374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cbee269fbbb%3A0x10f6dce5eb88c7d!2z6Z-m6I6x6ZuG5Zui5aSn5Y6m!5e0!3m2!1szh-CN!2sus!4v1749880882625!5m2!1szh-CN!2sus"
+  embed_en: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5941.299612949914!2d-87.63848982328044!3d41.878880365364374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cbee269fbbb%3A0x10f6dce5eb88c7d!2z6Z-m6I6x6ZuG5Zui5aSn5Y6m!5e0!3m2!1sen!2sus!4v1749880882625!5m2!1sen!2sus"

@@ -1,5 +1,25 @@
 <!-- start custom head snippets -->
 
-<!-- insert favicons. use https://realfavicongenerator.net/ -->
+{% if page.collection == 'posts' and page.heading_colors %}
+  {% assign modes = 'light,dark' | split: ',' %}
+  <style>
+    {% for mode in modes %}
+      body{% if mode == 'dark' %}.dark-mode{% else %}:not(.dark-mode){% endif %} .page--post {
+        {%- for entry in page.heading_colors -%}
+          {%- assign color = entry[1][mode] -%}
+          {%- if color %}--post-{{ entry[0] | slugify }}: {{ color | escape }};{% endif -%}
+        {%- endfor -%}
+      }
+    {% endfor %}
+    {% comment %}Named colors (e.g. han-1) can highlight part of a heading.{% endcomment %}
+    {% assign levels = 'title,h1,h2,h3,h4,h5,h6' | split: ',' %}
+    {% for entry in page.heading_colors %}
+      {% unless levels contains entry[0] %}
+        {% assign key = entry[0] | slugify %}
+        .page--post .page__content > :is(h1,h2,h3,h4,h5,h6) .{{ key }} { color: var(--post-{{ key }}, inherit); }
+      {% endunless %}
+    {% endfor %}
+  </style>
+{% endif %}
 
 <!-- end custom head snippets -->

@@ -1,0 +1,198 @@
+/* In-article place and route previews use the same measure as photo groups. */
+.place-map {
+  --map-muted: #53685f;
+  display: block;
+  width: 96%;
+  min-width: 0;
+  margin: 1.8em auto;
+  border: 1px solid var(--site-border);
+  border-radius: 14px;
+  background: var(--site-surface);
+  color: var(--site-ink);
+  box-shadow: var(--site-shadow);
+  container-type: inline-size;
+  overflow: hidden;
+  break-inside: avoid;
+  scroll-margin-top: 1em;
+
+  body.dark-mode & { --map-muted: var(--site-muted); }
+
+  [hidden] { display: none; }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    margin: 0;
+    padding: 0.95rem 1.1rem;
+    font: inherit;
+    line-height: 1.5;
+    color: inherit;
+    text-align: start;
+  }
+
+  &__marker {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 2.45rem;
+    height: 2.45rem;
+    border-radius: 50%;
+    color: var(--site-accent);
+    background: var(--site-soft);
+
+    svg { width: 55%; height: 55%; }
+  }
+
+  &__info {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+
+    strong {
+      display: block;
+      font-size: 0.98em;
+      font-weight: 600;
+      text-wrap: pretty;
+    }
+  }
+
+  &__address {
+    display: block;
+    margin-top: 0.1em;
+    color: var(--map-muted);
+    font-size: 0.83em;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    font-size: 0.82rem;
+    white-space: nowrap;
+
+    svg {
+      width: 1em;
+      height: 1em;
+      stroke: currentColor;
+      stroke-width: 1.65;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+
+    a, button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35em;
+      min-height: 2.4rem;
+      padding: 0.45rem 0.65rem;
+      border: 0;
+      border-radius: 9px;
+      font: inherit;
+      font-weight: 500;
+      color: var(--link-ink);
+      cursor: pointer;
+      transition: background-color 160ms ease, color 160ms ease;
+    }
+
+    button { background: var(--site-soft); }
+    button svg { transition: transform 180ms ease; }
+    button[aria-expanded="false"] .place-map__hide,
+    button[aria-expanded="true"] .place-map__show { display: none; }
+    button[aria-expanded="true"] svg { transform: rotate(180deg); }
+    button:hover, button:focus-visible {
+      background: var(--site-accent);
+      color: var(--site-surface);
+    }
+  }
+
+  &__canvas {
+    --map-height: clamp(275px, 40vw, 540px);
+    @supports (height: 1cqi) {
+      --map-height: clamp(275px, 49cqi, min(540px, 65vh));
+    }
+    box-sizing: content-box;
+    width: 100%;
+    height: var(--map-height);
+    overflow: hidden;
+    border-top: 1px solid var(--site-border);
+    background-color: var(--site-soft);
+    color-scheme: light;
+
+    iframe {
+      display: block;
+      width: 100%;
+      // Reveal a fixed viewport so Google Maps doesn't re-center on each frame.
+      height: var(--map-height);
+      margin: 0;
+      border: 0;
+    }
+  }
+
+  .place-map__note {
+    margin: 0;
+    padding: 0.8rem 1.1rem;
+    color: var(--map-muted);
+    line-height: 1.65;
+    font-size: 0.875em;
+    text-wrap: pretty;
+    border-top: 1px solid var(--site-border);
+  }
+}
+
+// Only animate explicit toggles, never initial layout or breakpoint changes.
+@media (prefers-reduced-motion: no-preference) {
+  @supports (transition-behavior: allow-discrete) {
+    .place-map__canvas[data-manual] {
+      transition: height 210ms ease, opacity 180ms ease, display 210ms allow-discrete;
+    }
+
+    .place-map__canvas[data-manual][hidden] {
+      height: 0;
+      opacity: 0;
+    }
+
+    @starting-style {
+      .place-map__canvas[data-manual] {
+        height: 0;
+        opacity: 0;
+      }
+    }
+  }
+}
+
+.page__content .place-map__actions a {
+  &, &:visited { color: var(--link-ink); text-decoration: none; }
+  &:hover, &:focus-visible {
+    color: var(--site-ink);
+    background: var(--site-soft);
+    text-decoration: none;
+  }
+}
+
+@container (max-width: 640px) {
+  .place-map__header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.7rem;
+    padding: 0.9rem;
+  }
+  .place-map__marker { width: 2.15rem; height: 2.15rem; }
+  .place-map__actions {
+    grid-column: 1 / -1;
+    justify-content: space-between;
+    border-top: 1px solid var(--site-border);
+    padding-top: 0.65rem;
+    gap: 0.2rem;
+    font-size: 0.875rem;
+    flex-wrap: wrap;
+
+    a, button { min-height: 44px; padding-inline: 0.55rem; }
+  }
+}
+
+@media print {
+  .place-map__canvas, .place-map__actions button { display: none; }
+}

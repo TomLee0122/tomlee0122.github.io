@@ -6,8 +6,13 @@
   --site-ink: #243831;
   --site-muted: #63756d;
   --site-accent: #276957;
+  --chapter-color: #864f49;
   --site-border: #dfe7e2;
   --site-soft: #edf3ef;
+  --link-ink: #205e4e;
+  --warning-bg: #f6eee3;
+  --warning-accent: #885020;
+  --warning-border: #e7d7c2;
   --site-selection-bg: #d2e3de;
   --site-selection-ink: #183b33;
   --site-shadow: 0 4px 18px rgba(31, 57, 44, 0.045);
@@ -34,8 +39,13 @@ body.dark-mode {
   --site-ink: #e3ece6;
   --site-muted: #a5b7ac;
   --site-accent: #90d2bc;
+  --chapter-color: #d9a19a;
   --site-border: #34473b;
   --site-soft: #25382d;
+  --link-ink: #9ddcc6;
+  --warning-bg: #372e24;
+  --warning-accent: #efbd86;
+  --warning-border: #594633;
   --site-selection-bg: #3b6259;
   --site-selection-ink: #edf6f1;
   --site-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
@@ -58,7 +68,7 @@ body.dark-mode {
   text-shadow: none;
 }
 
-/* Retain the existing ChineseFont alias for custom callouts, with sans-serif locals. */
+/* Retain the existing ChineseFont alias for collapsible sections, with sans-serif locals. */
 @font-face {
   font-family: "ChineseFont";
   src: local("Microsoft YaHei"), local("PingFang SC"), local("Noto Sans CJK SC");
@@ -312,26 +322,82 @@ body.homepage .archive > hr:first-of-type { display: none; }
 body.homepage #news { font-size: 1.45em; }
 body.homepage #news span { color: var(--site-ink) !important; }
 
-body .important_info_wrapper, body.dark-mode .important_info_wrapper {
-  color: var(--site-accent);
-  background: var(--site-soft);
-  border: 1px solid var(--site-border);
-  border-left: 3px solid var(--site-accent);
-  border-radius: 12px;
-  padding: 1em 1.2em;
-  font-size: 0.9em;
+/* Prose links follow the surrounding text, including table cells and notes.
+   Navigation, controls, photographs and captions have their own styles. */
+body .page__content, body.homepage .archive {
+  a[href]:not(:where(.toc *, .btn, .header-link, .post-card *,
+                    figure *, figcaption *,
+                    :has(img, picture, svg, video))) {
+    font: inherit;
+    color: var(--link-ink);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.17em;
+    overflow-wrap: anywhere;
+    transition: color 160ms ease;
+
+    &:visited { color: var(--link-ink); }
+
+    &:hover, &:focus-visible, &:active {
+      color: var(--site-ink);
+      text-decoration-thickness: 0.11em;
+    }
+  }
 }
 
-body .page__content a.custom-link-3, body .layout--home a.custom-link-3,
-body.layout--home a.custom-link-3, body.dark-mode .page__content a.custom-link-3 {
-  color: var(--site-accent);
-  border-bottom: 1px solid var(--site-border);
-  text-decoration: none;
+/* Tinted itinerary highlights need more contrast than plain table cells. */
+.page__content td span[style*="background-color"] {
+  --link-ink: var(--site-ink);
 }
 
-body .page__content a.custom-link-3:hover, body.layout--home a.custom-link-3:hover {
+/* Keep wide itineraries from shrinking the whole page on phones. */
+@media (max-width: 767px) {
+  .page__content > div:has(> .my_table_1) {
+    overflow-x: auto;
+  }
+}
+
+/* Block and inline notes share a palette and use the surrounding type. */
+.important_info_wrapper, .short_introduction_wrapper,
+.page__content :is(.info_span, .warning_span):not(:where(figure *, figcaption *)) {
+  --note-bg: var(--site-soft);
+  --note-border: var(--site-border);
+  --note-accent: var(--site-accent);
+  font: inherit;
   color: var(--site-ink);
-  border-bottom-color: var(--site-accent);
+  background-color: var(--note-bg);
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.page__content .warning_span:not(:where(figure *, figcaption *)) {
+  --note-bg: var(--warning-bg);
+  --note-border: var(--warning-border);
+  --note-accent: var(--warning-accent);
+
+  > strong:first-child, > em {
+    color: var(--note-accent);
+    font-style: normal;
+    font-weight: 600;
+  }
+}
+
+.important_info_wrapper, .short_introduction_wrapper,
+.page__content div:is(.info_span, .warning_span) {
+  margin: 1.25em 0;
+  padding: 0.85em 1.1em;
+  border: 1px solid var(--note-border);
+  border-inline-start: 3px solid var(--note-accent);
+  border-radius: 12px;
+  line-height: 1.75;
+}
+
+.short_introduction_wrapper > b:only-child { font-weight: inherit; }
+
+.page__content span:is(.info_span, .warning_span):not(:where(figure *, figcaption *)) {
+  padding: 0.07em 0.26em;
+  border-radius: 0.3em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 /* Tags become compact, flexible navigation rather than a second table. */
@@ -537,6 +603,30 @@ body .post-card .post-card__resource:focus-visible {
 /* Reading pages keep their existing math, galleries, and wide layouts. */
 .page__content { line-height: 1.85; }
 .page__content h2 { color: var(--site-accent); }
+
+// Optional heading_colors in post front matter override individual levels.
+// Keep the TOC, sidebar and other nested components on their own palettes.
+.page--post {
+  .page__title a {
+    color: var(--post-title, var(--site-ink));
+
+    &:hover, &:focus-visible { color: var(--post-h1, var(--site-accent)); }
+  }
+
+  .page__content {
+    > h1 { color: var(--post-h1, var(--chapter-color)); }
+    > h2 {
+      color: var(--post-h2, var(--site-accent));
+      border-bottom-color: var(--site-border);
+    }
+    > h3 { color: var(--post-h3, var(--site-ink)); }
+    > h4 { color: var(--post-h4, var(--site-ink)); }
+    > h5 { color: var(--post-h5, var(--site-ink)); }
+    > h6 { color: var(--post-h6, var(--site-ink)); }
+
+  }
+}
+
 .toc { border: 1px solid var(--site-border); border-radius: 12px; overflow: hidden; }
 body .toc__menu, body.dark-mode .toc__menu { background: var(--site-surface); }
 

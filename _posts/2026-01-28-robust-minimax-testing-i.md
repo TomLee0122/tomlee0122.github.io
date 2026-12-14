@@ -24,6 +24,8 @@ categories:
 tags:
   - Minimax
 layout: single
+photo_dir: "/assets/images/Research/robust_minimax_testing_i/"
+photo_type: diagram
 classes: wide
 mathjax: true
 author_profile: true
@@ -36,7 +38,7 @@ toc: false
 permalink: /research-tags/robust-minimax-testing-i
 ---
 
-# <span style="color: #8E403A;">Authors</span>
+# Authors
 
 <b><a href="https://tomlee0122.github.io/" class="custom-link-3">Yikun Li</a></b><br> 
 <b>Affiliation</b>: Department of Statistics and Data Science, Northwestern University<br>
@@ -46,38 +48,20 @@ permalink: /research-tags/robust-minimax-testing-i
 <b>Affiliation</b>: Department of Statistics and Data Science, Northwestern University<br>
 <b>Email</b>: <a href="mailto:mneykov@northwestern.edu" class="custom-link-3">mneykov@northwestern.edu</a>
 
-# <span style="color: #8E403A;">Abstract</span>
+# Abstract
 
 This paper studies the problem of robust signal detection in Gaussian noise under quadratically convex orthosymmetric (QCO) constraints. We consider a minimax testing framework where the signal belongs to a QCO set and is separated from zero in Euclidean norm, while an adversary is allowed to arbitrarily corrupt a fraction $\epsilon $ of the samples. We establish the minimax separation radius between the null and alternative purely in terms of the constraint geometry, sample size, corruption rate, and noise scale. Our analysis argues that the Kolmogorov widths of the constraint set play a central role in determining the detection limits, paralleling to classic results in estimation problem. The derived lower bounds exhibit phase transitions with respect to the corruption rate and confirm that robust testing is statistically easier than robust estimation. While the statistically optimal rate is achieved by a computationally intractable test, we develop a polynomial-time algorithm that matches the information-theoretic lower bound up to logarithmic factors. Unlike prior work, our algorithm handles signals of arbitrary Euclidean length while respecting the QCO constraints. Finally, we extend these results to the robust $\ell _{p}$ norm testing for $1 \le p < 2$.
 
-<div style="text-align: center;">
-  
-  <div class="blog-image-wrapper" style="max-width: 75%;">
-    
-    <a href="/assets/images/Research/robust_minimax_testing_i/excerpt.png" 
-       class="link-light">
-      <img src="/assets/images/Research/robust_minimax_testing_i/excerpt.png" 
-           alt="Main concepts light">
-    </a>
+{% photos width="75%" dark="excerpt_black_mode.png" %}
+- excerpt.png
+caption: The image illustrating the main concepts of the work.
+{% endphotos %}
 
-    <a href="/assets/images/Research/robust_minimax_testing_i/excerpt_black_mode.png" 
-       class="link-dark">
-      <img src="/assets/images/Research/robust_minimax_testing_i/excerpt_black_mode.png" 
-           alt="Main concepts dark">
-    </a>
-    
-  </div>
-
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">
-    The image illustrating the main concepts of the work.
-  </figcaption>
-</div>
-
-# <span style="color: #8E403A;">Availability</span>
+# Availability
 
 The preprint of this work is available <a href="https://arxiv.org/abs/2308.13036" class="custom-link-3">here</a>, or you can find the up-to-date (even contains some fixes that are not included in the arXiv version) PDF file <a href="/assets/pdf/Research/robust-minimax-testing-i/main_arXiv.pdf" class="custom-link-3">here</a>.
 
-# <span style="color: #8E403A;">Code and Software</span>
+# Code and Software
 
 Implementations of the robust testing method developed in this work are available in both Python and R:
 

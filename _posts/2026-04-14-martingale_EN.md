@@ -33,11 +33,11 @@ permalink: /academic-tags/ce_martingale_EN
 
 <b>这篇 blog 的<a href="/academic-tags/ce_martingale" class="custom-link-3">中文版本</a>。</b>
 
-# <span style="color: #8E403A;">Foreword</span>
+# Foreword
 
 This blog serves as a collection of interesting results and exercises about conditional expectation and martingale. It does not aim to be a comprehensive tutorial on the topic. The content is collected from various textbooks and lecture notes, and the difficulty level should be not higher than PhD level measure theory or stochastic process courses. Currently, this blog is still under construction. If you have any suggestions or want to contribute, please feel free to contact me!
 
-# <span style="color: #8E403A;">Conditional Expectation</span>
+# Conditional Expectation
 
 ## Regular Conditional Probability
 
@@ -168,7 +168,7 @@ In particular, when $g(x)=x$, we have:
   <p>When $g=\mathbf{1}_{\left\{(-\infty ,a]\right\}}$, the above equation is simply the definition of the regular conditional distribution function and regular conditional distribution. The above equation is obviously linear with respect to $g$, hence the theorem also holds when $g$ is a non-negative simple function. For a general non-negative measurable function, we can verify the correctness of the above equation by using a monotonically increasing sequence of simple functions and the monotone convergence theorem. For a general measurable function, we can decompose it into its positive and negative parts to verify the correctness of the above equation. This completes the proof.</p>
 </div>
 
-# <span style="color: #8E403A;">Martingale</span>
+# Martingale
 
 <div class="problem" style="">
 Suppose $(X _{n},\mathcal{F}_{n})$ and $(Y _{n},\mathcal{F}_{n})$ are square-integrable martingales.

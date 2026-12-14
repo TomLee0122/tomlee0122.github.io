@@ -1,0 +1,179 @@
+/* Article photos. The existing image viewer handles all full-size links. */
+.photo-gallery {
+  --photo-gap: 12px;
+  --photo-caption: #53685f;
+  display: block;
+  container-type: inline-size;
+  width: var(--gallery-width, 96%);
+  margin: 1.8em auto;
+
+  body.dark-mode & { --photo-caption: var(--site-muted); }
+
+  &__row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: var(--photo-gap);
+    break-inside: avoid;
+  }
+
+  &__row + &__row { margin-top: var(--photo-gap); }
+
+  // A row's available width is divided proportionally after subtracting gaps.
+  // Each photo keeps its intrinsic ratio, so all images finish at the same height.
+  &__item {
+    display: block;
+    flex: calc(100 * var(--photo-ratio)) 1 0px;
+    min-width: 0;
+    margin: 0;
+
+    &:only-child {
+      max-width: min(100%, var(--photo-width), calc(78vh * var(--photo-ratio)));
+    }
+  }
+
+  &__link {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: var(--site-shadow);
+    transition: box-shadow 250ms ease;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 0;
+      border-radius: 0;
+      transition: transform 250ms ease;
+    }
+
+    // Outline inside the edge to avoid affecting the exact row widths.
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      border: 1px solid rgba(127, 140, 133, 0.18);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(19, 31, 26, 0.66) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 4h6v6M20 4l-6 6M10 20H4v-6m0 6 6-6'/%3E%3C/svg%3E") center / 18px no-repeat;
+      opacity: 0;
+      transition: opacity 200ms ease;
+      pointer-events: none;
+    }
+
+    &:focus-visible::after { opacity: 1; }
+  }
+
+  figcaption {
+    max-width: 62ch;
+    margin: 0.7em auto 0;
+    color: var(--photo-caption);
+    font-family: inherit;
+    font-size: 0.875em;
+    line-height: 1.65;
+    text-align: center;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+
+    a, a:visited {
+      color: var(--link-ink);
+      text-decoration: underline;
+      text-underline-offset: 0.17em;
+    }
+
+    a:hover, a:focus-visible { color: var(--site-ink); }
+
+    .reveal-on-hover:focus { color: var(--site-bg); }
+
+    .warning_span {
+      color: var(--warning-accent);
+      background: var(--warning-bg);
+      padding: 0.07em 0.26em;
+      border-radius: 0.3em;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+  }
+
+  // Additional reading space between rows with individual descriptions.
+  &__row:has(figcaption) + &__row { margin-top: 1.15em; }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .photo-gallery__link:hover {
+    box-shadow: 0 6px 22px rgba(16, 36, 27, 0.16);
+
+    &::after { opacity: 1; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .photo-gallery--photo .photo-gallery__link:hover img { transform: scale(1.025); }
+  }
+}
+
+.photo-gallery--diagram .photo-gallery__link,
+.photo-gallery--tiles .photo-gallery__link {
+  border-radius: 0;
+  box-shadow: none;
+
+  &::before, &::after { content: none; }
+}
+
+// Preserve ink, axes and transparent backgrounds, even on a dark page.
+.photo-gallery--diagram .photo-gallery__link { background: white; }
+
+// Mahjong examples stay at their native width. Pairs remain together on phones.
+.photo-gallery--tiles {
+  margin-block: 1.25em;
+  .photo-gallery__item { max-width: var(--photo-width); }
+  .photo-gallery__row { gap: 1em; }
+}
+
+.page__content img.mahjong-tile {
+  width: auto;
+  height: 1.8em;
+  max-height: none;
+  margin: 0 0.08em;
+  border-radius: 0;
+  vertical-align: middle;
+}
+
+.page__content .photo-gallery-note {
+  padding: 0.7em 1em;
+  background: var(--site-soft);
+  border-radius: 8px;
+  font-size: 0.9em;
+  line-height: 1.65;
+}
+
+@media (max-width: 600px) {
+  .photo-gallery { --photo-gap: 8px; }
+  .photo-gallery--diagram { width: 100%; }
+}
+
+@container (max-width: 540px) {
+  .photo-gallery:not(.photo-gallery--tiles) > .photo-gallery__row:not(.photo-gallery__row--portraits) {
+    flex-direction: column;
+    align-items: center;
+
+    .photo-gallery__item {
+      flex: none;
+      width: min(100%, var(--photo-width), calc(78svh * var(--photo-ratio)));
+    }
+
+    .photo-gallery__item:has(figcaption) + .photo-gallery__item { margin-top: 0.65em; }
+  }
+}

@@ -14,6 +14,10 @@ my_wide_image:
   title: 'Thailand'
   subtitle: 'Land of Freedom'
 layout: single
+heading_colors:
+  h1: { light: "#79541F", dark: "#E5C180" }
+  h2: { light: "#62533E", dark: "#CFBFA7" }
+  h3: { light: "#806522", dark: "#D4BB7B" }
 classes: wide
 author_profile: true
 authors:
@@ -29,14 +33,14 @@ permalink: /personal-tags/thailand-tour_EN
 
 <b>这篇 blog 的<a href="/personal-tags/thailand-tour" class="custom-link-3">中文版本</a>。</b>
 
-# <span style="color: #8E403A;">Foreword</span>
+# Foreword
 
-# <span style="color: #8E403A;">Main Travel Destinations</span>
+# Main Travel Destinations
 
 ## Bangkok
 
 ## Ayutthaya
 
-# <span style="color: #8E403A;">Appendix I: Travel Itinerary</span>
+# Appendix I: Travel Itinerary
 
-# <span style="color: #8E403A;">Appendix II: Restaurants</span>
+# Appendix II: Restaurants

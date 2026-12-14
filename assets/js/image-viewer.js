@@ -2,6 +2,25 @@
 (() => {
   "use strict";
   const dialog = document.getElementById("image-viewer");
+  // One link per diagram keeps keyboard order and the image count stable.
+  const variants = [...document.querySelectorAll("a[data-photo-dark]")].map(link => ({
+    link, image: link.querySelector("img"), light: link.getAttribute("href"), dark: link.dataset.photoDark
+  }));
+  function syncVariants() {
+    const dark = document.body.classList.contains("dark-mode");
+    for (const item of variants) {
+      const source = dark ? item.dark : item.light;
+      if (item.link.getAttribute("href") === source) continue;
+      item.link.setAttribute("href", source);
+      item.image.setAttribute("src", source);
+      if (dialog?.open && items[index] === item.link) showImage(index);
+    }
+  }
+  let items = [], index = 0;
+  if (variants.length) {
+    syncVariants();
+    new MutationObserver(syncVariants).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+  }
   if (!dialog || typeof dialog.showModal !== "function") return;
 
   const stage = dialog.querySelector(".image-viewer__stage");
@@ -16,7 +35,7 @@
   const original = dialog.querySelector("[data-viewer-original]");
   const closeButton = dialog.querySelector("[data-viewer-close]");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let items = [], index = 0, request = 0, opener, closingTimer, touchStart;
+  let request = 0, opener, closingTimer, touchStart;
   let savedOverflow = "", savedPadding = "";
 
   function sizeToViewport() {
@@ -46,11 +65,21 @@
     viewport.scrollTo(0, 0);
   }
 
+  function captionText(link) {
+    const figure = link.closest("figure");
+    const note = figure?.querySelector("figcaption") || link.closest(".photo-gallery")?.querySelector(":scope > figcaption");
+    if (!note) return "";
+    // Inline tiles carry part of the explanation. Preserve their names in the text-only viewer.
+    const copy = note.cloneNode(true);
+    copy.querySelectorAll("img").forEach(tile => tile.replaceWith(tile.alt));
+    return copy.textContent.trim();
+  }
+
   function showImage(position) {
     index = (position + items.length) % items.length;
     const link = items[index];
     const thumbnail = link.querySelector("img");
-    const text = link.getAttribute("title")?.trim() || link.closest("figure")?.querySelector("figcaption")?.textContent.trim() || thumbnail.alt?.trim() || document.querySelector(".page__title")?.textContent.trim() || "Image";
+    const text = link.getAttribute("title")?.trim() || captionText(link) || thumbnail.alt?.trim() || document.querySelector(".page__title")?.textContent.trim() || "Image";
     const token = ++request;
     resetZoom();
     zoom.disabled = true;
@@ -63,6 +92,8 @@
     previous.hidden = next.hidden = items.length < 2;
 
     const image = new Image();
+    if (link.closest(".photo-gallery--diagram")) image.className = "image-viewer__diagram";
+    if (link.closest(".photo-gallery--tiles")) image.className = "image-viewer__tiles";
     image.alt = text;
     image.decoding = "async";
     image.draggable = false;

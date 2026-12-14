@@ -12,6 +12,10 @@ tags:
 #   image: ""
 #   caption: <a href=""></a>
 layout: single
+heading_colors:
+  h1: { light: "#34546A", dark: "#A2C7E2" }
+  h2: { light: "#3B5F54", dark: "#A0C9B8" }
+  h3: { light: "#426A82", dark: "#A1C7DA" }
 classes: wide
 author_profile: true
 authors:
@@ -27,10 +31,10 @@ permalink: /personal-tags/seattle-tour_EN
 
 <b>这篇 blog 的<a href="/personal-tags/seattle-tour" class="custom-link-3">中文版本</a>。</b>
 
-# <span style="color: #8E403A;">Foreword</span>
+# Foreword
 
-# <span style="color: #8E403A;">Main Travel Destinations</span>
+# Main Travel Destinations
 
-# <span style="color: #8E403A;">Appendix I: Travel Itinerary</span>
+# Appendix I: Travel Itinerary
 
-# <span style="color: #8E403A;">Appendix II: Restaurants</span>
+# Appendix II: Restaurants

@@ -1,0 +1,9 @@
+# Use the key in {% include place-map.html id="..." %}.
+
+airport-to-lake-atitlan:
+  name: "拉奥罗拉国际机场 → 阿蒂特兰湖"
+  address: "Aeropuerto Internacional La Aurora → Lake Atitlán, Guatemala"
+  note: "从拉奥罗拉国际机场到阿蒂特兰湖的路线。"
+  url: "https://maps.app.goo.gl/MCsmPcAQUuH1deGX8"
+  embed: "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d494459.0493314359!2d-91.19003704140134!3d14.486909834246777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x8589a15f18a23e65%3A0xa8d9f9b1ae2d4eca!2z5ouJ5aWl572X5ouJ5Zu96ZmF5py65Zy6IOWNseWcsOmprOaLiSBDZGFkLiBkZSBHdWF0ZW1hbGEsIDlhIEF2ZW5pZGEsIERpcmVjY2nDs27pgq7mlL_nvJbnoIE6IDAxMDEz!3m2!1d14.5879704!2d-90.5306907!4m5!1s0x85894ac7c083b493%3A0xa6e33f7d6b54910!2z6Zi_6JKC54m55YWw5rmWIOWNseWcsOmprOaLiQ!3m2!1d14.6906713!2d-91.2025207!5e0!3m2!1szh-CN!2sus!4v1794773685786!5m2!1szh-CN!2sus"
+  route: true

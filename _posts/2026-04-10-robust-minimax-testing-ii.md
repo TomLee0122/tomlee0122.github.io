@@ -24,6 +24,8 @@ categories:
 tags:
   - Optimization
 layout: single
+photo_dir: "/assets/images/Research/robust_minimax_testing_ii/"
+photo_type: diagram
 classes: wide
 mathjax: true
 author_profile: true
@@ -37,7 +39,7 @@ permalink: /research-tags/robust-minimax-testing-ii
 # published: false
 ---
 
-# <span style="color: #8E403A;">Authors</span>
+# Authors
 
 <b><a href="https://tomlee0122.github.io/" class="custom-link-3">Yikun Li</a></b><br> 
 <b>Affiliation</b>: Department of Statistics and Data Science, Northwestern University<br>
@@ -47,34 +49,16 @@ permalink: /research-tags/robust-minimax-testing-ii
 <b>Affiliation</b>: Department of Statistics and Data Science, Northwestern University<br>
 <b>Email</b>: <a href="mailto:mneykov@northwestern.edu" class="custom-link-3">mneykov@northwestern.edu</a>
 
-# <span style="color: #8E403A;">Abstract</span>
+# Abstract
 
 Robust statistical inference often faces a severe computational-statistical gap when dealing with complex parameter spaces. We investigate minimax signal detection in the Gaussian sequence model under strong $\epsilon$-contamination, where the signal belongs to a general prior constraint $K$. Existing optimal tests require computing the exact Kolmogorov $k$-width of $K$, a computationally intractable task for general non-trivial sets. We bridge this gap by proposing a polynomial-time testing framework that universally applies to balanced, type-2, and exactly 2-convex constraints. By leveraging a semidefinite programming relaxation and a modified ellipsoid method equipped with an approximate subgradient oracle, we efficiently approximate the Kolmogorov widths. Remarkably, our unconditional efficient algorithm achieves a robust detection boundary that matches existing upper bounds up to a mere polylogarithmic factor. This establishes a computationally tractable testing solution for a broad class of structured signals without requiring prior knowledge of their exact geometric complexity.
 
-<div style="text-align: center;">
-  
-  <div class="blog-image-wrapper" style="max-width: 75%;">
-    
-    <a href="/assets/images/Research/robust_minimax_testing_ii/excerpt.png" 
-       class="link-light">
-      <img src="/assets/images/Research/robust_minimax_testing_ii/excerpt.png" 
-           alt="Main concepts light">
-    </a>
+{% photos width="75%" dark="excerpt_invert.png" %}
+- excerpt.png
+caption: The image illustrating the main technique (the ellipsoid method) of the work.
+{% endphotos %}
 
-    <a href="/assets/images/Research/robust_minimax_testing_ii/excerpt_invert.png" 
-       class="link-dark">
-      <img src="/assets/images/Research/robust_minimax_testing_ii/excerpt_invert.png" 
-           alt="Main concepts dark">
-    </a>
-    
-  </div>
-
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">
-    The image illustrating the main technique (the ellipsoid method) of the work.
-  </figcaption>
-</div>
-
-# <span style="color: #8E403A;">Availability</span>
+# Availability
 
 The preprint of this work is available <a href="https://arxiv.org/abs/2605.11238" class="custom-link-3">here</a>, or you can find the up-to-date PDF file <a href="/assets/pdf/Research/robust-minimax-testing-ii/main_arXiv.pdf" class="custom-link-3">here</a>.
 

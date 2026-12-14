@@ -33,11 +33,11 @@ permalink: /academic-tags/ce_martingale
 
 <b><a href="/academic-tags/ce_martingale_EN" class="custom-link-3">English version</a> of the blog.</b>
 
-# <span style="color: #8E403A;">前言</span>
+# 前言
 
 这篇 blog 记录了一些有关条件期望与鞅的重要结果与练习。这篇 blog 只是一个笔记性质的集合，并没有提供非常系统的有关测度论、条件期望和鞅的介绍。blog 内容主要来自于之前我读过的一些教材以及在 Northwestern 的课程 STAT 430-2 的讲义。blog 中的内容的难度大致是 PhD 级别的测度论、概率论或者随机过程课程的水平。<b>目前，这篇 blog 还在建设当中。如果你对于 blog 的内容有任何建议或者想要贡献，欢迎随时联系我！</b>
 
-# <span style="color: #8E403A;">条件期望</span>
+# 条件期望
 
 ## 正则条件概率
 
@@ -158,7 +158,7 @@ permalink: /academic-tags/ce_martingale
   <p>当 $g=\mathbf{1}_{\left\{(-\infty ,a]\right\}}$ 时，上述等式就是正则条件分布函数与正则条件分布的定义。上述等式显然对于 $g$ 是线性的，因此当 $g$ 是非负简单函数时，定理也成立。对于一般的非负可测函数，我们可以通过使用单调递增的简单函数列与单调收敛定理来验证上述等式的正确性。对于一般的可测函数，我们可以将其分解为正负两部分来验证上述等式的正确性。证毕。</p>
 </div>
 
-# <span style="color: #8E403A;">鞅</span>
+# 鞅
 
 <div class="problem" style="">
 设 $(X _{n},\mathcal{F}_{n})$ 和 $(Y _{n},\mathcal{F}_{n})$ 是两个平方可积的鞅。

@@ -19,6 +19,14 @@ my_wide_image:
   subtitle: 'Where History, Culture, and Modern Technology Converge'
 # primary_tag: Travel
 layout: single
+map_set: japan
+map_language: en
+photo_dir: "/assets/images/Travel/Japan Tour Plan/"
+heading_colors:
+  h1: { light: "#863E31", dark: "#EEAE9A" }
+  h2: { light: "#635777", dark: "#C9BBDE" }
+  h3: { light: "#77472C", dark: "#E7BC98" }
+  h4: { light: "#955625", dark: "#DDA77B" }
 classes: wide
 author_profile: true
 authors: 
@@ -36,7 +44,7 @@ permalink: /personal-tags/Japan-Tour-Plan_EN/
 
 <b>这篇 blog 的<a href="/personal-tags/Japan-Tour-Plan" class="custom-link-3">中文版本</a>。</b>
 
-# <span style="color: #8E403A;">Foreword</span>
+# Foreword
 
 This blog chronicles the journey to Japan taken by ptr and me from June 18 to June 27, 2025. Within these pages, you will find our initial travel highlights and a detailed itinerary, alongside various observations and stories from the road. I have also included practical information on Japanese transportation, ticket booking details for various attractions, and local dining recommendations.
 
@@ -44,7 +52,7 @@ The descriptions of each site in this blog are a synthesis of online research an
 
 Although this journey spanned 10 days and 9 nights, Japan’s vast wealth of scenery, culture, and cuisine leaves much more to be explored in the future. This post serves as a memento of our time there.
 
-# <span style="color: #8E403A;">Main Travel Destinations</span>
+# Main Travel Destinations
 
 ## Tokyo Metropolis
 
@@ -70,16 +78,15 @@ Although this journey spanned 10 days and 9 nights, Japan’s vast wealth of sce
 
 
 <div id="tokyo_route" class="collapse-panel" hidden>
-  <div style="text-align: center;">
-    <a href="/assets\images\Travel\Japan Tour Plan\tokyo_brief.jpg">
-    <img src="/assets\images\Travel\Japan Tour Plan\tokyo_brief.jpg" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map of Tokyo itinerary and attractions. Credit: Vincent.</figcaption>
-  </div>
+  {% photos type="diagram" %}
+- tokyo_brief.jpg
+caption: Map of Tokyo itinerary and attractions. Credit: Vincent.
+{% endphotos %}
 </div>
 
 ### Northeast Area
 
-#### <span style="color: orange">Tokyo National Museum (not visited)</span>
+#### Tokyo National Museum (not visited)
 
 The Tokyo National Museum is located northeast of central Tokyo and is the largest museum in Japan with the most extensive collection.
 
@@ -103,50 +110,26 @@ Address: 13-9 Uenokoen, Taito City, Tokyo 110-8712, Japan;<br>
 Phone: +81 50-5541-8600;<br>
 Website: <a href="https://www.tnm.jp/" class="custom-link-3">Tokyo National Museum</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.3001919158232!2d139.77394657664894!3d35.71883507257512!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188e8314d77d11%3A0x232fd618bd4977dd!2z5Lic5Lqs5Zu956uL5Y2a54mp6aaG!5e0!3m2!1szh-CN!2s!4v1751514878666!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map of Tokyo National Museum.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/jp8j8Kv8ZMoxD3ds6" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Tokyo National Museum</div>
-      <div class="map-card-address">13-9 Uenokoen, Taito City, Tokyo 110-8712, Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="tokyo-national-museum" %}
 
 
-#### <span style="color: orange">National Museum of Western Art</span>
+#### National Museum of Western Art
 
 The visionary behind the National Museum of Western Art (NMWA) was Kojiro Matsukata (1865–1950), the president of Kawasaki Dockyard (now Kawasaki Heavy Industries) and a prominent entrepreneur. In 1916, he began acquiring an extensive collection of European artworks in cities like London and Paris. His ambition was to transport these masterpieces back to Japan to establish a dedicated museum for Western art.
 
 However, his path was fraught with setbacks. In 1927, Kawasaki Dockyard fell into a financial crisis, leading to Matsukata’s resignation the following year. Many artworks that had already reached Japan were auctioned off to settle debts, while those remaining in a London warehouse were tragically destroyed in a fire in 1939. After enduring these numerous trials and tribulations, the National Museum of Western Art finally opened its doors in April 1959. Sadly, Matsukata passed away in June 1950, never living to see the museum’s completion or its grand opening. For a more detailed history of the museum, please refer to <a href="https://www.nmwa.go.jp/qrcode/matsukata/2023_1/index_zh.html" class="custom-link-3">The National Museum of Western Art and the Matsukata Collection</a>.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3630.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_3630.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em;">The main entrance of the National Museum of Western Art.</figcaption>
-</div>
+{% photos %}
+- IMG_3630.webp
+caption: The main entrance of the National Museum of Western Art.
+{% endphotos %}
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3634.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3634.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3640.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3640.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-19 160456.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-19 160456.webp" alt="Image 3">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">Some of the museum's collections. From left to right: "The Temptation of St. Anthony," "Italian Landscape," and "Port of Saint-Tropez."</figcaption>
+{% photos %}
+- IMG_3634.webp
+- IMG_3640.webp
+- 2025-06-19 160456.webp
+caption: Some of the museum's collections. In order: "The Temptation of St. Anthony," "Italian Landscape," and "Port of Saint-Tropez."
+{% endphotos %}
 
 <b>Opening Hours</b>:<br>
 Monday: Closed (If Monday is a public holiday, the museum will be open on Monday and closed on the following Tuesday);<br>
@@ -166,25 +149,9 @@ Address: 7-7 Uenokoen, Taito City, Tokyo 110-0007 Japan;<br>
 Phone: +81 50-5541-8600;<br>
 Website: <a href="https://www.nmwa.go.jp/jp/" class="custom-link-3">National Museum of Western Art</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.440368317011!2d139.77323887664878!3d35.71538687257634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188e9cfa41cc7f%3A0xbb23dcd494e13c8b!2z5Zu956uL6KW_5rSL576O5pyv6aaG!5e0!3m2!1szh-CN!2s!4v1751645725838!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of the National Museum of Western Art.</figcaption>
-</div>
+{% include place-map.html id="national-museum-of-western-art" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/UgcBDBZNxWHSBBSd6" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">National Museum of Western Art</div>
-      <div class="map-card-address">7-7 Uenokoen, Taito City, Tokyo 110-0007 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">Ueno Park (not visited)</span>
+#### Ueno Park (not visited)
 
 Ueno Park, officially known as Ueno Onshi Kōen (Ueno Imperial Gift Park), is located in Tokyo's Taito District. Established in 1876, it holds the distinction of being Japan's first true public park. The term "Onshi" (meaning "Imperial Gift") stems from the park's history; it originally belonged to the Imperial Household until 1924, when the Taisho Emperor bequeathed the grounds to the city of Tokyo. This act of royal generosity is why the park bears its current name today.
 
@@ -198,44 +165,18 @@ Address: Uenokoen, Taito City, Tokyo 110-0007 Japan;<br>
 Phone: +81 3-3828-5644;<br>
 Website: <a href="https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno" class="custom-link-3">Ueno Onshi Kōen</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.4660266209703!2d139.77085627664866!3d35.714755672576544!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188e9b45906ac3%3A0xb1cb3623124e645a!2z5LiK6YeO5oGp6LWQ5YWs5Zut!5e0!3m2!1szh-CN!2s!4v1751734437383!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Ueno Park.</figcaption>
-</div>
+{% include place-map.html id="ueno-park" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/QYkESVkhj5ZwLDL49" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Ueno Park</div>
-      <div class="map-card-address">Uenokoen, Taito City, Tokyo 110-0007 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">Senso-ji Temple</span>
+#### Senso-ji Temple
 
 Senso-ji, officially known as Kinryuzan Senso-ji, is located in Tokyo's Taito District. Its "Sango" (mountain name) is Kinryuzan. As the oldest temple in Tokyo, Senso-ji is a profound historical landmark. Both the iconic Kaminarimon Gate and the temple's five-story pagoda are legendary spots that have become must-visit destinations for travelers and photographers alike.
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3563.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3563.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3565.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3565.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-19 211743.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-19 211743.webp" alt="Image 3">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-19 211821.jpg" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-19 211821.jpg" alt="Image 4">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>Top left, Bottom left:</b> Kaminarimon Gate of Senso-ji; <b>Top right, Bottom right:</b> The temple's five-story pagoda.</figcaption>
+{% photos %}
+- IMG_3563.webp | Kaminarimon Gate of Senso-ji.
+- IMG_3565.webp | The temple's five-story pagoda.
+- 2025-06-19 211743.webp | Kaminarimon Gate of Senso-ji.
+- 2025-06-19 211821.jpg | The temple's five-story pagoda.
+{% endphotos %}
 
 <b>Opening Hours (Main Hall)</b>:<br>
 March to October: 6:30 a.m.-5:00 p.m.;<br>
@@ -252,26 +193,10 @@ Address: 2 Chome-3-1 Asakusa, Taito City, Tokyo 111-0032 Japan;<br>
 Phone: +81 3-3842-0181;<br>
 Website: <a href="https://www.senso-ji.jp/" class="custom-link-3">Senso-ji Temple</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.4656445181486!2d139.79407501255918!3d35.71476507246211!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188ec1a4463df1%3A0x6c0d289a8292810d!2zU2Vuc8WNLWpp!5e0!3m2!1sen!2s!4v1754241297244!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Senso-ji Temple on the map.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/UC94hWMV7DfSxppy9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Senso-ji Temple</div>
-      <div class="map-card-address">2 Chome-3-1 Asakusa, Taito City, Tokyo 111-0032 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="senso-ji-temple" %}
 
 
-#### <span style="color: orange">Tokyo Skytree (not visited)</span>
+#### Tokyo Skytree (not visited)
 
 <b>Opening Hours</b>:<br>
 Monday-Friday: 10:00 a.m.-10:00 p.m.;<br>
@@ -281,11 +206,9 @@ Saturday-Sunday: 9:00 a.m.-10:00 p.m.
 
 <b>Admission</b>: See the image below.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-04-17-20-02-53.png">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-04-17-20-02-53.png" alt="" style="max-width: 90%; height: auto; margin-bottom: 1.5em;}">
-  </a>
-</div>
+{% photos type="diagram" alt="Tokyo Skytree admission fees" %}
+- 2025-04-17-20-02-53.png
+{% endphotos %}
 
 <b>Estimated Visit Duration</b>: 1 hour.
 
@@ -293,54 +216,21 @@ Address: 1 Chome-1-2 Oshiage, Sumida City, Tokyo 131-0045 Japan;<br>
 Phone: +81 570-550-634;<br>
 Website: <a href="https://www.tokyo-skytree.jp/" class="custom-link-3">Tokyo Skytree</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.6567877856546!2d139.80583485696576!3d35.710062602088655!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188ed0d12f9adf%3A0x7d1d4fb31f43f72a!2sTokyo%20Skytree!5e0!3m2!1sen!2s!4v1754241425588!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Tokyo Skytree on the map.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/XUPAcMT578ER65zK7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Tokyo Skytree</div>
-      <div class="map-card-address">1 Chome-1-2 Oshiage, Sumida City, Tokyo 131-0045 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="tokyo-skytree" %}
 
 
-#### <span style="color: orange">Akihabara</span>
+#### Akihabara
 
 World-renowned as the ultimate sanctuary for ACG (Anime, Comic, and Games) culture, Akihabara is home to countless specialty shops and <span class="reveal-on-hover">maid cafes</span>. It is also a premier destination for those looking to buy electronics, especially second-hand gadgets! <span class="reveal-on-hover">(My apologies, but graphics cards are still way too expensive...)</span>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3624.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_3624.webp" alt="" style="max-width: 70%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Street view of Akihabara.</figcaption>
-</div>
+{% photos %}
+- IMG_3624.webp
+caption: Street view of Akihabara.
+{% endphotos %}
 
 <b>Opening Hours</b>: Open all day.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.0680993208657!2d139.76973092664824!3d35.699941772581184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c1d829dd5cd%3A0x772f5995da208987!2zQWtpaGFiYXJhIEVsZWN0cmljIFRvd24sIOS4nOS6rOmDveaXpeacrA!5e0!3m2!1szh-CN!2s!4v1751811323749!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Akihabara on the map.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/R9x1MYS6jtPcVLTz8" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Akihabara</div>
-      <div class="map-card-address">Akihabara, Taito City, Tokyo 110-0007 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="akihabara" %}
 
 <div style="text-align: center; margin-bottom: 1em;">
   <button class="collapse-toggle real_or_virtual" style="width: 90%;"
@@ -351,35 +241,25 @@ World-renowned as the ultimate sanctuary for ACG (Anime, Comic, and Games) cultu
 </div>
 
 <div id="real_or_virtual_Akihabara" class="collapse-panel" hidden>
-  <div style="text-align: center;">
-    <a href="/assets/images/Travel/Japan Tour Plan/Screenshot 2025-07-06 220003.webp">
-    <img src="/assets/images/Travel/Japan Tour Plan/Screenshot 2025-07-06 220003.webp" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em;">Akihabara in Persona 5 Royal.</figcaption>
-  </div>
+  {% photos %}
+- Screenshot 2025-07-06 220003.webp
+caption: Akihabara in Persona 5 Royal.
+{% endphotos %}
 </div>
 
 ### Middle Region
 
-#### <span style="color: orange">Imperial Palace</span>
+#### Imperial Palace
 
 The Imperial Palace is the primary residence and workplace of the Emperor of Japan. Located in Tokyo's Chiyoda District, it occupies the former site of Edo Castle, which served as the seat of the Tokugawa Shogunate for generations. The palace grounds are a sanctuary of tranquility and exquisite beauty, where the placement and function of every plant and architectural element have been meticulously considered.
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 101816.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 101816.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 105248.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 105248.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 104705.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 104705.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 105734.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 105734.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">Scenes from the Imperial Palace. <b>Top left:</b> Fujimi-yagura (Mt. Fuji-view Keep). This was one of the defensive structures of the palace. Known as the "Eight-faced Keep" because it appears identical from almost any angle, it replaced the destroyed main keep as the symbol of Edo Castle after the Great Fire of Meireki. <b>Top right:</b> Chowa-den Reception Hall. This is one of the most significant halls within the palace, serving as the venue where the Emperor receives state guests and conducts daily official duties. <b>Bottom left:</b> Seimon Iron Bridge (Nijubashi Bridge). <b>Bottom right:</b> Pine Tower (Matsutō).</figcaption>
+{% photos %}
+- 2025-06-20 101816.webp | Fujimi-yagura (Mt. Fuji-view Keep). This was one of the defensive structures of the palace. Known as the "Eight-faced Keep" because it appears identical from almost any angle, it replaced the destroyed main keep as the symbol of Edo Castle after the Great Fire of Meireki.
+- 2025-06-20 105248.webp | Chowa-den Reception Hall. This is one of the most significant halls within the palace, serving as the venue where the Emperor receives state guests and conducts daily official duties.
+- 2025-06-20 104705.webp | Seimon Iron Bridge (Nijubashi Bridge).
+- 2025-06-20 105734.webp | Pine Tower (Matsutō).
+caption: Scenes from the Imperial Palace.
+{% endphotos %}
 
 
 <b>Opening Hours and Reservation Information</b>:<br>
@@ -393,41 +273,23 @@ Address:1-1 Chiyoda, Chiyoda City, Tokyo 100-8111 Japan；<br>
 Phone:+81 3-3213-1111；<br>
 Website:<a href="https://sankan.kunaicho.go.jp/" class="custom-link-3">Imperial Household Agency</a>。
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5244.265198259066!2d139.75107505812076!3d35.68489960592537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c0d02d8064d%3A0xd11a5f0b379e6db7!2z5rGf5oi35Z-O!5e0!3m2!1szh-CN!2s!4v1751887174954!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Imperial Palace on the map.</figcaption>
-</div>
+{% include place-map.html id="imperial-palace" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/YNVwVxUjAkqhUod4A" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Imperial Palace</div>
-      <div class="map-card-address">1-1 Chiyoda, Chiyoda City, Tokyo 100-8111 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">National Diet Building</span>
+#### National Diet Building
 
 Japan is a constitutional monarchy where the National Diet serves as the sole law-making organ and the highest power of the state. The Diet is bicameral, consisting of the House of Representatives and the House of Councillors. The National Diet Building, located in Tokyo’s Chiyoda District, is the seat of the Japanese parliament.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 160550.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 160550.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">National Diet Building in Chiyoda, Tokyo.</figcaption>
-</div>
+{% photos %}
+- 2025-06-20 160550.webp
+caption: National Diet Building in Chiyoda, Tokyo.
+{% endphotos %}
 
 Both the House of Representatives and the House of Councillors are housed within the National Diet Building; however, their administrative jurisdictions over the premises are asymmetrical, with the House of Representatives overseeing a significantly larger portion of the complex.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 151823.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 151823.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">House of Representatives inside the National Diet Building.</figcaption>
-</div>
+{% photos %}
+- 2025-06-20 151823.webp
+caption: House of Representatives inside the National Diet Building.
+{% endphotos %}
 
 
 <b>Opening Hours and Reservation Information</b>: Reservations can be made up to two months in advance via email for the <a href="https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/guide/tours.htm" class="custom-link-3">House of Representatives English tour</a>; (only the 3:00 p.m. session on the day is in English, other sessions are in Japanese and occur approximately once every hour).
@@ -440,33 +302,16 @@ Address: 1 Chome-7-1 Nagatachō, Chiyoda City, Tokyo 100-0014 Japan;<br>
 Phone: +81 3-3581-5111;<br>
 Website: <a href="https://www.sangiin.go.jp/" class="custom-link-3">House of Councillors</a> and <a href="https://www.shugiin.go.jp/" class="custom-link-3">House of Representatives</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.04524249877!2d139.74228307664742!3d35.675887972588946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b89b2e1b089%3A0x48c7d4fa5e528690!2z5Zu95Lya6K6u5LqL5aCC!5e0!3m2!1szh-CN!2s!4v1752141430887!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of the National Diet Building.</figcaption>
-</div>
+{% include place-map.html id="national-diet-building" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/8sCae7Y2LchvBP9N7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">National Diet Building</div>
-      <div class="map-card-address">1 Chome-7-1 Nagatachō, Chiyoda City, Tokyo 100-0014 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">Tokyo Station</span>
+#### Tokyo Station
 
 Tokyo Station, located at 1-chome, Marunouchi, Chiyoda District, Tokyo, serves as a major railway hub for East Japan Railway Company (JR East), Central Japan Railway Company (JR Central), and Tokyo Metro. Opened in 1914, it is the terminal for numerous main railway lines across Japan. As the central station of the Tokyo metropolis, it is often referred to as the "Front Gateway" (Omote-genkan) to the city. For more information, please refer to <a href="https://en.wikipedia.org/wiki/Tokyo_Station" class="custom-link-3">Wikipedia</a>.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 091817.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 091817.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Tokyo Station.</figcaption>
-</div>
+{% photos %}
+- 2025-06-20 091817.webp
+caption: Tokyo Station.
+{% endphotos %}
 
 <b>Opening Hours</b>: Open all day.
 
@@ -478,28 +323,12 @@ Address: 1 Chome-9 Marunouchi, Chiyoda City, Tokyo 100-0005 Japan;<br>
 Phone: +81 3-3211-0001;<br>
 Website: <a href="https://www.tokyostationcity.com/tc/" class="custom-link-3">Tokyo Station</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.8254555927247!2d139.76449087664756!3d35.681299572587314!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bfbd89f700b%3A0x277c49ba34ed38!2z5Lic5Lqs56uZ!5e0!3m2!1szh-CN!2s!4v1752143038490!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Tokyo Station.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/8sCae7Y2LchvBP9N7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Tokyo Station</div>
-      <div class="map-card-address">1 Chome-9 Marunouchi, Chiyoda City, Tokyo 100-0005 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="tokyo-station" %}
 
 
 ### Western Region
 
-#### <span style="color: orange;">Shibuya</span>
+#### Shibuya
 
 Broadly speaking, "Shibuya" refers to the entire Shibuya City (ward) of Tokyo, covering a vast area. However, the Shibuya most familiar to the public is more narrowly defined—the district radiating from Shibuya Station, composed of several iconic streets. The bustling Shibuya Station and Shibuya Center-gai are among Tokyo's most vibrant commercial hubs, a vibrancy that becomes even more pronounced during holidays (such as winter and summer breaks or the New Year). Each day, the Shibuya Crossing at the central plaza stages a spectacular choreography of human tides, ebbing and flowing with every change of the traffic lights.
 
@@ -513,23 +342,7 @@ Shibuya is also a premier destination for gourmets, offering an incredible array
 
 Address: Shibuya, Tokyo, Japan.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.7699875254775!2d139.69906087661167!3d35.6580382312464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b563b00109f%3A0x337328def1e2ab26!2sShibuya%20Station!5e0!3m2!1sen!2sus!4v1756436702527!5m2!1sen!2sus" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Shibuya Station.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/ioYPwqh983sqYnzk8" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Shibuya Station</div>
-      <div class="map-card-address">Shibuya, Tokyo, Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="shibuya-station" %}
 
 <div style="text-align: center; margin-bottom: 1em;">
   <button class="collapse-toggle real_or_virtual" style="width: 90%;"
@@ -540,39 +353,15 @@ Address: Shibuya, Tokyo, Japan.
 </div>
 
 <div id="real_or_virtual_Shibuya" class="collapse-panel" hidden>
-  <div style="text-align: center;">
-    <a href="">
-    <img src="" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Shibuya Station Square.</figcaption>
-  </div>
-  <div style="text-align: center;">
-    <a href="">
-    <img src="" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Shibuya Station Square in Persona 5 Royal.</figcaption>
-  </div>
-  <div style="text-align: center;">
-    <a href="">
-    <img src="" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Shibuya Center-gai.</figcaption>
-  </div>
-  <div style="text-align: center;">
-    <a href="">
-    <img src="" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Shibuya Center-gai in Persona 5 Royal.</figcaption>
-  </div>
-    <div style="text-align: center;">
-    <a href="">
-    <img src="" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Hachiko Statue in Shibuya.</figcaption>
-  </div>
-  <div style="text-align: center;">
-    <a href="">
-    <img src="" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Hachiko Statue in Shibuya in Persona 5 Royal.</figcaption>
-  </div>
+  <p class="photo-gallery-note"><strong>Image pending</strong> · Shibuya Station Square.</p>
+  <p class="photo-gallery-note"><strong>Image pending</strong> · Shibuya Station Square in Persona 5 Royal.</p>
+  <p class="photo-gallery-note"><strong>Image pending</strong> · Shibuya Center-gai.</p>
+  <p class="photo-gallery-note"><strong>Image pending</strong> · Shibuya Center-gai in Persona 5 Royal.</p>
+    <p class="photo-gallery-note"><strong>Image pending</strong> · Hachiko Statue in Shibuya.</p>
+  <p class="photo-gallery-note"><strong>Image pending</strong> · Hachiko Statue in Shibuya in Persona 5 Royal.</p>
 </div>
 
-#### <span style="color: orange">Meiji Shrine (not visited)</span>
+#### Meiji Shrine (not visited)
 
 Meiji Shrine is located in Shibuya, Tokyo, and is dedicated to the deified spirits of Emperor Meiji and his consort, Empress Shoken.
 
@@ -586,23 +375,7 @@ Address: 1-1 Yoyogikamizonocho, Shibuya, Tokyo 151-8557 Japan;<br>
 Phone: +81 3-3379-5511;<br>
 Website and Visit Guide: <a href="https://www.meijijingu.or.jp/" class="custom-link-3">Meiji Shrine</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.024546820186!2d139.6967509766473!3d35.67639757258882!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cb79a4c26e5%3A0x8fca893849103f73!2z5piO5rK756We5a6r!5e0!3m2!1szh-CN!2s!4v1752253329868!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Meiji Shrine.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/2HoAxQHESBpLzvb46" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Meiji Shrine</div>
-      <div class="map-card-address">1-1 Yoyogikamizonocho, Shibuya, Tokyo 151-8557 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="meiji-shrine" %}
 
 <div style="text-align: center; margin-bottom: 1em;">
   <button class="collapse-toggle real_or_virtual" style="width: 90%;"
@@ -613,22 +386,20 @@ Website and Visit Guide: <a href="https://www.meijijingu.or.jp/" class="custom-l
 </div>
 
 <div id="real_or_virtual_Meiji_Shrine" class="collapse-panel" hidden>
-  <div style="text-align: center;">
-    <a href="/assets/images/Travel/Japan Tour Plan/Screenshot 2025-07-06 232155.webp">
-    <img src="/assets/images/Travel/Japan Tour Plan/Screenshot 2025-07-06 232155.webp" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em;">Meiji Shrine in Persona 5 Royal.</figcaption>
-  </div>
+  {% photos %}
+- Screenshot 2025-07-06 232155.webp
+caption: Meiji Shrine in Persona 5 Royal.
+{% endphotos %}
 </div>
 
-#### <span style="color: orange">Shinjuku</span>
+#### Shinjuku
 
 Shinjuku, a special ward of Tokyo located west of the city center, stands as one of the metropolis’s most thriving districts. Centered around Shinjuku Station, the area spans several blocks densely packed with shopping malls, bars, gaming parlors, and various entertainment venues. <span class="reveal-on-hover">A distinctive feature of Shinjuku is that it houses Tokyo’s largest red-light district;</span> the famous Kabukicho Ichibangai is located right here. Along with Shibuya and Ikebukuro, Shinjuku is recognized as one of Tokyo’s three major "Subcenters" (Fukudoshin).
 
-<div style="text-align: center;">    
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-21 101401.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-21 101401.webp" alt="" style="max-width: 70%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Kabukicho Ichibangai in Shinjuku.</figcaption>
-</div>
+{% photos %}
+- 2025-06-21 101401.webp
+caption: Kabukicho Ichibangai in Shinjuku.
+{% endphotos %}
 
 <b>Opening Hours</b>: Open all day. <span class="reveal-on-hover">(Of course, it's open at night!)</span>
 
@@ -638,23 +409,7 @@ Shinjuku, a special ward of Tokyo located west of the city center, stands as one
 
 Address: 〒160-0021 Shinjuku, Tokyo
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.246847669134!2d139.70057457664808!3d35.69554267258274!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cd84e865c35%3A0x33418e00dfeefac!2z5pel5pys44CSMTYwLTAwMjEg5Lic5Lqs6YO95paw5a6_5Yy65q2M6Iie5LyO55S6!5e0!3m2!1szh-CN!2s!4v1752335113818!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Shinjuku.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/EcsZzn3aJvGNF6r58" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Shinjuku</div>
-      <div class="map-card-address">Shinjuku, Tokyo 160-0021 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="shinjuku" %}
 
 <div style="text-align: center; margin-bottom: 1em;">
   <button class="collapse-toggle real_or_virtual" style="width: 90%;"
@@ -665,16 +420,14 @@ Address: 〒160-0021 Shinjuku, Tokyo
 </div>
 
 <div id="real_or_virtual_Shinjuku" class="collapse-panel" hidden>
-  <div style="text-align: center;">
-    <a href="/assets/images/Travel/Japan Tour Plan/Screenshot 2025-07-06 231819.webp">
-    <img src="/assets/images/Travel/Japan Tour Plan/Screenshot 2025-07-06 231819.webp" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Shinjuku shopping street in Persona 5 Royal.</figcaption>
-  </div>
-  <div style="text-align: center;">
-    <a href="/assets/images/Travel/Japan Tour Plan/2025-06-21 094702.webp">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-21 094702.webp" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em;">A street corner in Shinjuku.</figcaption>
-  </div>
+  {% photos %}
+- Screenshot 2025-07-06 231819.webp
+caption: Shinjuku shopping street in Persona 5 Royal.
+{% endphotos %}
+  {% photos %}
+- 2025-06-21 094702.webp
+caption: A street corner in Shinjuku.
+{% endphotos %}
 </div>
 
 <blockquote>
@@ -686,7 +439,7 @@ Address: 〒160-0021 Shinjuku, Tokyo
   </p>
 </blockquote>
 
-#### <span style="color: orange">Yoyogi Park (not visited)</span>
+#### Yoyogi Park (not visited)
 
 Yoyogi Park is located in Shibuya, Tokyo, situated to the north-northwest of Shibuya Station. It is a large urban park with a beautiful environment. In spring, you can enjoy cherry blossoms in Yoyogi Park, and on weekdays, you can also discover various activities and local scenes of Tokyo in the park.
 
@@ -700,65 +453,28 @@ Address: 2 Chome-1 Yoyogikamizonocho, Shibuya City, Tokyo 151-0052 Japan;<br>
 Phone: +81 3-3469-6081;<br>
 Website:<a href="https://www.tokyo-park.or.jp/park/format/index039.html" class="custom-link-3">Yoyogi Park</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.2817097854436!2d139.6923906766472!3d35.670064872590835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cb479620a33%3A0x34bcc78ce7f8bf3e!2z5Luj5Luj5pyo5YWs5Zut!5e0!3m2!1szh-CN!2s!4v1752416802286!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Yoyogi Park.</figcaption>
-</div>
+{% include place-map.html id="yoyogi-park" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/Ybzah8j5Lu96B2iG6" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Yoyogi Park</div>
-      <div class="map-card-address">2 Chome-1 Yoyogikamizonocho, Shibuya City, Tokyo 151-0052 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">Sangenjaya (not visited)</span>
+#### Sangenjaya (not visited)
 
 At first glance, this is a seemingly ordinary neighborhood in Tokyo’s Setagaya City, yet it remains an incredibly popular residential area. <span class="reveal-on-hover">(It is also the real-world inspiration for "Yongen-Jaya," the location of Café Leblanc where Ren Amamiya works. </span><span class="reveal-on-hover">Unfortunately, I didn't have enough time to visit this time!!)</span>
 
 Address: 〒154-0024 Setagaya City, Tokyo
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6484.899875553955!2d139.66283964789346!3d35.641284690400646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f49927231ef9%3A0xcc2931a04ac73fe6!2z5pel5pys44CSMTU0LTAwMjQg5Lic5Lqs6YO95LiW55Sw6LC35Yy65LiJ6L2p6Iy25bGL!5e0!3m2!1szh-CN!2s!4v1752418086506!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Sangenjaya.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/2QHwGUoqTCcFEewG9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Sangenjaya</div>
-      <div class="map-card-address">Setagaya City, Tokyo 154-0024 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="sangenjaya" %}
 
 
 
 ### Southern Area
 
-#### <span style="color: orange">Tokyo Tower</span>
+#### Tokyo Tower
 
-Tokyo Tower (officially the Nippon Television City Corporation tower) is a telecommunications and observation tower in Tokyo, primarily used for broadcasting television and radio signals. Built in 1958 and standing at 332.9 meters, it is the second-tallest structure in Japan, surpassed only by the <a href="/tags/travel/Japan-Tour-Plan/#Tokyo-Skytree" class="custom-link-3">Tokyo Skytree</a>. With its elegant and minimalist silhouette, Tokyo Tower attracts millions of visitors annually. <span class="reveal-on-hover">(It is also an iconic filming location for countless Japanese dramas, anime, and games!)</span>
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 082811.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 082811.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 083211.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 083211.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">Tokyo Tower.</figcaption>
+Tokyo Tower (officially the Nippon Television City Corporation tower) is a telecommunications and observation tower in Tokyo, primarily used for broadcasting television and radio signals. Built in 1958 and standing at 332.9 meters, it is the second-tallest structure in Japan, surpassed only by the <a href="#tokyo-skytree-not-visited" class="custom-link-3">Tokyo Skytree</a>. With its elegant and minimalist silhouette, Tokyo Tower attracts millions of visitors annually. <span class="reveal-on-hover">(It is also an iconic filming location for countless Japanese dramas, anime, and games!)</span>
+{% photos %}
+- 2025-06-20 082811.webp
+- 2025-06-20 083211.webp
+caption: Tokyo Tower.
+{% endphotos %}
 
 <b>Opening Hours</b>: 9:00 a.m. - 11:00 p.m. (Last admission at 10:30 p.m.)
 
@@ -775,23 +491,7 @@ Address: 4 Chome-2-8 Shibakoen, Minato City, Tokyo 105-0011 Japan;<br>
 Phone: +81 3-3433-5111;<br>
 Website: <a href="https://cn.tokyotower.co.jp/" class="custom-link-3">Tokyo Tower</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.7479757770852!2d139.74285797664683!3d35.65858047259467!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bbd9009ec09%3A0x481a93f0d2a409dd!2z5Lic5Lqs6ZOB5aGU!5e0!3m2!1szh-CN!2s!4v1752419833639!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Tokyo Tower.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/z1BtzYrJRSbMdN5s7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Tokyo Tower</div>
-      <div class="map-card-address">4 Chome-2-8 Shibakoen, Minato City, Tokyo 105-0011 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="tokyo-tower" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -805,15 +505,14 @@ Website: <a href="https://cn.tokyotower.co.jp/" class="custom-link-3">Tokyo Towe
   </p>
 </blockquote>
 
-#### <span style="color: orange">Zojoji Temple</span>
+#### Zojoji Temple
 
 Zojoji Temple is located in Minato City, Tokyo, near Tokyo Tower. It is a Jodo sect Buddhist temple, with the mountain name Sanyenzan.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-20 085532.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-20 085532.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Tradition and Modernity: Zojoji Temple with Tokyo Tower in the background.</figcaption>
-</div>
+{% photos %}
+- 2025-06-20 085532.webp
+caption: Tradition and Modernity: Zojoji Temple with Tokyo Tower in the background.
+{% endphotos %}
 
 <b>Opening Hours</b>: 9:00 a.m. - 5:00 p.m.
 
@@ -825,62 +524,27 @@ Address: 4 Chome-7-35 Shibakoen, Minato City, Tokyo 105-0011 Japan;<br>
 Phone: +81 3-3432-1431;<br>
 Website: <a href="https://www.zojoji.or.jp/" class="custom-link-3">Zojoji Temple</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.7926897702123!2d139.74571787664684!3d35.657478972594916!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bbe91676c0b%3A0x88a4a86ddb1dbd24!2z5aKe5LiK5a-6!5e0!3m2!1szh-CN!2s!4v1752666666548!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Zojoji Temple.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/SrmvTkYAVRPvugb76" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Zojoji Temple</div>
-      <div class="map-card-address">4 Chome-7-35 Shibakoen, Minato City, Tokyo 105-0011 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="zojoji-temple" %}
 
 ### Other Areas
 
 
-#### <span style="color: orange">Japan Airlines and All Nippon Airways Hangars</span>
+#### Japan Airlines and All Nippon Airways Hangars
 
 Visit the hangars of Japan Airlines (JAL) and All Nippon Airways (ANA) located at Tokyo Haneda Airport. Explore the composition and functions of the hangars, learn about the maintenance and care processes of aircraft, and get up close to the sky machines that represent modern human aviation technology!
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3570.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3570.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3585.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3585.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3590.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3590.webp" alt="Image 3">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3593.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3593.webp" alt="Image 4">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3595.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3595.webp" alt="Image 5">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3601.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3601.webp" alt="Image 6">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3603.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3603.webp" alt="Image 7">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3606.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3606.webp" alt="Image 8">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3610.webp" class="gallery-item">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3610.webp" alt="Image 9">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">Japan Airlines Hangar Tour.</figcaption>
+{% photos %}
+- IMG_3570.webp
+- IMG_3585.webp
+- IMG_3590.webp
+- IMG_3593.webp
+- IMG_3595.webp
+- IMG_3601.webp
+- IMG_3603.webp
+- IMG_3606.webp
+- IMG_3610.webp
+caption: Japan Airlines Hangar Tour.
+{% endphotos %}
 
 <div style="margin-bottom: 0.5em;"><b>Opening Hours and Reservation Information</b>:</div>
 
@@ -898,23 +562,7 @@ Address: JAL Maintenance Center, 1, 3 Chome-5-1 Hanedakuko, Ota City, Tokyo 144-
 Phone: +81 3-5460-3755；<br>
 Website: <a href="https://www.jal.co.jp/kengaku/" class="custom-link-3">Japan Airlines official website</a>。
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3246.493231819025!2d139.78404829013283!3d35.541519002068206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601865c4fe3606d1%3A0x113bcf8ac76912ec!2sJAL%20Sky%20Museum!5e0!3m2!1szh-CN!2s!4v1752668669629!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Japan Airlines Hangar.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/J8zNUWcRrvZ5UC5k9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Japan Airlines Hangar</div>
-      <div class="map-card-address">JAL Maintenance Center, 1, 3 Chome-5-1 Hanedakuko, Ota City, Tokyo 144-0041 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="japan-airlines-hangar" %}
 
 <div style="margin-bottom: 0.5em;"><b>ANA Blue Hangar (ANA Blue Hangar)</b>:</div>
 
@@ -933,25 +581,9 @@ Address: Component Maintenance Building, 3 Chome-5-5 Hanedakuko, Ota City, Tokyo
 Phone: +81 3-6700-2222；<br>
 Website: <a href="https://www.anahd.co.jp/group/tour/ana-blue-hangar/" class="custom-link-3">ANA official website</a>。
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3246.648287094472!2d139.79091277664264!3d35.537688272634114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018641346eb558f%3A0xfc2324997c40613f!2sANA%20Aircraft%20Hangar!5e0!3m2!1szh-CN!2s!4v1752668535570!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of ANA Aircraft Hangar.</figcaption>
-</div>
+{% include place-map.html id="ana-aircraft-hangar" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/YnATACjY5Hjq5Fzr5" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">ANA Aircraft Hangar</div>
-      <div class="map-card-address">Component Maintenance Building, 3 Chome-5-5 Hanedakuko, Ota City, Tokyo 144-0041 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">Ghibli Museum, Mitaka</span>
+#### Ghibli Museum, Mitaka
 
 The Ghibli Museum, Mitaka is located in Mitaka City, Tokyo, and was founded by Hayao Miyazaki, the renowned animator and co-founder of Studio Ghibli. The museum features numerous elements from Miyazaki's animations. <span class="reveal-on-hover">It is an absolute delight for fans of Miyazaki's animations!!</span>
 
@@ -973,25 +605,9 @@ Infants (under 4 years old) Free
 Address: 1 Chome-1-83 Shimorenjaku, Mitaka, Tokyo 181-0013 Japan；<br>
 Website: <a href="https://www.ghibli-museum.jp/" class="custom-link-3">Ghibli Museum, Mitaka</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.2185968597164!2d139.567856776648!3d35.69623797258247!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018ee34e5038c2d%3A0x4de155903f849205!2z5LiJ6bmw5LmL5qOu5ZCJ5Y2c5Yqb576O5pyv6aaG!5e0!3m2!1szh-CN!2s!4v1752769921672!5m2!1szh-CN!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Ghibli Museum, Mitaka.</figcaption>
-</div>
+{% include place-map.html id="ghibli-museum-mitaka" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/eExLDwS6VNPnjZXS9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Ghibli Museum, Mitaka</div>
-      <div class="map-card-address">1 Chome-1-83 Shimorenjaku, Mitaka, Tokyo 181-0013 Japan</div>
-    </div>
-  </a>
-</div>
-
-## <span style="color: #7F82BB;">The Mount Fuji</span>
+## The Mount Fuji
 
 <div class="my_section_hero" style="">
   <div class="my_section_hero_image image-light" style="background-image: url('/assets/images/Travel/Japan Tour Plan/IMG_3969_revised.webp')"></div>
@@ -1005,7 +621,7 @@ Website: <a href="https://www.ghibli-museum.jp/" class="custom-link-3">Ghibli Mu
   <b>Mount Fuji, situated across the Shizuoka and Yamanashi prefectures in central Japan, stands about 80 kilometers from Tokyo. As the lyric goes, <em>"Who can possess Mount Fuji by love alone?"</em> Standing before her, you realize she is eternally romantic, drifting through spring after spring with cherry blossoms in her wake. You see her eternal sincerity, as she reveals her complete self to all who admire her. And you sense her enduring kindness—standing there in silent grace, she remains unmoved by the fleeting chatter of the crowds below, instead quietly sending her blessings to the cities and villages she holds dear.</b>
 </div>
 
-### <span style="color: orange">The Mount Fuji</span>
+### The Mount Fuji
 
 <div style="margin-top: 1em; margin-bottom: 1em; color: gray;">
   <em >"He who climbs Mount Fuji once is a wise man; he who climbs it twice is a fool." — Japanese Proverb</em>
@@ -1013,24 +629,18 @@ Website: <a href="https://www.ghibli-museum.jp/" class="custom-link-3">Ghibli Mu
 
 The world-renowned Mount Fuji (ふじさん, the Mount Fuji) is situated approximately 80 kilometers southwest of Tokyo, straddling the border between Shizuoka and Yamanashi prefectures. With its primary peak reaching an elevation of 3,776 meters, it stands as the highest mountain in Japan. As an enduring symbol of the nation, Mount Fuji has held a sacred status in the hearts of the Japanese people since ancient times, featuring prominently in a vast array of classical literature, poetry, and artwork. In 2013, Mount Fuji, along with the Fujisan Hongu Sengen Taisha shrines, was officially designated as a UNESCO World Heritage site.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-22 110128.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-22 110128.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">One of the cover photos: Mount Fuji and the Sengen Shrine in a single frame. It is said (ptr) that this is the very first image that springs to mind for most people when thinking of Japan.</figcaption>
-</div>
+{% photos %}
+- 2025-06-22 110128.jpg
+caption: One of the cover photos: Mount Fuji and the Sengen Shrine in a single frame. It is said (ptr) that this is the very first image that springs to mind for most people when thinking of Japan.
+{% endphotos %}
 
 "合目" is a Japanese unit, where one "合目" represents one-tenth of the height from the base to the summit. Mount Fuji has well-maintained roads leading up the mountain, allowing visitors to travel by car (or drive themselves) to the fifth station of Mount Fuji. Along the way, there are numerous signs and viewing platforms to stop at. The fifth station of Mount Fuji is the largest rest and supply area in the Mount Fuji scenic area, featuring many food shops and souvenir stores, as well as the Fuji Post Office and the Mount Fuji Komitake Shrine! <span class="info_span" style="">For visitors who do not require reaching the summit of Mount Fuji, the fifth station is an excellent final destination within the Mount Fuji scenic area.</span>
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-22 133115.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-22 133115.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-22 134414.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-22 134414.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">Sky and Mount Fuji photographed from the fifth station of Mount Fuji. <em>TA sight like a realm of the heavens.</em></figcaption>
+{% photos %}
+- 2025-06-22 133115.webp
+- 2025-06-22 134414.webp
+caption: Sky and Mount Fuji photographed from the fifth station of Mount Fuji. <em>TA sight like a realm of the heavens.</em>
+{% endphotos %}
 
 Mount Fuji is a prime location for witnessing breathtaking sunrises and sunsets. For adventurous climbers, reaching the summit is a challenge well worth undertaking. There are four main routes to the top: the Subashiri Trail, the Fujinomiya Trail, the Gotemba Trail, and the Yoshida Trail. All routes commence at the "5th Station" (note that there are several "5th Stations" around the mountain, not just one specific location). The following details regarding these routes are excerpted from the <a href="https://www.japan-travel.cn/spot/1308/" class="custom-link-3">Japan National Tourism Organization (JNTO)</a>.
 
@@ -1193,66 +803,26 @@ Taishokan is located at the 8th Station, at an altitude of 3,100 meters, roughly
 Kamaiwakan is situated at the 7th Station, at an elevation of 2,790 meters, only a one-to-two-hour trek from the Yoshida 5th Station. Weekday rates start at 7,300 yen and include one meal. Sleeping bags and mats are provided for bunk-bed dormitories, private rooms, or single rooms.</p>
 </div>
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13015.197565360477!2d138.71706367403974!3d35.360624563076406!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6019629a42fdc899%3A0xa6a1fcc916f3a4df!2sMount%20Fuji!5e0!3m2!1sen!2s!4v1753872264241!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Mount Fuji on the map.</figcaption>
-</div>
+{% include place-map.html id="mount-fuji" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/myDySTzYZpiHhhnZ7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Mount Fuji</div>
-      <div class="map-card-address">Kitayama, Fujinomiya, Shizuoka 418-0112 Japan</div>
-    </div>
-  </a>
-</div>
-
-### <span style="color: orange">Fuji Five Lakes</span>
+### Fuji Five Lakes
 
 The Fuji Five Lakes are five lakes formed by eruptions of Mount Fuji, located on the Yamanashi Prefecture side near Mount Fuji. They include Lake Kawaguchi, Lake Yamanaka, Lake Sai, Lake Shoji, and Lake Motosu. There are many resorts and restaurants near Lake Yamanaka, which can serve as a base for exploring the Mount Fuji area. (Another possible itinerary is to stay in Tokyo and take a bus to the Mount Fuji area during the day.)
 
 The Fuji Five Lakes are also excellent and just right places to appreciate Mount Fuji, making them a perfect "appetizer" for a Mount Fuji trip. There are well-maintained roads around the Fuji Five Lakes, making self-driving an excellent choice for visitors with an international driving permit (IDP). (You can also drive to the 5th Station of Mount Fuji.)<span class="reveal-on-hover">（Sorry, ptr!）</span>
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3940.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3940.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3954.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3954.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-21 201158.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/2025-06-21 201158.webp" alt="Image 3">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_3969.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_3969.webp" alt="Image 4">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">Scenery near Lake Yamanaka.</figcaption>
+{% photos %}
+- IMG_3940.webp
+- IMG_3954.webp
+- 2025-06-21 201158.webp
+- IMG_3969.webp
+caption: Scenery near Lake Yamanaka.
+{% endphotos %}
 
 <b>Map Location (Example: Lake Yamanaka)</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d52022.584524549064!2d138.8287975802826!3d35.41983427485513!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6019656f7e289dd5%3A0xee8e28a0ba717347!2sYamanakako%2C%20Minamitsuru%20District%2C%20Yamanashi%2C%20Japan!5e0!3m2!1sen!2s!4v1754158261533!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Lake Yamanaka on the map.</figcaption>
-</div>
+{% include place-map.html id="lake-yamanaka" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/S3R2TjDgFzLANr6s7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Lake Yamanaka</div>
-      <div class="map-card-address">Minamitsuru District, Yamanashi, Yamanashi 401-0304 Japan</div>
-    </div>
-  </a>
-</div>
-
-<span class="warning_span" style=""><span style="color: red"><b>Note</b></span>: An international driving permit (IDP) is only issued by countries within the framework of the Geneva Convention. China is not within the framework of the Geneva Convention, and its driver's license is not recognized in Japan. Therefore, tourists holding only a Chinese driver's license cannot rent a car in Japan.</span>
+<div class="warning_span" markdown="span"><strong>Note:</strong> An international driving permit (IDP) is only issued by countries within the framework of the Geneva Convention. China is not within the framework of the Geneva Convention, and its driver's license is not recognized in Japan. Therefore, tourists holding only a Chinese driver's license cannot rent a car in Japan.</div>
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -1294,24 +864,22 @@ The Fuji Five Lakes are also excellent and just right places to appreciate Mount
 
 
 <div id="kyoto_route" class="collapse-panel" hidden>
-  <div style="text-align: center;">
-    <a href="/assets/images/Travel/Japan Tour Plan/kyoto_brief.jpg">
-    <img src="/assets/images/Travel/Japan Tour Plan/kyoto_brief.jpg" alt="" style="max-width: 90%; height: auto;"></a>
-    <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map of Kyoto itinerary and attractions. Credit: Vincent.</figcaption>
-  </div>
+  {% photos type="diagram" %}
+- kyoto_brief.jpg
+caption: Map of Kyoto itinerary and attractions. Credit: Vincent.
+{% endphotos %}
 </div>
 
 ### Central Area
 
-#### <span style="color: orange;">Kiyomizu-dera</span>
+#### Kiyomizu-dera
 
 Kiyomizu-dera, located in the Higashiyama District of Kyoto, was founded in 778 AD and stands as the city's oldest temple. Its honorary mountain name is Mount Otowa, and it primarily enshrines the Eleven-Headed Thousand-Armed Kannon. As one of Kyoto’s most celebrated landmarks, its Hondo (Main Hall) is an absolute must-visit destination for every traveler venturing to the temple.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-23 081428.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-23 081428.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Main Hall of Kiyomizu-dera.</figcaption>
-</div>
+{% photos %}
+- 2025-06-23 081428.webp
+caption: Main Hall of Kiyomizu-dera.
+{% endphotos %}
 
 From the small path beside the Main Hall of Kiyomizu-dera, there is spring water from the mountain behind the temple available for drinking. Please observe the etiquette when using the spring water within the temple!
 
@@ -1329,33 +897,16 @@ Address:1 Chome-294 Kiyomizu, Higashiyama Ward, Kyoto, 605-0862 Japan;<br>
 Phone:+81 75-551-1234;<br>
 Website:<a href="https://www.kiyomizudera.or.jp/" class="custom-link-3">Kiyomizu-dera</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3268.4808590851726!2d135.78208071255537!3d34.994666172703305!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600108d385dcfb07%3A0x62af658650c434ba!2sKiyomizu-dera!5e0!3m2!1sen!2s!4v1754407421557!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map of Kiyomizu-dera.</figcaption>
-</div>
+{% include place-map.html id="kiyomizu-dera" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/tAz1KwzppXXDf5fs9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Kiyomizu-dera</div>
-      <div class="map-card-address">1 Chome-294 Kiyomizu, Higashiyama Ward, Kyoto, 605-0862 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange;">Sanjūsangendō</span>
+#### Sanjūsangendō
 
 Sanjūsangendō is located in Higashiyama Ward, Kyoto, and was built in 1164. It is an external Buddhist hall of the Tendai sect's Myōhō-in. "Ken" is a Japanese unit of length, approximately 1.8 meters. Before the Edo period, Sanjūsangendō was about 59.4 meters long, hence the name. The main hall of Sanjūsangendō houses a large number of well-preserved wooden sculptures of the Thousand-Armed Kannon, a rare treasure.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4147.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4147.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">In the rain, the view of the outer courtyard of Sanjūsangendō. <span class="warning_span" style="">Photography is prohibited inside Sanjūsangendō.</span></figcaption>
-</div>
+{% photos %}
+- IMG_4147.webp
+caption: In the rain, the view of the outer courtyard of Sanjūsangendō. <span class="warning_span">Photography is prohibited inside Sanjūsangendō.</span>
+{% endphotos %}
 
 <b>Opening Hours</b>:8:30 a.m.-5:00 p.m.
 
@@ -1369,41 +920,23 @@ Address:657 Sanjusangendo Mawaricho, Higashiyama Ward, Kyoto, 605-0941 Japan;<br
 Phone:+81 75-561-0467;<br>
 Website:<a href="https://www.sanjusangendo.jp/" class="custom-link-3">Sanjūsangendō</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3268.7516698360705!2d135.76913231255503!3d34.98788447270555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600108ca8f9b80b3%3A0xaa2b01ebdb651688!2sSanj%C5%ABsangend%C5%8D%20Temple!5e0!3m2!1sen!2s!4v1754408152609!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map of Sanjūsangendō.</figcaption>
-</div>
+{% include place-map.html id="sanjusangendo" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/aiZ2Ekoynu9AkZW27" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Sanjūsangendō</div>
-      <div class="map-card-address">657 Sanjusangendo Mawaricho, Higashiyama Ward, Kyoto, 605-0941 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange;">Nanzen-ji</span>
+#### Nanzen-ji
 
 Nanzen-ji is located in Higashiyama Ward, Kyoto, and was built in 1291. It is dedicated to Shakyamuni Buddha, with the mountain name Zuiryūzan. The Sanmon gate is the main gate of Nanzen-ji, grand and rich in the atmosphere of ancient Japanese and Chinese architecture, and its fixed structure on the beams is also worth observing.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4159.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4159.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Sanmon gate of Nanzen-ji.</figcaption>
-</div>
+{% photos %}
+- IMG_4159.webp
+caption: Sanmon gate of Nanzen-ji.
+{% endphotos %}
 
 The remains of the Lake Biwa Canal aqueduct within Nanzen-ji Temple are also quite interesting. It was originally designed by Tanabe Sakurō to supply water to many Japanese gardens in the surrounding area and was completed in 1888.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4165.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4165.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Remains of the Lake Biwa Canal aqueduct.</figcaption>
-</div>
+{% photos %}
+- IMG_4165.webp
+caption: Remains of the Lake Biwa Canal aqueduct.
+{% endphotos %}
 
 <b>Opening Hours</b>:8:40 a.m.-5:00 p.m.
 
@@ -1417,36 +950,19 @@ Address:86 Nanzenji Fukuchicho, Sakyo Ward, Kyoto, 606-8435 Japan;<br>
 Phone:+81 75-771-0365;<br>
 Website:<a href="https://nanzenji.or.jp/" class="custom-link-3">Nanzen-ji</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.8118881128767!2d135.79190381255577!3d35.011413772697665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600109217397fbfd%3A0x38b339a4c7e7004d!2sNanzen-ji!5e0!3m2!1sen!2s!4v1754504328683!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map of Nanzen-ji.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/AEVKm8zcWM6o5pMZ8" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Nanzen-ji</div>
-      <div class="map-card-address">86 Nanzenji Fukuchicho, Sakyo Ward, Kyoto, 606-8435 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="nanzen-ji" %}
 
 
-#### <span style="color: orange;">Zenrin-ji (Eikando)</span>
+#### Zenrin-ji (Eikando)
 
 Zenrin-ji, also known as Eikando or Muryōju-in, is located in Sakyo Ward, Kyoto, not far from Nanzen-ji. The exact construction date of Zenrin-ji is unknown, but the earliest historical records date back to 853. Zenrin-ji is dedicated to Amida Nyorai, with the mountain name Shōjūragaikazan.
 
 The most beautiful season to visit Zenrin-ji is autumn when the maple leaves create a breathtaking scene. Inside Zenrin-ji, there are accessible Japanese-style buildings where visitors can closely appreciate the Japanese gardens. The buildings also lead to the main hall of Nanzen-ji, where one can admire the serene and solemn place of monk practice and exquisite Buddhist statues.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4190.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4190.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Courtyard within Nanzen-ji captured from inside the building.</figcaption>
-</div>
+{% photos %}
+- IMG_4190.webp
+caption: Courtyard within Nanzen-ji captured from inside the building.
+{% endphotos %}
 
 <b>Opening Hours</b>:9:00 a.m.-4:00 p.m
 
@@ -1473,25 +989,9 @@ Address:48 Eikandocho, Sakyo Ward, Kyoto, 606-8445 Japan；<br>
 Phone:+81 75-761-0007；<br>
 Website:<a href="https://www.eikando.or.jp/" class="custom-link-3">Zenrin-ji</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.6744252151934!2d135.79157851255573!3d35.014854272696375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60010918b2b38d17%3A0x1c9705a093b0ad54!2sEikand%C5%8D%20Temple!5e0!3m2!1sen!2s!4v1754506227013!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Zenrin-ji.</figcaption>
-</div>
+{% include place-map.html id="zenrin-ji" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/eVs4Jq1rjByPCeZK7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Zenrin-ji</div>
-      <div class="map-card-address">48 Eikandocho, Sakyo Ward, Kyoto, 606-8445 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">Heian Shrine (not visited)</span>
+#### Heian Shrine (not visited)
 
 Heian Shrine is located in Sakyo Ward, Kyoto. "Heian" refers to Heian-kyo, the old name of Kyoto. It was built in 1895 to celebrate the 1100th anniversary of the establishment of Heian-kyo and is a five-eighths scale replica of the main hall of the Heian Palace.
 
@@ -1505,25 +1005,9 @@ Address:97 Okazaki Nishitennocho, Sakyo Ward, Kyoto, 606-8341 Japan；<br>
 Phone:+81 75-761-0221；<br>
 Website:<a href="https://www.heianjingu.or.jp/" class="custom-link-3">Heian Shrine</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.629354157871!2d135.7798460125557!3d35.01598227269595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600108e5187cc88d%3A0x75bed992d897454f!2sHeian%20Jingu%20Shrine!5e0!3m2!1sen!2s!4v1754589374143!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Heian Shrine.</figcaption>
-</div>
+{% include place-map.html id="heian-shrine" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/4aihFpCUbGHRe8sa8" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Heian Shrine</div>
-      <div class="map-card-address">97 Okazaki Nishitennocho, Sakyo Ward, Kyoto, 606-8341 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">Yasaka Shrine (not visited)</span>
+#### Yasaka Shrine (not visited)
 
 Yasaka Shrine is located in Higashiyama Ward, Kyoto. It was founded in 656. The Gion Festival, one of Japan's largest festivals, is held at the main shrine. Yasaka Shrine is also known for its beautiful lanterns at night.
 
@@ -1537,23 +1021,7 @@ Address:625 Gionmachi Kitagawa, Higashiyama Ward, Kyoto, 605-0073 Japan；<br>
 Phone:+81 75-561-6155；<br>
 Website:<a href="https://www.yasaka-jinja.or.jp/" class="custom-link-3">Yasaka Shrine</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3495.9384310754117!2d135.7759138611646!3d35.00390686112349!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60010879a010eca9%3A0xc77ac89d5a241ae9!2sYasaka%20Shrine!5e0!3m2!1sen!2s!4v1754589610364!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Yasaka Shrine.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/CfY57nFVCXSq7sr3A" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Yasaka Shrine</div>
-      <div class="map-card-address">625 Gionmachi Kitagawa, Higashiyama Ward, Kyoto, 605-0073 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="yasaka-shrine" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -1570,41 +1038,26 @@ Website:<a href="https://www.yasaka-jinja.or.jp/" class="custom-link-3">Yasaka S
 
 ### Northern Area
 
-#### <span style="color: orange">Kyoto Imperial Palace Park - Kyoto State Guest House</span>
+#### Kyoto Imperial Palace Park - Kyoto State Guest House
 
 The state guest house of Kyoto is located inside the Kyoto Imperial Palace Park in Kamigyo Ward, Kyoto. The Kyoto State Guest House was built in 2005 to accommodate foreign heads of state and other important visitors. When not hosting important guests, it is open to the public for visits.
 
 The interior decoration of the Kyoto State Guest House is a typical example of Japanese-style rooms. From large paintings, floors, and ceilings to small patterns, lighting angles, and furniture arrangements, the Kyoto State Guest House can be said to meticulously decorate every detail. The guest house has multiple rooms, each serving different purposes when visitors arrive, but all are named "XX Room."
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4560.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4560.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4581.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4581.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4580.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4580.webp" alt="Image 3">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4559.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4559.webp" alt="Image 4">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>Top left</b>:The Yu-bae-no-ma (Twilight Room). This is a space where guests rest and wait upon arrival. Its left and right walls each feature a landscape painting of a mountain set against the setting sun, representing two real mountains located on the eastern and western sides of Kyoto city; <b>Upper Right</b>: The Fuji-no-ma (Wisteria Room). This is the venue used for hosting meetings and conferences for visiting guests. "Fuji" refers to wisteria, which echoes the floral paintings seen in the room (as shown in the image); <b>Lower Left</b>: A side wall in the Fuji-no-ma. The wall features intricate "Kirikane" (cut gold leaf), meticulously hand-carved and applied by traditional master craftsmen; <b>Lower Right</b>: A corridor within the State Guest House, where every object is placed with exquisite attention to detail and refinement.</figcaption>
+{% photos %}
+- IMG_4560.webp | The Yu-bae-no-ma (Twilight Room). This is a space where guests rest and wait upon arrival. Its left and right walls each feature a landscape painting of a mountain set against the setting sun, representing two real mountains located on the eastern and western sides of Kyoto city.
+- IMG_4581.webp | The Fuji-no-ma (Wisteria Room). This is the venue used for hosting meetings and conferences for visiting guests. "Fuji" refers to wisteria, which echoes the floral paintings seen in the room (as shown in the image).
+- IMG_4580.webp | A side wall in the Fuji-no-ma. The wall features intricate "Kirikane" (cut gold leaf), meticulously hand-carved and applied by traditional master craftsmen.
+- IMG_4559.webp | A corridor within the State Guest House, where every object is placed with exquisite attention to detail and refinement.
+{% endphotos %}
 
 Beyond the exquisite interior decorations, the State Guest House also boasts an extensive and stunning collection of traditional Japanese garden landscapes.
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4583.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4583.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4585.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4585.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">The Japanese garden within the State Guest House. Every element of the garden—the pond, the stones, the trees, and even the koi fish—is meticulously tended to by dedicated specialists.</figcaption>
+{% photos %}
+- IMG_4583.webp
+- IMG_4585.webp
+caption: The Japanese garden within the State Guest House. Every element of the garden—the pond, the stones, the trees, and even the koi fish—is meticulously tended to by dedicated specialists.
+{% endphotos %}
 
 The Kyoto State Guest House has historically hosted numerous heads of state and high-ranking government dignitaries. For more detailed historical information, please refer to the <a href="https://www.geihinkan.go.jp/zh-cn/kyoto/" class="custom-link-3">official website of the Kyoto State Guest House</a>.
 
@@ -1618,38 +1071,16 @@ Address: 23 Kyotogyoen, Kamigyo Ward, Kyoto, 602-0881 Japan;<br>
 Phone: +81 75-223-2301;<br>
 Website: <a href="https://www.geihinkan.go.jp/zh-cn/kyoto/" class="custom-link-3">Kyoto State Guest House</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.2697992094318!2d135.76288801255603!3d35.02497977269289!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600109142639b8df%3A0x2bb6a17e05508b21!2sKyoto%20State%20Guest%20House!5e0!3m2!1sen!2s!4v1754672380969!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of the Kyoto State Guest House.</figcaption>
-</div>
+{% include place-map.html id="kyoto-state-guest-house" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/PChVQuwrHAdMiEbB9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Kyoto State Guest House</div>
-      <div class="map-card-address">23 Kyotogyoen, Kamigyo Ward, Kyoto, 602-0881 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">Nijo Castle</span>
+#### Nijo Castle
 
 Nijo Castle was built in 1603 and is located in Nakagyo Ward, Kyoto. It served as the residence of Tokugawa Ieyasu, the first shogun of the Edo period, when he stayed in Kyoto and met the Emperor. In 1867, the famous "Taisei Hokan" ceremony was held at Nijo Castle, marking the end of Japan's 682-year shogunate era. Broadly speaking, Nijo Castle refers to the residence of each shogun in Kyoto, and its location has changed multiple times throughout history.
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4348.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4348.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4350.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4350.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>Left</b>: The "Karamon" gate of Nijo Castle, said to be modeled after the gate structure of the Tang Dynasty. <b>Right</b>: Exterior view of the "Ninomaru Palace" of Nijo Castle. <span class="warning_span" style="">Photography is prohibited inside the Ninomaru Palace</span>.</figcaption>
+{% photos %}
+- IMG_4348.webp | The "Karamon" gate of Nijo Castle, said to be modeled after the gate structure of the Tang Dynasty.
+- IMG_4350.webp | Exterior view of the "Ninomaru Palace" of Nijo Castle. <span class="warning_span">Photography is prohibited inside the Ninomaru Palace</span>.
+{% endphotos %}
 
 <b>Opening Hours</b>: 8:45 a.m. - 5:00 p.m. (Last admission at 4:00 p.m.)
 
@@ -1671,25 +1102,9 @@ Address: 541 Nijojocho, Nakagyo Ward, Kyoto, 604-8301 Japan;
 Phone: +81 75-841-0096;<br>
 Website: <a href="https://nijo-jocastle.city.kyoto.lg.jp/" class="custom-link-3">Official Nijo Castle Website</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.7068722629842!2d135.74354952957026!3d35.014042196021265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600107d40a2b9b0b%3A0x106b8759906a2f2f!2sNij%C5%8D%20Castle!5e0!3m2!1sen!2s!4v1754759290023!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Nijo Castle.</figcaption>
-</div>
+{% include place-map.html id="former-imperial-palace-nijo-castle" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/E7XMFzifom2FykNE9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Former Imperial Palace Nijo Castle</div>
-      <div class="map-card-address">541 Nijojocho, Nakagyo Ward, Kyoto, 604-8301 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">Seimei Shrine (not visited)</span>
+#### Seimei Shrine (not visited)
 
 Seimei Shrine is located in Kamigyo Ward, Kyoto, and is dedicated to the onmyoji Abe no Seimei.
 
@@ -1703,38 +1118,16 @@ Address: 806 Seimeicho, Kamigyo Ward, Kyoto, 602-8222 Japan;<br>
 Phone: +81 75-441-6460;<br>
 Website: <a href="https://www.seimeijinja.jp/" class="custom-link-3">Official Seimei Shrine Website</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.1585059593817!2d135.74859991268823!3d35.02776436547812!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600107df798f7951%3A0xf28aea911a6811d0!2sSeimei%20Shrine!5e0!3m2!1sen!2s!4v1754760474467!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Seimei Shrine.</figcaption>
-</div>
+{% include place-map.html id="seimei-shrine" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/kSCpds5PYwUfdQ5x6" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Seimei Shrine</div>
-      <div class="map-card-address">806 Seimeicho, Kamigyo Ward, Kyoto, 602-8222 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">Kitano Tenmangu Shrine</span>
+#### Kitano Tenmangu Shrine
 
 Kitano Tenmangu Shrine is located in Kamigyo Ward, Kyoto. It is dedicated to Sugawara no Michizane, the god of learning, and is equivalent to a Confucian temple in Japan, suitable for seeking academic amulets. <span class="reveal-on-hover">What wish will you make?</span>
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4337.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4337.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4343.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4343.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>Left</b>: Main hall of Kitano Tenmangu Shrine; <b>Right</b>: Gate of Kitano Tenmangu Shrine.</figcaption>
+{% photos %}
+- IMG_4337.webp | Main hall of Kitano Tenmangu Shrine.
+- IMG_4343.webp | Gate of Kitano Tenmangu Shrine.
+{% endphotos %}
 
 <b>Opening Hours</b>: 7:00 a.m. - 8:00 p.m.
 
@@ -1746,33 +1139,16 @@ Address: Bakurocho, Kamigyo Ward, Kyoto, 602-8386 Japan;<br>
 Phone: +81 75-461-0005;<br>
 Website: <a href="https://kitanotenmangu.or.jp/" class="custom-link-3">Official Kitano Tenmangu Shrine Website</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.022061143062!2d135.73024642957301!3d35.031177995079325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600107ed7bf0e06d%3A0x5b26fec16c2eee1a!2sKitano%20Tenmangu%20Shrine!5e0!3m2!1sen!2s!4v1754842182882!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Kitano Tenmangu Shrine.</figcaption>
-</div>
+{% include place-map.html id="kitano-tenmangu-shrine" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/jXHedqrnDZP3rLK36" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Kitano Tenmangu Shrine</div>
-      <div class="map-card-address">Bakurocho, Kamigyo Ward, Kyoto, 602-8386 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">Kinkaku-ji (Rokuon-ji)</span>
+#### Kinkaku-ji (Rokuon-ji)
 
 Kinkaku-ji (also known as Rokuon-ji) is located in Kita Ward, Kyoto. It was originally the villa of Ashikaga Yoshimitsu, later converted into a Zen temple. The most prominent building of Kinkaku-ji is the Shariden, whose exterior was redecorated in the 1980s with gold paint and gold leaf, using about 1.6 tons of pure gold, currently valued at approximately $170 million. Such a highly valuable object appearing before your eyes is hard not to marvel at!
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4315.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4315.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Shariden of Kinkaku-ji.</figcaption>
-</div>
+{% photos %}
+- IMG_4315.webp
+caption: Shariden of Kinkaku-ji.
+{% endphotos %}
 
 <b>Opening Hours</b>: 9:00 a.m. - 5:00 p.m.
 
@@ -1784,23 +1160,7 @@ Address: 1 Kinkakujicho, Kita Ward, Kyoto, 603-8361 Japan;<br>
 Phone: +81 75-461-0013;<br>
 Website: <a href="https://www.shokoku-ji.jp/kinkakuji/" class="custom-link-3">Official Kinkaku-ji Website</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3266.694399992132!2d135.72666281268883!3d35.039374364849955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001a820c0eb46bd%3A0xee4272b1c22645f!2sKinkaku-ji!5e0!3m2!1sen!2s!4v1754845869173!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Kinkaku-ji.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/819gp3mqFrvK6TNs6" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Rokuon-ji (Kinkaku-ji)</div>
-      <div class="map-card-address">1 Kinkakujicho, Kita Ward, Kyoto, 603-8361 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="rokuon-ji-kinkaku-ji" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -1811,30 +1171,23 @@ Website: <a href="https://www.shokoku-ji.jp/kinkakuji/" class="custom-link-3">Of
   </p>
 </blockquote>
 
-#### <span style="color: orange">Ginkaku-ji (Jisho-ji)</span>
+#### Ginkaku-ji (Jisho-ji)
 
 Ginkaku-ji (officially named Jisho-ji) is located in Sakyo Ward, Kyoto. It was founded by Ashikaga Yoshimasa, the shogun of the Muromachi shogunate, and its mountain name is Higashiyama. The temple is named after the "Silver Pavilion" (Ginkaku) within its grounds, which contrasts with the "Golden Pavilion" (Kinkaku-ji or Rokuon-ji). Compared to the splendor of Kinkaku-ji, Ginkaku-ji is renowned for its simple and elegant architecture and gardens.
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4244.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4244.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4239.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4239.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>Left</b>: Ginkaku-ji. <b>Right</b>: Full view of Ginkaku-ji taken from the rear mountain of Ginkaku-ji.</figcaption>
+{% photos %}
+- IMG_4244.webp | Ginkaku-ji.
+- IMG_4239.webp | Full view of Ginkaku-ji taken from the rear mountain of Ginkaku-ji.
+{% endphotos %}
 
 <b>Opening Hours</b>: 8:30 a.m. - 5:00 p.m. <span class="warning_span" style="">(The interior of the Kannon Hall is not open to the public.)</span>
 
 <b>Admission</b>: ¥500 (Elementary and middle school students and visitors with mobility impairments can present relevant documents or apply in advance by mail for a discount.)
 
 <b>Map Location</b>:
-<div style="text-align: center; margin-bottom: 1.3em;">
-  <a href="/assets/images/Travel/Japan Tour Plan/2025-06-23 150637.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/2025-06-23 150637.webp" alt="" style="max-width: 90%; height: auto;"></a>
-</div>
+{% photos type="diagram" alt="Ginkaku-ji site map" %}
+- 2025-06-23 150637.webp
+{% endphotos %}
 
 <b>Estimated Visit Duration</b>: 1 hour.
 
@@ -1842,27 +1195,11 @@ Address: Kyoto, Sakyo Ward, 606-8402 Japan;<br>
 Phone: +81 75-771-5725;<br>
 Website: <a href="https://www.shokoku-ji.jp/ginkakuji/" class="custom-link-3">Official Ginkaku-ji Website</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.188033518328!2d135.79332952957245!3d35.02702559530773!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600109050b426fe1%3A0x258aca1ce888abc9!2sHigashiyama%20Jisho-ji!5e0!3m2!1sen!2s!4v1754845204919!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Ginkaku-ji.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/thxqfDr1KJyEvKv49" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Jisho-ji (Ginkaku-ji)</div>
-      <div class="map-card-address">Kyoto, Sakyo Ward, 606-8402 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="jisho-ji-ginkaku-ji" %}
 
 ### Northeast Area
 
-#### <span style="color: orange">Sanzen-in (not visited)</span>
+#### Sanzen-in (not visited)
 
 Sanzen-in is located in Sakyo Ward, Kyoto. It was founded in the 8th century and is dedicated to Yakushi Nyorai. Its mountain name is Uozan, and it features beautiful and elegant gardens.
 
@@ -1879,25 +1216,9 @@ Address: 540 Ohararaikoincho, Sakyo Ward, Kyoto, 601-1242 Japan;<br>
 Phone: +81 75-744-2531;<br>
 Website: <a href="http://www.sanzenin.or.jp/" class="custom-link-3">Official Sanzen-in Website</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.4785192309564!2d135.83182551269053!3d35.119730360498494!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001a0d6590baa13%3A0x532a08b9f00f2f34!2sSanzen-in%20Temple!5e0!3m2!1sen!2s!4v1754931944382!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Sanzen-in.</figcaption>
-</div>
+{% include place-map.html id="sanzen-in" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/cfpdUtn6czHemEQn9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Sanzen-in</div>
-      <div class="map-card-address">540 Ohararaikoincho, Sakyo Ward, Kyoto, 601-1242 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">Jakkoin (not visited)</span>
+#### Jakkoin (not visited)
 
 Jakkoin is a temple located in Sakyo Ward, Kyoto, dedicated to Jizo Bosatsu. Its mountain name is Seikozan. It also features beautiful and elegant gardens and is conveniently located opposite Sanzen-in, making it easy to visit both.
 
@@ -1915,44 +1236,19 @@ Address: 676 Oharakusaocho, Sakyo Ward, Kyoto, 601-1248 Japan;<br>
 Phone: +81 75-744-3341;<br>
 Website: <a href="https://www.jakkoin.jp/" class="custom-link-3">Official Jakkoin Website</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.303288465459!2d135.81616872958853!3d35.124104289964855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001a6d1d12f79d5%3A0xe7ccd5037dd114a2!2sJakk%C5%8D-in%20Temple!5e0!3m2!1sen!2s!4v1754932792585!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Jakkoin.</figcaption>
-</div>
+{% include place-map.html id="jakkoin" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/TnEP3VbNctRuZkYg9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Jakkoin</div>
-      <div class="map-card-address">676 Oharakusaocho, Sakyo Ward, Kyoto, 601-1248 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">Kifune Shrine</span>
+#### Kifune Shrine
 
 Located in the northern part of Sakyo Ward, Kyoto, Kifune Shrine is surrounded by mountains, creating a serene environment. Walking along the mountain paths, you will occasionally see brightly colored lanterns, adding a touch of magic to the scenery. The Okumiya (main hall of Kifune Shrine) at the highest point is hidden among several towering trees. Standing in front of the shrine, one might feel spiritually awakened. The shrine also offers a unique experience called <span class="info_span" style="">Mizu-uranai</span> (water fortune-telling).
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4383.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4383.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4388.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4388.webp" alt="Image 2">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4398.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4398.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4395.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4395.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">Scenery of Kifune Shrine. <b>Top Left</b>: Mountain path in front of Kifune Shrine; <b>Top Right</b>: One of the buildings of Kifune Shrine; <b>Bottom Left</b>: Main gate of Okumiya (main hall of Kifune Shrine); <b>Bottom Right</b>: Okumiya.</figcaption>
+{% photos %}
+- IMG_4383.webp | Mountain path in front of Kifune Shrine.
+- IMG_4388.webp | One of the buildings of Kifune Shrine.
+- IMG_4398.webp | Main gate of Okumiya (main hall of Kifune Shrine).
+- IMG_4395.webp | Okumiya.
+caption: Scenery of Kifune Shrine.
+{% endphotos %}
 
 <b>Opening Hours</b>: 6:00 a.m. - 8:00 p.m.
 
@@ -1964,28 +1260,12 @@ Address: 180 Kuramakibunecho, Sakyo Ward, Kyoto, 601-1112 Japan;<br>
 Phone: +81 75-741-2016;<br>
 Website: <a href="https://kifunejinja.jp/" class="custom-link-3">Kifune Shrine Official Website</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.3837776744354!2d135.76032981269046!3d35.12209526037053!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001a608f30a9109%3A0x1d021ae4b564548b!2sKifune%20Shrine!5e0!3m2!1sen!2s!4v1755019916880!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Kifune Shrine.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/jHT3vJD548Kb87h78" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Kifune Shrine</div>
-      <div class="map-card-address">180 Kuramakibunecho, Sakyo Ward, Kyoto, 601-1112 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="kifune-shrine" %}
 
 
 ### Western Area
 
-#### <span style="color: orange">Arashiyama</span>
+#### Arashiyama
 
 Arashiyama is an area located in the northwest of Kyoto City, featuring low hills and dense bamboo groves. The Arashiyama area is a great spot for viewing cherry blossoms and autumn leaves. The entire Arashiyama area includes multiple attractions.
 
@@ -2000,11 +1280,10 @@ Arashiyama is an area located in the northwest of Kyoto City, featuring low hill
 <div id="arashiyama_scenery_1" class="collapse-panel" hidden>
 <p>Arashiyama Bamboo Grove is located next to Tenryu-ji Temple, about a 15-minute walk from the subway station. The bamboo grove is one of the must-visit spots in Arashiyama, offering a serene and picturesque pathway, especially when it is less crowded.</p>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4282.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4282.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1em;">Arashiyama Bamboo Grove.</figcaption>
-</div>
+{% photos %}
+- IMG_4282.webp
+caption: Arashiyama Bamboo Grove.
+{% endphotos %}
 
 <p><b>Opening Hours</b>: Open all day.</p>
 
@@ -2015,29 +1294,14 @@ Arashiyama is an area located in the northwest of Kyoto City, featuring low hill
 <p>Address: Sagaogurayama Tabuchiyamacho, Ukyo Ward, Kyoto, 616-8394 Japan;<br>
 Website: <a href="https://ja.kyoto.travel/tourism/single01.php?category_id=8&tourism_id=2683" class="custom-link-3">Arashiyama Bamboo Grove Introduction</a>.</p>
 
-<p><b>Map Location</b>:</p>
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.5957580801587!2d135.6687210126882!3d35.01682306606968!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001abebbf5c8bad%3A0xfb9ffc7bbdd67cdd!2sArashiyama%20Bamboo%20Forest!5e0!3m2!1sen!2s!4v1755101147879!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Arashiyama Bamboo Grove.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/VkErgiFfPBG3ydV37" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Arashiyama Bamboo Grove</div>
-      <div class="map-card-address">Sagaogurayama Tabuchiyamacho, Ukyo Ward, Kyoto, 616-8394 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="arashiyama-bamboo-grove" %}
 
 </div>
 
 <div style="text-align: center; margin-bottom: 1em;">
   <button class="collapse-toggle" style=""
         aria-expanded="false"
+        id="tenryu-ji"
         aria-controls="arashiyama_scenery_2">
   <span style="font-family: 'ChineseFont';"><b>Tenryu-ji Temple</b></span>
 </button>
@@ -2046,11 +1310,10 @@ Website: <a href="https://ja.kyoto.travel/tourism/single01.php?category_id=8&tou
 <div id="arashiyama_scenery_2" class="collapse-panel" hidden>
 <p>Tenryu-ji Temple is located about a 10-minute walk northwest of Arashiyama Station. Founded in 1339, it is ranked as the top of Kyoto's five great Zen temples. The temple complex includes various halls, the Dharma Hall with the famous cloud dragon painting, and other sightseeing spots. Tenryu-ji was once a large complex consisting of multiple buildings. However, some buildings have been destroyed over history, and the existing structures represent only a small portion of the original temple. Visitors can enter the main hall to experience traditional Japanese tatami rooms up close.</p>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4275.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4275.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1em;">Exterior view of Tenryu-ji Temple.</figcaption>
-</div>
+{% photos %}
+- IMG_4275.webp
+caption: Exterior view of Tenryu-ji Temple.
+{% endphotos %}
 
 <p><b>Opening Hours</b>:8:30 a.m.-5:00 p.m.</p>
 
@@ -2069,29 +1332,14 @@ Children below elementary school age Free.</p>
 Phone: +81 75-881-1235<br>
 Website: <a href="https://www.tenryuji.com/" class="custom-link-3">Official Tenryu-ji Website</a>.</p>
 
-<p><b>Map Location</b>:</p>
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.634948414915!2d135.67118511268836!3d35.01584226612272!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001aa01b80f9e93%3A0xcd9c3edaff3348c0!2sTenryu-ji!5e0!3m2!1sen!2s!4v1755102768702!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Tenryu-ji.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/AGnKAzvqCLf8yQpW8" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Tenryu-ji</div>
-      <div class="map-card-address">68 Saga Tenryuji Susukinobabacho, Ukyo Ward, Kyoto, 616-8385 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="tenryu-ji" %}
 
 </div>
 
 <div style="text-align: center; margin-bottom: 1em;">
   <button class="collapse-toggle" style=""
         aria-expanded="false"
+        id="togetsukyo-bridge"
         aria-controls="arashiyama_scenery_3">
   <span style="font-family: 'ChineseFont';"><b>Togetsukyo Bridge</b></span>
 </button>
@@ -2101,19 +1349,17 @@ Website: <a href="https://www.tenryuji.com/" class="custom-link-3">Official Tenr
 
 <p>Togetsukyo Bridge is located about a 5-minute walk southeast of Tenryu-ji Temple. It was originally built in 836 and has undergone multiple repairs and reconstructions. The current Togetsukyo Bridge was built in 1934. The bridge is only 155 meters long and spans the Katsura River next to Arashiyama. Togetsukyo Bridge is one of the iconic landmarks of the Arashiyama area and is also an excellent spot for cherry blossom and autumn leaf viewing in spring and fall.</p>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4308.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4308.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1em;">Togetsukyo Bridge in the Arashiyama area, with the Katsura River flowing underneath.</figcaption>
-</div>
+{% photos %}
+- IMG_4308.webp
+caption: Togetsukyo Bridge in the Arashiyama area, with the Katsura River flowing underneath.
+{% endphotos %}
 
 <p>You can take a rickshaw ride to explore Togetsukyo Bridge, or rent a boat to enjoy the Katsura River beneath the bridge. Nearby Togetsukyo Bridge, there is also a memorial monument dedicated to Zhou Enlai, which is worth a visit.</p>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4307.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4307.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1em;">Memorial monument dedicated to Zhou Enlai near Togetsukyo Bridge.</figcaption>
-</div>
+{% photos %}
+- IMG_4307.webp
+caption: Memorial monument dedicated to Zhou Enlai near Togetsukyo Bridge.
+{% endphotos %}
 
 <p><b>Opening Hours</b>: Open all day.</p>
 
@@ -2124,23 +1370,7 @@ Website: <a href="https://www.tenryuji.com/" class="custom-link-3">Official Tenr
 <p>Address: 1-5 Sagatenryuji Susukinobabacho, Ukyo Ward, Kyoto, 616-8384 Japan;<br>
 Website: <a href="https://ja.kyoto.travel/tourism/single01.php?category_id=8&tourism_id=2682" class="custom-link-3">Togetsukyo Bridge Introduction</a>.</p>
 
-<p><b>Map Location</b>:</p>
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4279.305903172885!2d135.67607014690032!3d35.011944800836176!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001075300916977%3A0xec14f8e82496283d!2sTogetsuky%C5%8D%20Bridge!5e0!3m2!1sen!2s!4v1755274226109!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Togetsukyo Bridge.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/TYXSB9fGm3sEJmJb9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Togetsukyo Bridge</div>
-      <div class="map-card-address">1-5 Sagatenryuji Susukinobabacho, Ukyo Ward, Kyoto, 616-8384 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="togetsukyo-bridge" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -2155,20 +1385,14 @@ Website: <a href="https://ja.kyoto.travel/tourism/single01.php?category_id=8&tou
 
 ### Southern Area
 
-#### <span style="color: orange">Fushimi Inari Taisha</span>
+#### Fushimi Inari Taisha
 
 Fushimi Inari Taisha is a Shinto shrine located in Fushimi-ku, Kyoto. It serves as the head shrine for all Inari shrines and is dedicated to the deity Inari Okami. It is a popular place to seek amulets (omamori) for success in business and luck in love. <span class="info_span" style="">It is home to the famous Senbon Torii (Thousand Torii Gates)</span>. According to legend, Inari Okami was enshrined on Mount Inari in 711 AD during the Nara period, giving the shrine a history spanning over 1,300 years.
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4525.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4525.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4529.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4529.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>Left</b>: The main gate of Fushimi Inari Taisha; <b>Right</b>: A view of the Senbon Torii.</figcaption>
+{% photos %}
+- IMG_4525.webp | The main gate of Fushimi Inari Taisha.
+- IMG_4529.webp | A view of the Senbon Torii.
+{% endphotos %}
 
 Fushimi Inari Taisha is home to countless torii gates that line the path from the base to the summit of Mount Inari. If you want to capture a photo of the Senbon Torii without any people, consider hiking up the mountain.
 
@@ -2182,51 +1406,23 @@ Address: 68 Fukakusa Yabunouchicho, Fushimi Ward, Kyoto, 612-0882 Japan;<br>
 Phone: +81 75-641-7331;<br>
 Website:<a href="https://inari.jp/" class="custom-link-3">Fushimi Inari Taisha Official Website</a>, <a href="https://inari.jp/zh-cn/map/" class="custom-link-3">Fushimi Inari Taisha Map</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3269.557637413282!2d135.77661267615903!3d34.967694472825954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60010f153d2e6d21%3A0x7b1aca1c753ae2e9!2sFushimi%20Inari%20Taisha!5e0!3m2!1sen!2s!4v1755275936655!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Fushimi Inari Taisha on the map.</figcaption>
-</div>
+{% include place-map.html id="fushimi-inari-taisha" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/bAyVwdohUs9txKTj9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Fushimi Inari Taisha</div>
-      <div class="map-card-address">68 Fukakusa Yabunouchicho, Fushimi Ward, Kyoto, 612-0882 Japan</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: orange">To-ji Temple</span>
+#### To-ji Temple
 
 To-ji Temple is located in Minami-ku, Kyoto, also known as Kyo-o Gokoku-ji, dedicated to Yakushi Nyorai, with the mountain name Hachiman-yama. To-ji was built in 794 during the Heian period, after Emperor Kanmu moved the capital to Heian-kyo.
 
 The main buildings within To-ji include the Kondo (National Treasure), Kodo (Important Cultural Property), and the Five-story Pagoda (National Treasure), the latter being the most famous. It is the tallest wooden pagoda in Japan and is considered a symbol of Kyoto.
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4269.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4269.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4268.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4268.webp" alt="Image 2">
-  </a>
-</div>
+{% photos %}
+- IMG_4269.webp | Kondo of To-ji.
+- IMG_4268.webp | Kodo of To-ji.
+{% endphotos %}
 
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>Left</b>: Kondo of To-ji; <b>Right</b>: Kodo of To-ji.</figcaption>
-
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4265.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4265.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4270.webp" class="gallery-item" style="max-width:47.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4270.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>Left</b>: Five-story Pagoda of To-ji; <b>Right</b>: A photo of the eaves of the Five-story Pagoda and Kondo.</figcaption>
+{% photos %}
+- IMG_4265.webp | Five-story Pagoda of To-ji.
+- IMG_4270.webp | A photo of the eaves of the Five-story Pagoda and Kondo.
+{% endphotos %}
 
 Although To-ji has played a very important role in history, it seems less popular in tourism compared to some other more famous attractions in Kyoto. But this is exactly the reason to recommend visiting To-ji!
 
@@ -2240,23 +1436,7 @@ Address: 1 Kujocho, Minami Ward, Kyoto, 601-8473 Japan;<br>
 Phone: +81 75-691-3325;<br>
 Website: <a href="https://toji.or.jp/" class="custom-link-3">To-ji Official Website</a>, <a href="https://toji.or.jp/guide/" class="custom-link-3">To-ji Temple Map</a>, <a href="https://toji.or.jp/admission/" class="custom-link-3">To-ji Event Schedule</a> (The Five-story Pagoda of To-ji is generally not open for visits, but there are special worship events on certain dates each year).
 
-<b>Map Location</b>:<br>
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1158.8149267792567!2d135.7469944301372!3d34.98039683566092!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001060485fbaa4d%3A0xd3ee2dd9b0177910!2sTo-ji%20Temple!5e0!3m2!1sen!2s!4v1755361504075!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">To-ji Temple on the map.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/qDU8P9yUoC1Nv4TH9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">To-ji Temple</div>
-      <div class="map-card-address">1 Kujocho, Minami Ward, Kyoto, 601-8473 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="to-ji-temple" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -2267,7 +1447,7 @@ Website: <a href="https://toji.or.jp/" class="custom-link-3">To-ji Official Webs
   </p>
 </blockquote>
 
-#### <span style="color: orange">Kyoto Railway Museum (not visited)</span>
+#### Kyoto Railway Museum (not visited)
 
 The Kyoto Railway Museum is located in Shimogyo Ward, Kyoto, and is the largest railway museum in Japan. The museum boasts a rich collection of railway-related exhibits, from various Japanese railway tracks, locomotives, and carriages to the uniforms of train staff. It is a must-visit destination for train enthusiasts! The museum also features a Thomas the Tank Engine steam train and a simulator cockpit for interactive experiences.
 
@@ -2286,23 +1466,7 @@ For group visits, please refer to the <a href="https://www.kyotorailwaymuseum.jp
 Address: Kankijicho, Shimogyo Ward, Kyoto, 600-8835 Japan;<br>
 Website: <a href="https://www.kyotorailwaymuseum.jp/" class="custom-link-3">Kyoto Railway Museum Official Website</a>.
 
-<b>Map Location</b>:<br>
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3268.783049882159!2d135.73969827615966!3d34.987098572819335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001061746adc243%3A0x899ffa889ace79ed!2sKyoto%20Railway%20Museum!5e0!3m2!1sen!2s!4v1755362376393!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Kyoto Railway Museum on the map.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/weyWPeCaQpngV4PH9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Kyoto Railway Museum</div>
-      <div class="map-card-address">Kankijicho, Shimogyo Ward, Kyoto, 600-8835 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="kyoto-railway-museum" %}
 
 ## Nara
 
@@ -2318,26 +1482,20 @@ Website: <a href="https://www.kyotorailwaymuseum.jp/" class="custom-link-3">Kyot
   <b>Nestled in the south-central region of Japan's Honshu island, Nara lacks the neon-lit bustle common to Tokyo and Osaka, yet it possesses an ancient, weathered charm that is uniquely its own. The Nara period, which began in the 8th century when Empress Genmei moved the capital here, marks an era of Japan's history characterized by its most amicable and frequent exchanges with China. In Nara, one can not only witness the surviving relics and craftsmanship of that Japanese golden age but also catch a fleeting, profound glimpse of the splendor of China's Tang Dynasty in its prime.</b>
 </div>
 
-### <span style="color: orange">Toshodai-ji Temple</span>
+### Toshodai-ji Temple
 
 Toshodai-ji Temple is located in Gojocho, Nara City. It was personally planned and built by the Chinese Tang Dynasty monk Jianzhen during his eastward journey to Japan in 759. The temple as a whole adopts the architectural style of the flourishing Tang Dynasty.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4444.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4444.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">The main hall of Toshodai-ji Temple.</figcaption>
-</div>
+{% photos %}
+- IMG_4444.webp
+caption: The main hall of Toshodai-ji Temple.
+{% endphotos %}
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4448.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4448.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4450.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4450.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;">The courtyard inside Toshodai-ji Temple is a great place for cultivating oneself.</figcaption>
+{% photos %}
+- IMG_4448.webp
+- IMG_4450.webp
+caption: The courtyard inside Toshodai-ji Temple is a great place for cultivating oneself.
+{% endphotos %}
 
 <b>Opening Hours</b>:8:30 a.m.-4:30 p.m.
 
@@ -2353,33 +1511,16 @@ Address: 13-46 Gojocho, Nara, 630-8032 Japan；<br>
 Phone: +81 74-233-7900；<br>
 Website: <a href="https://www.toshodaiji.jp/" class="custom-link-3">Official Toshodai-ji Temple Website</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.1738714514668!2d135.7822584761474!3d34.67556097292855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60013b040778f7e9%3A0x57c638784fa5da2e!2sToshodai-ji!5e0!3m2!1sen!2s!4v1755448948963!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Toshodai-ji Temple.</figcaption>
-</div>
+{% include place-map.html id="toshodai-ji-temple" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/EH4uXetDLK693hVs5" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Toshodai-ji Temple</div>
-      <div class="map-card-address">13-46 Gojocho, Nara, 630-8032 Japan</div>
-    </div>
-  </a>
-</div>
-
-### <span style="color: orange">Todai-ji Temple</span>
+### Todai-ji Temple
 
 Todai-ji Temple is located in Zoshicho, Nara City, and was built in 728 by Emperor Shomu of Japan. The front width of Todai-ji Temple is 57 meters, and the depth is 50 meters, making it the <b>largest wooden building</b> in the world. The Buddha statues inside Todai-ji Temple are also very large, evoking awe and reverence.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4462.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4462.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">The front of Todai-ji Temple, showcasing its massive architecture.</figcaption>
-</div>
+{% photos %}
+- IMG_4462.webp
+caption: The front of Todai-ji Temple, showcasing its massive architecture.
+{% endphotos %}
 
 <b>Opening Hours</b>:<br>
 7:30 a.m.-5:30 p.m. (April to October);<br>
@@ -2396,23 +1537,7 @@ Address: 406-1 Zoshicho, Nara, 630-8587 Japan;<br>
 Phone: +81 74-222-5511;<br>
 Website: <a href="https://www.todaiji.or.jp/" class="custom-link-3">Official Todai-ji Temple Website</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.6419504817063!2d135.8372408761481!3d34.68898507292373!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600139907a0876dd%3A0xf890ac3f9dd53c8f!2zVMWNZGFpLWpp!5e0!3m2!1sen!2s!4v1755449668780!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Todai-ji Temple.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/tiSteCXDhEULQ9fK7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Todai-ji Temple</div>
-      <div class="map-card-address">406-1 Zoshicho, Nara, 630-8587 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="todai-ji-temple" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -2423,15 +1548,14 @@ Website: <a href="https://www.todaiji.or.jp/" class="custom-link-3">Official Tod
   </p>
 </blockquote>
 
-### <span style="color: orange">Nara Park</span>
+### Nara Park
 
 Nara Park is located at the foot of Mount Wakakusa in Nara City. Besides the typical scenic views of a park, Nara Park's biggest feature is the free-roaming deer that visitors can interact with. If interested, you can also buy deer crackers for 200 yen per pack from nearby shops to feed the deer. Additionally, Nara Park is situated near the center of Nara City, making it convenient to visit several important attractions such as Todai-ji Temple, Kasuga Taisha Shrine, and Mount Wakakusa.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4467.webp">
-  <img src="/assets/images/Travel/Japan Tour Plan/IMG_4467.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">The lovely deer of Nara Park.</figcaption>
-</div>
+{% photos %}
+- IMG_4467.webp
+caption: The lovely deer of Nara Park.
+{% endphotos %}
 
 
 <b>Opening Hours</b>: Open all day.
@@ -2443,25 +1567,10 @@ Nara Park is located at the foot of Mount Wakakusa in Nara City. Besides the typ
 Phone: +81 742-222-0375;<br>
 Website: <a href="https://www3.pref.nara.jp/park/" class="custom-link-3">Official Nara Park Website</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.7978389278496!2d135.84043171268104!3d34.6850513839373!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60013996bd8c6061%3A0xf96cacf357447456!2sNara%20Park!5e0!3m2!1sen!2s!4v1755541239260!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Nara Park.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/L4TQhUuaYdLAasx7A" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Nara Park</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="nara-park" %}
 
 
-### <span style="color: orange">Mount Wakakusa (not visited)</span>
+### Mount Wakakusa (not visited)
 
 Mount Wakakusa is a small mountain located to the east of Nara Park in Nara City, featuring a large grassy area that offers panoramic views of the city. If you're interested in taking portrait photos with a grassy background, Mount Wakakusa is a great choice. The mountain also hosts a special annual grass-burning ceremony, which is worth visiting if you happen to be there at the right time.
 
@@ -2473,25 +1582,9 @@ Mount Wakakusa is a small mountain located to the east of Nara Park in Nara City
 
 Address: Zoshicho, Nara, 630-8211 Japan;<br>
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13122.222021870468!2d135.84411332376445!3d34.691166258202244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600139bbcae1062f%3A0x3ffe7797efcbb75e!2sMount%20Wakakusa!5e0!3m2!1sen!2s!4v1755541750215!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Mount Wakakusa.</figcaption>
-</div>
+{% include place-map.html id="mount-wakakusa" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/vCL5i12DjRFgAnj3A" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Mount Wakakusa</div>
-      <div class="map-card-address">Zoshicho, Nara, 630-8211 Japan</div>
-    </div>
-  </a>
-</div>
-
-### <span style="color: orange">Kasuga Taisha Shrine (not visited)</span>
+### Kasuga Taisha Shrine (not visited)
 
 Kasuga Taisha Shrine is located within Nara Park and was established in 710 AD as the head shrine of the Kasuga faith. Unlike most other shrines that typically enshrine up to two deities, Kasuga Taisha enshrines four deities. The shrine is known for its vibrant colors, with many buildings painted in vermilion, creating a striking contrast with the surrounding greenery, making it an excellent spot for photography.
 
@@ -2523,23 +1616,7 @@ Address: 160 Kasuganocho, Nara, 630-8212 Japan;<br>
 Phone: +81 74-222-7788;<br>
 Website: <a href="https://www.kasugataisha.or.jp/" class="custom-link-3">Kasuga Taisha Official Website</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.9365910710712!2d135.845891612681!3d34.68154978412466!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600139c06bb06ad5%3A0x4c97e78382e39596!2sKasugataisha%20Shrine!5e0!3m2!1sen!2s!4v1755618950369!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Map location of Kasuga Taisha Shrine.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/cptjV5qpPBz9XP9V7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Kasuga Taisha Shrine</div>
-      <div class="map-card-address">160 Kasuganocho, Nara, 630-8212 Japan</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="kasuga-taisha-shrine" %}
 
 ## Osaka
 
@@ -2555,9 +1632,9 @@ Website: <a href="https://www.kasugataisha.or.jp/" class="custom-link-3">Kasuga 
   <b>Osaka, alongside Tokyo, stands as one of the definitive representatives of Japanese urban life. Since the Nara period, it has remained one of the most vital hubs in the Kansai region. While in Osaka, you might find yourself savoring Okonomiyaki, immersing your senses in the flavors of "The Nation’s Kitchen"; perhaps you wish to lose yourself in Shinsaibashi, drifting briefly atop a sea of neon desires; or maybe you yearn to stand atop the Main Tower of Osaka Castle, gazing out over this strategic Kansai stronghold just as its rulers once did.</b>
 </div>
 
-<span class="info_span" style="">Due to last-minute flight changes, the Osaka area tour has been largely cut, with only half a day expected for visiting Osaka Castle.</span> 
+<div class="info_span">Due to last-minute flight changes, the Osaka area tour has been largely cut, with only half a day expected for visiting Osaka Castle.</div>
 
-### <span style="color: orange">Osaka Castle</span>
+### Osaka Castle
 
 Located in Chuo-ku, Osaka Castle stands as one of Japan’s most iconic landmarks. Originally constructed during the Momoyama period as the residence of Toyotomi Hideyoshi, it later became a pivotal stronghold for the Tokugawa Shogunate following the Toyotomi clan's defeat.
 
@@ -2565,16 +1642,10 @@ The castle’s history is a tumultuous one. The original structure was razed in 
 
 While the modern Osaka Castle is not a "historical relic" in the strictest sense, its design and appearance meticulously reference the original blueprints from both the Toyotomi and Tokugawa eras. Today, the Main Tower functions as a comprehensive history museum, housing a wealth of artifacts and archives. From its top floor, visitors can enjoy a breathtaking panoramic view of the Osaka cityscape.
 
-<div id="lightgallery">
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4642.webp" class="gallery-item" style="max-width:34.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4642.webp" alt="Image 1">
-  </a>
-  <a href="/assets/images/Travel/Japan Tour Plan/IMG_4624.webp" class="gallery-item" style="max-width:60.5%;">
-    <img src="/assets/images/Travel/Japan Tour Plan/IMG_4624.webp" alt="Image 2">
-  </a>
-</div>
-
-<figcaption style="text-align: center; margin-top: 0em; margin-bottom: 1.3em;"><b>Left</b>: The current appearance of Osaka Castle; <b>Right</b>: A model inside the Main Tower of Osaka Castle depicting the historical battles that took place.</figcaption>
+{% photos %}
+- IMG_4642.webp | The current appearance of Osaka Castle.
+- IMG_4624.webp | A model inside the Main Tower of Osaka Castle depicting the historical battles that took place.
+{% endphotos %}
 
 <b>Opening Hours</b>:9:00 a.m.-6:00 p.m. (Last admission at 5:30 p.m.)
 
@@ -2604,27 +1675,11 @@ Address: 1-1 Osakajo, Chuo Ward, Osaka, 540-0002 Japan;<br>
 Phone: +81 66-941-3044;<br>
 Website: <a href="https://www.osakacastle.net/" class="custom-link-3">Official Osaka Castle Website</a>.
 
-<b>Map Location</b>:
-<div class="map-desktop" style="text-align: center;">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.710256622803!2d135.52327431268094!3d34.68726148381854!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e0cd5c283afd%3A0xf01d07d5ca11e41!2sOsaka%20Castle!5e0!3m2!1sen!2s!4v1755794405271!5m2!1sen!2s" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Osaka Castle on the map.</figcaption>
-</div>
+{% include place-map.html id="osaka-castle" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/dGeNrpy4qAMTMVW98" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Japan Tour Plan/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Osaka Castle</div>
-      <div class="map-card-address">1-1 Osakajo, Chuo Ward, Osaka, 540-0002 Japan</div>
-    </div>
-  </a>
-</div>
+# Appendix I: Transportation
 
-# <span style="color: #8E403A;">Appendix I: Transportation</span>
-
-Primarily traveling by rail (except for Kyoto, which has less frequent rail service). For a comprehensive overview of Japanese railway ticket rules, please refer to the <a href="/tags/travel/Japan-Tour-Plan_EN/#overview-of-japanese-railway-tickets" class="custom-link-3">Appendix</a>. Below are guidelines for some commonly used intercity trains.
+Primarily traveling by rail (except for Kyoto, which has less frequent rail service). For a comprehensive overview of Japanese railway ticket rules, please refer to the <a href="#overview-of-japanese-railway-tickets" class="custom-link-3">Appendix</a>. Below are guidelines for some commonly used intercity trains.
 
 ## Tokyo - Mount Fuji
 
@@ -2643,7 +1698,7 @@ Since Mount Fuji is a popular destination, transfers generally do not take much 
 
 There are many companies providing services. The cheapest and (nominally) faster options are available, but be cautious of delays and congestion during peak hours.
 
-## <span style="color: #7F82BB;">Mount Fuji - Kyoto</span>
+## Mount Fuji - Kyoto
 
 First take the <a href="https://sekitori.jp/" class="custom-link-3">Sekitori</a> bus from Kawaguchiko to Mishima Station, then transfer to the Shinkansen to Kyoto. It takes about 4 hours.
 
@@ -2666,7 +1721,7 @@ Main reference: <a href="https://www.xiaohongshu.com/explore/6639958a000000001e0
 <b>Booking</b>: Book one month in advance through <a href="https://smart-ex.jp/top.php" class="custom-link-3">JR</a>, or buy on-site at Mishima Station, reportedly with ample availability.
 
 
-## <span style="color: #7F82BB;">Kyoto - Osaka - Nara - Uji - Lake Biwa</span>
+## Kyoto - Osaka - Nara - Uji - Lake Biwa
 
 In this area, transportation generally does not require special reservations. Some special routes include:
 
@@ -2736,7 +1791,7 @@ In this area, transportation generally does not require special reservations. So
 - Kyoto - Shiga: JR, about 30 minutes, costing ¥400.
 - Kyoto - Hikone: JR, about 1 hour, costing ¥1000.
 
-## <span style="color: #7F82BB;">Overview of Japanese Railway Tickets</span>
+## Overview of Japanese Railway Tickets
 
 Unlike most countries, Japan’s railway system is managed by multiple independent operators. These primarily include the Japan Railways (JR Group)—which is further divided by region into entities like JR East and JR West—along with various municipal subways and private railways (Shitetsu). While different operators often share the same station for transfers, you may find yourself needing to exit through the gates of Company A before entering those of Company B within the same building.
 
@@ -2814,7 +1869,7 @@ For the same reason, if you took a Limited Express train prior to the Shinkansen
 
 ### Examples
 
-Taking the transportation options in the Kansai region mentioned in the <a href="/tags/travel/Japan-Tour-Plan_EN/#kyoto---osaka---nara---uji---lake-biwa" class="custom-link-3">Transport Options</a> section as examples:
+Taking the transportation options in the Kansai region mentioned in the <a href="#kyoto---osaka---nara---uji---lake-biwa" class="custom-link-3">Transport Options</a> section as examples:
 
 - JR Shinkansen: You must purchase a Base Fare ticket + a Shinkansen Limited Express ticket at a Shinkansen station. If you used an IC card for the preceding or following segments, be sure to follow the "tap-and-insert" procedure described above.
 
@@ -2830,22 +1885,22 @@ Taking the transportation options in the Kansai region mentioned in the <a href=
 
 - JR Nara Line and other standard JR trains: Only a Base Fare or IC card is required.
 
-# <span style="color: #8E403A;">Appendix II: Reservation and Travel Itinerary (Realized)</span>
+# Appendix II: Reservation and Travel Itinerary (Realized)
 
 ## Reservation Checklist
 
-- ✅ <b>Reserved</b>: June 20, 2:45 p.m. Confirmation No. 231. Bring passport and application form. Reservations for the <a href="/tags/travel/Japan-Tour-Plan_EN/#national-diet-building" class="custom-link-3">House of Representatives Tour</a> open on April 18 (exactly two months in advance).
+- ✅ <b>Reserved</b>: June 20, 2:45 p.m. Confirmation No. 231. Bring passport and application form. Reservations for the <a href="#national-diet-building" class="custom-link-3">House of Representatives Tour</a> open on April 18 (exactly two months in advance).
 
-- ✅ <b>Reserved</b>: June 26, 11:35 a.m. Reservation No. L06261145q00T. Present the confirmation email. Reservations for the <a href="/tags/travel/Japan-Tour-Plan_EN/#kyoto-imperial-palace-park---kyoto-state-guest-house" class="custom-link-3">Kyoto Gyoen - Kyoto State Guest House</a> tour open on April 30.
+- ✅ <b>Reserved</b>: June 26, 11:35 a.m. Reservation No. L06261145q00T. Present the confirmation email. Reservations for the <a href="#kyoto-imperial-palace-park---kyoto-state-guest-house" class="custom-link-3">Kyoto Gyoen - Kyoto State Guest House</a> tour open on April 30.
 
-- ✅ <b>Reserved</b>: June 20, 9:50 a.m. Reservation No. 506130880. Bring passport and present the confirmation email. Reservations for the <a href="/tags/travel/Japan-Tour-Plan_EN/#imperial-palace" class="custom-link-3">Imperial Palace Tour</a> open on April 30.
+- ✅ <b>Reserved</b>: June 20, 9:50 a.m. Reservation No. 506130880. Bring passport and present the confirmation email. Reservations for the <a href="#imperial-palace" class="custom-link-3">Imperial Palace Tour</a> open on April 30.
 
-- ✅ <b>Reserved</b>: June 20, 12:00 p.m. Exchange for tickets at Lawson in advance or use E-tickets for entry. Reservations for next month's <a href="/tags/travel/Japan-Tour-Plan_EN/#ghibli-museum-mitaka" class="custom-link-3">Ghibli Museum, Mitaka</a> open on May 9 at 8:00 p.m. Chicago time.
+- ✅ <b>Reserved</b>: June 20, 12:00 p.m. Exchange for tickets at Lawson in advance or use E-tickets for entry. Reservations for next month's <a href="#ghibli-museum-mitaka" class="custom-link-3">Ghibli Museum, Mitaka</a> open on May 9 at 8:00 p.m. Chicago time.
 
-- ✅ <b>Reserved</b>: June 19, 9:30 a.m. Bring passport. Reservations for the <a href="/tags/travel/Japan-Tour-Plan_EN/#japan-airlines-and-all-nippon-airways-hangars" class="custom-link-3">JAL / ANA Hangar Tours</a> open on May 18 (JAL) and May 19 (ANA) at 7:30 p.m. Chicago time each night.
+- ✅ <b>Reserved</b>: June 19, 9:30 a.m. Bring passport. Reservations for the <a href="#japan-airlines-and-all-nippon-airways-hangars" class="custom-link-3">JAL / ANA Hangar Tours</a> open on May 18 (JAL) and May 19 (ANA) at 7:30 p.m. Chicago time each night.
 From May 18 to May 20, book tickets for attractions such as Shibuya Sky, Skytree, or Azabudai Hills.
 
-Around May 23, begin booking the <a href="/tags/travel/Japan-Tour-Plan_EN/#mount-fuji---kyoto" class="custom-link-3">Sekitori Bus and Shinkansen</a> for the Mt. Fuji – Mishima – Kyoto route.
+Around May 23, begin booking the <a href="#mount-fuji---kyoto" class="custom-link-3">Sekitori Bus and Shinkansen</a> for the Mt. Fuji – Mishima – Kyoto route.
 
 ✅ Booked: June 21, 12:00 p.m. to June 22, 12:00 p.m. Mt. Fuji car rental. Bring U.S. driver's license and International Driving Permit (IDP).
 
@@ -2873,8 +1928,7 @@ Examples: Sagano Scenic Railway (Arashiyama Torokko), <del>Rurikoin (closed in J
 
   <tr>
     <td rowspan="8"><b>Tokyo</b><br>
-    <a href="/assets\images\Travel\Japan Tour Plan\tokyo_brief.jpg">
-        <img src="/assets\images\Travel\Japan Tour Plan\tokyo_brief.jpg" alt=""></a>
+    <a href="/assets/images/Travel/Japan Tour Plan/tokyo_brief.jpg" data-image-viewer><img src="/assets/images/Travel/Japan Tour Plan/tokyo_brief.jpg" alt="Tokyo itinerary map"></a>
     </td>
     <td rowspan="2">June 18<br>(Wed)</td>
     <td><b>Afternoon</b>: Depart from Hong Kong International Airport to Narita International Airport, Japan. Flight No.: HB322.</td>
@@ -2882,25 +1936,25 @@ Examples: Sagano Scenic Railway (Arashiyama Torokko), <del>Rurikoin (closed in J
     <td rowspan="2"><br></td>
   </tr>
 
-  <tr><td><b>Evening</b>:<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="/tags/travel/Japan-Tour-Plan/#%E6%B5%85%E8%8D%89%E5%AF%BA" class="custom-link-3">Asakusa Temple</a></span></td></tr>
+  <tr><td><b>Evening</b>:<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="#senso-ji-temple" class="custom-link-3">Asakusa Temple</a></span></td></tr>
 
   <tr>
     <td rowspan="3">June 19<br>(Thu)</td>
-    <td><b>Morning</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#senso-ji-temple" class="custom-link-3">Asakusa Temple</a> (early), Japan Airlines (JAL) Hangar</td>
+    <td><b>Morning</b>:<a href="#senso-ji-temple" class="custom-link-3">Asakusa Temple</a> (early), Japan Airlines (JAL) Hangar</td>
     <td rowspan="3"><br></td>
   </tr>
 
-  <tr><td><b>Afternoon</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#akihabara" class="custom-link-3">Akihabara</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#national-museum-of-western-art" class="custom-link-3">National Museum of Western Art</a></td></tr>
-  <tr><td><b>Evening</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#senso-ji-temple" class="custom-link-3">Asakusa Temple</a></td>
+  <tr><td><b>Afternoon</b>:<a href="#akihabara" class="custom-link-3">Akihabara</a>, <a href="#national-museum-of-western-art" class="custom-link-3">National Museum of Western Art</a></td></tr>
+  <tr><td><b>Evening</b>:<a href="#senso-ji-temple" class="custom-link-3">Asakusa Temple</a></td>
   </tr>
 
   <tr>
     <td rowspan="3">June 20<br>(Fri)</td>
-    <td><b>Morning</b>: Tokyo Tower, <a href="/tags/travel/Japan-Tour-Plan_EN/#tokyo-station" class="custom-link-3">Tokyo Station</a>, <span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan_EN/#imperial-palace" class="custom-link-3">Imperial Palace</a></span></td>
+    <td><b>Morning</b>: Tokyo Tower, <a href="#tokyo-station" class="custom-link-3">Tokyo Station</a>, <span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#imperial-palace" class="custom-link-3">Imperial Palace</a></span></td>
     <td rowspan="3"><br></td>
   </tr>
 
-  <tr><td><b>Afternoon</b>:<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan_EN/#ghibli-museum-mitaka" class="custom-link-3">Ghibli Museum, Mitaka</a></span>, <span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan_EN/#house-of-representatives" class="custom-link-3">House of Representatives</a></span></td></tr>
+  <tr><td><b>Afternoon</b>:<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#ghibli-museum-mitaka" class="custom-link-3">Ghibli Museum, Mitaka</a></span>, <span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#national-diet-building" class="custom-link-3">House of Representatives</a></span></td></tr>
   <tr><td><b>Evening (Tom only)</b>: Kichijoji, Shinjuku</td></tr>
 
   <tr>
@@ -2920,44 +1974,43 @@ Examples: Sagano Scenic Railway (Arashiyama Torokko), <del>Rurikoin (closed in J
     <td rowspan="2"><br></td>
   </tr>
   <tr>
-    <td><b>Afternoon</b>: Return car, <a href="/tags/travel/Japan-Tour-Plan/#%E5%AF%8C%E5%A3%AB%E5%B1%B1-%E4%BA%AC%E9%83%BD" class="custom-link-3">Head to Kyoto</a></td>
+    <td><b>Afternoon</b>: Return car, <a href="#mount-fuji---kyoto" class="custom-link-3">Head to Kyoto</a></td>
     <td rowspan="11">Kyoto (4)</td>
   </tr>
 
   <tr>
     <td rowspan="6"><b>Kyoto</b><br>
-    <a href="/assets\images\Travel\Japan Tour Plan\kyoto_brief.jpg">
-        <img src="/assets\images\Travel\Japan Tour Plan\kyoto_brief.jpg" alt=""></a></td>
+    <a href="/assets/images/Travel/Japan Tour Plan/kyoto_brief.jpg" data-image-viewer><img src="/assets/images/Travel/Japan Tour Plan/kyoto_brief.jpg" alt="Kyoto itinerary map"></a></td>
     <td rowspan="3">June 23<br>(Mon)</td>
-    <td><b>Morning</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#kiyomizu-dera" class="custom-link-3">Kiyomizu-dera</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#sanjusangendo" class="custom-link-3">Sanjusangendo</a>, Chishaku-in</td>
+    <td><b>Morning</b>:<a href="#kiyomizu-dera" class="custom-link-3">Kiyomizu-dera</a>, <a href="#sanjūsangendō" class="custom-link-3">Sanjusangendo</a>, Chishaku-in</td>
     <td rowspan="3"><br></td>
   </tr>
 
   <tr>
-    <td><b>Afternoon</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#nanzen-ji" class="custom-link-3">Nanzen-ji</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#eikan-do-zenrin-ji" class="custom-link-3">Eikan-do Zenrin-ji</a>, Philosopher's Path, Ginkaku-ji</td>
+    <td><b>Afternoon</b>:<a href="#nanzen-ji" class="custom-link-3">Nanzen-ji</a>, <a href="#zenrin-ji-eikando" class="custom-link-3">Eikan-do Zenrin-ji</a>, Philosopher's Path, Ginkaku-ji</td>
   </tr>
 
   <tr><td><b>Evening</b>: Shijo-dori Shopping Street</td></tr>
 
   <tr>
     <td rowspan="3">June 24<br>(Tue)</td>
-    <td><b>Morning</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#saga-arashiyama" class="custom-link-3">Arashiyama</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#tenryu-ji" class="custom-link-3">Tenryu-ji</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#togetsukyo-bridge" class="custom-link-3">Togetsukyo Bridge</a></td>
+    <td><b>Morning</b>:<a href="#arashiyama" class="custom-link-3">Arashiyama</a>, <a href="#tenryu-ji" class="custom-link-3">Tenryu-ji</a>, <a href="#togetsukyo-bridge" class="custom-link-3">Togetsukyo Bridge</a></td>
     <td rowspan="3"><br></td>
   </tr>
-  <tr><td><b>Afternoon</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#kinkaku-ji" class="custom-link-3">Kinkaku-ji</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#kitano-tenmangu" class="custom-link-3">Kitano Tenmangu</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#nijo-castle" class="custom-link-3">Nijo Castle</a></td></tr>
-  <tr><td><b>Evening</b>:<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="/tags/travel/Japan-Tour-Plan_EN/#kifune-shrine" class="custom-link-3">Kifune Shrine</a></span></td></tr>
+  <tr><td><b>Afternoon</b>:<a href="#kinkaku-ji-rokuon-ji" class="custom-link-3">Kinkaku-ji</a>, <a href="#kitano-tenmangu-shrine" class="custom-link-3">Kitano Tenmangu</a>, <a href="#nijo-castle" class="custom-link-3">Nijo Castle</a></td></tr>
+  <tr><td><b>Evening</b>:<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="#kifune-shrine" class="custom-link-3">Kifune Shrine</a></span></td></tr>
   <tr>
     <td rowspan="3"><b>Nara</b></td>
     <td rowspan="3">June 25<br>(Wed)</td>
-    <td><b>Morning</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#toshodai-ji" class="custom-link-3">Toshodai-ji</a></td>
+    <td><b>Morning</b>:<a href="#toshodai-ji-temple" class="custom-link-3">Toshodai-ji</a></td>
     <td rowspan="3"></td>
   </tr>
-  <tr><td><b>Afternoon</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#todai-ji" class="custom-link-3">Todai-ji</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#nara-park" class="custom-link-3">Nara Park</a></td></tr>
+  <tr><td><b>Afternoon</b>:<a href="#todai-ji-temple" class="custom-link-3">Todai-ji</a>, <a href="#nara-park" class="custom-link-3">Nara Park</a></td></tr>
   <tr><td><b>Evening</b>:Return to Kyoto</td></tr>
   <tr>
     <td rowspan="3"><b>Kyoto</b></td>
     <td rowspan="3">June 26<br>(Thu)</td>
-    <td><b>Morning</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#fushimi-inari-taisha" class="custom-link-3">Fushimi Inari Taisha</a>, <span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan_EN/#kyoto-guesthouse" class="custom-link-3">Kyoto Imperial Palace - Kyoto Guesthouse</a></span></td>
+    <td><b>Morning</b>:<a href="#fushimi-inari-taisha" class="custom-link-3">Fushimi Inari Taisha</a>, <span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#kyoto-imperial-palace-park---kyoto-state-guest-house" class="custom-link-3">Kyoto Imperial Palace - Kyoto Guesthouse</a></span></td>
     <td rowspan="3"></td>
   </tr>
 
@@ -2970,7 +2023,7 @@ Examples: Sagano Scenic Railway (Arashiyama Torokko), <del>Rurikoin (closed in J
   <tr>
     <td rowspan="2"><b>Osaka</b></td>
     <td rowspan="2">June 27<br>(Fri)</td>
-    <td><b>Morning</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#osaka-castle" class="custom-link-3">Osaka Castle</a></td>
+    <td><b>Morning</b>:<a href="#osaka-castle" class="custom-link-3">Osaka Castle</a></td>
     <td rowspan="2">/</td>
     <td rowspan="2"></td>
   </tr>
@@ -2979,7 +2032,8 @@ Examples: Sagano Scenic Railway (Arashiyama Torokko), <del>Rurikoin (closed in J
 </div>
 
 
-# <span style="color: #8E403A;"> Appendix III: Travel Itinerary (Original Plan)</span>
+# Appendix III: Travel Itinerary (Original Plan)
+{: id="-appendix-iii-travel-itinerary-original-plan"}
 <div style="max-width: 90%; text-align: center; margin: 0 auto; margin-bottom: 2em">
 <table class="my_table_1" border="1">
   <col style="width: 15%;">
@@ -2998,31 +2052,30 @@ Examples: Sagano Scenic Railway (Arashiyama Torokko), <del>Rurikoin (closed in J
   <!-- 东京:6月18–20 -->
   <tr>
     <td rowspan="8"><b>Tokyo</b><br>
-    <a href="/assets\images\Travel\Japan Tour Plan\tokyo_brief.jpg">
-        <img src="/assets\images\Travel\Japan Tour Plan\tokyo_brief.jpg" alt=""></a>
+    <a href="/assets/images/Travel/Japan Tour Plan/tokyo_brief.jpg" data-image-viewer><img src="/assets/images/Travel/Japan Tour Plan/tokyo_brief.jpg" alt="Tokyo itinerary map"></a>
     </td>
     <td rowspan="3">June 18<br>(Wed)</td>
     <td><b>Morning</b>:Fly from Hong Kong to Tokyo</td>
     <td rowspan="8">Tokyo (3)</td>
     <td rowspan="3"><br></td>
   </tr>
-  <tr><td><b>Afternoon</b>:Arrive in Tokyo, <a href="/tags/travel/Japan-Tour-Plan_EN/#zojo-ji" class="custom-link-3">Zojo-ji</a></td></tr>
-  <tr><td><b>Evening</b>:<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="/tags/travel/Japan-Tour-Plan_EN/#tokyo-tower" class="custom-link-3">Tokyo Tower</a></span> </td></tr>
+  <tr><td><b>Afternoon</b>:Arrive in Tokyo, <a href="#zojoji-temple" class="custom-link-3">Zojo-ji</a></td></tr>
+  <tr><td><b>Evening</b>:<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="#tokyo-tower" class="custom-link-3">Tokyo Tower</a></span> </td></tr>
   <tr>
     <td rowspan="3">June 19<br>(Thu)</td>
-    <td><b>Morning</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#senso-ji" class="custom-link-3">Senso-ji</a> (Early morning), <a href="/tags/travel/Japan-Tour-Plan_EN/#national-museum-of-western-art" class="custom-link-3">National Museum of Western Art</a></td>
+    <td><b>Morning</b>:<a href="#senso-ji-temple" class="custom-link-3">Senso-ji</a> (Early morning), <a href="#national-museum-of-western-art" class="custom-link-3">National Museum of Western Art</a></td>
     <td rowspan="3"><br></td>
   </tr>
-  <tr><td><b>Afternoon</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#tokyo-national-museum" class="custom-link-3">Tokyo National Museum</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#ueno-park" class="custom-link-3">Ueno Park</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#akihabara" class="custom-link-3">Akihabara</a></td></tr>
-  <tr><td><b>Evening</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#tokyo-skytree" class="custom-link-3">Tokyo Skytree</a></td>
+  <tr><td><b>Afternoon</b>:<a href="#tokyo-national-museum-not-visited" class="custom-link-3">Tokyo National Museum</a>, <a href="#ueno-park-not-visited" class="custom-link-3">Ueno Park</a>, <a href="#akihabara" class="custom-link-3">Akihabara</a></td></tr>
+  <tr><td><b>Evening</b>:<a href="#tokyo-skytree-not-visited" class="custom-link-3">Tokyo Skytree</a></td>
   </tr>
 
   <tr>
     <td rowspan="2">June 20<br>(Fri)</td>
-    <td><b>Morning</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#tokyo-station" class="custom-link-3">Tokyo Station</a>, <span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan_EN/#imperial-palace" class="custom-link-3">Imperial Palace</a></span></td>
+    <td><b>Morning</b>:<a href="#tokyo-station" class="custom-link-3">Tokyo Station</a>, <span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#imperial-palace" class="custom-link-3">Imperial Palace</a></span></td>
     <td rowspan="2"><br></td>
   </tr>
-  <tr><td><b>Afternoon</b>:<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan_EN/#ghibli-museum" class="custom-link-3">Ghibli Museum</a></span>, <span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan_EN/#house-of-representatives" class="custom-link-3">House of Representatives Tour</a></span>, <a href="/tags/travel/Japan-Tour-Plan_EN/#shinjuku" class="custom-link-3">Shinjuku</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#meiji-shrine" class="custom-link-3">Meiji Shrine</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#yoyogi-park" class="custom-link-3">Yoyogi Park</a>,</td>
+  <tr><td><b>Afternoon</b>:<span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#ghibli-museum-mitaka" class="custom-link-3">Ghibli Museum</a></span>, <span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#national-diet-building" class="custom-link-3">House of Representatives Tour</a></span>, <a href="#shinjuku" class="custom-link-3">Shinjuku</a>, <a href="#meiji-shrine-not-visited" class="custom-link-3">Meiji Shrine</a>, <a href="#yoyogi-park-not-visited" class="custom-link-3">Yoyogi Park</a>,</td>
   <!-- <tr><td><b>Evening</b>:</td> -->
   <!-- <td rowspan="3"></td> -->
   </tr>
@@ -3031,7 +2084,7 @@ Examples: Sagano Scenic Railway (Arashiyama Torokko), <del>Rurikoin (closed in J
   <tr>
     <td rowspan="4"><b>Mount Fuji</b></td>
     <td rowspan="2">June 21<br>(Sat)</td>
-    <td><b>Morning</b>:Head to <a href="/tags/travel/Japan-Tour-Plan_EN/#kawaguchiko" class="custom-link-3">Kawaguchiko</a></td>
+    <td><b>Morning</b>:Head to <a href="#fuji-five-lakes" class="custom-link-3">Kawaguchiko</a></td>
     <td rowspan="2">Mount Fuji Area (1)</td>
     <td rowspan="2"><br></td>
   </tr>
@@ -3042,54 +2095,53 @@ Examples: Sagano Scenic Railway (Arashiyama Torokko), <del>Rurikoin (closed in J
     <td><b>Morning</b>:Self-drive tour Kawaguchiko-Yamanakako</td>
     <td rowspan="10">Kyoto (4)</td><td rowspan="2"><br></td>
   </tr>
-  <tr><td><b>Afternoon</b>:Return car, <a href="/tags/travel/Japan-Tour-Plan_EN/#mount-fuji-kyoto" class="custom-link-3">Head to Kyoto</a></td></tr>
+  <tr><td><b>Afternoon</b>:Return car, <a href="#mount-fuji---kyoto" class="custom-link-3">Head to Kyoto</a></td></tr>
 
   <!-- Kyoto -->
   <tr>
     <td rowspan="5"><b>Kyoto</b><br>
-    <a href="/assets\images\Travel\Japan Tour Plan\kyoto_brief.jpg">
-        <img src="/assets\images\Travel\Japan Tour Plan\kyoto_brief.jpg" alt=""></a></td>
+    <a href="/assets/images/Travel/Japan Tour Plan/kyoto_brief.jpg" data-image-viewer><img src="/assets/images/Travel/Japan Tour Plan/kyoto_brief.jpg" alt="Kyoto itinerary map"></a></td>
     <td rowspan="2">June 23<br>(Mon)</td>
-    <td><b>Daytime</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#kiyomizu-dera" class="custom-link-3">Kiyomizu-dera</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#sanjusangendo" class="custom-link-3">Sanjusangendo</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#nanzen-ji" class="custom-link-3">Nanzen-ji</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#eikan-do" class="custom-link-3">Eikan-do</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#heian-jingu" class="custom-link-3">Heian Jingu</a></td>
+    <td><b>Daytime</b>:<a href="#kiyomizu-dera" class="custom-link-3">Kiyomizu-dera</a>, <a href="#sanjūsangendō" class="custom-link-3">Sanjusangendo</a>, <a href="#nanzen-ji" class="custom-link-3">Nanzen-ji</a>, <a href="#zenrin-ji-eikando" class="custom-link-3">Eikan-do</a>, <a href="#heian-shrine-not-visited" class="custom-link-3">Heian Jingu</a></td>
     <!-- <td rowspan="8">京都</td> -->
     <td rowspan="2"><br></td>
   </tr>
   <!-- <tr><td><b>下午</b>:</td></tr> -->
-  <tr><td><b>Evening</b>:<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="/tags/travel/Japan-Tour-Plan_EN/#fushimi-inari-taisha" class="custom-link-3">Fushimi Inari Taisha</a></span></td></tr>
+  <tr><td><b>Evening</b>:<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="#fushimi-inari-taisha" class="custom-link-3">Fushimi Inari Taisha</a></span></td></tr>
   <tr>
     <td rowspan="3">June 24<br>(Tue)</td>
-    <td><b>Morning</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#saga-arashiyama" class="custom-link-3">Arashiyama</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#tenryu-ji" class="custom-link-3">Tenryu-ji</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#togetsukyo-bridge" class="custom-link-3">Togetsukyo Bridge</a></td>
+    <td><b>Morning</b>:<a href="#arashiyama" class="custom-link-3">Arashiyama</a>, <a href="#tenryu-ji" class="custom-link-3">Tenryu-ji</a>, <a href="#togetsukyo-bridge" class="custom-link-3">Togetsukyo Bridge</a></td>
     <td rowspan="3"><br></td>
   </tr>
-  <tr><td><b>Afternoon</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#sanzen-in" class="custom-link-3">Sanzen-in</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#jakkoin" class="custom-link-3">Jakkoin</a></td></tr>
-  <tr><td><b>Evening</b>:<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="/tags/travel/Japan-Tour-Plan_EN/#kifune-shrine" class="custom-link-3">Kifune Shrine</a></span></td></tr>
+  <tr><td><b>Afternoon</b>:<a href="#sanzen-in-not-visited" class="custom-link-3">Sanzen-in</a>, <a href="#jakkoin-not-visited" class="custom-link-3">Jakkoin</a></td></tr>
+  <tr><td><b>Evening</b>:<span style="background-color:rgba(37, 15, 236, 0.27);"><a href="#kifune-shrine" class="custom-link-3">Kifune Shrine</a></span></td></tr>
   <!-- 奈良 -->
   <tr>
     <td rowspan="3"><b>Nara</b></td>
     <td rowspan="3">June 25<br>(Wed)</td>
-    <td><b>Morning</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#toshodai-ji" class="custom-link-3">Toshodai-ji</a></td>
+    <td><b>Morning</b>:<a href="#toshodai-ji-temple" class="custom-link-3">Toshodai-ji</a></td>
     <!-- <td rowspan="3">京都</td> -->
     <td rowspan="3"></td>
   </tr>
-  <tr><td><b>Afternoon</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#todai-ji" class="custom-link-3">Todai-ji</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#nara-park" class="custom-link-3">Nara Park</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#wakakusa-yama" class="custom-link-3">Wakakusa-yama</a></td></tr>
-  <tr><td><b>Evening</b>:Return to Kyoto, <span style="background-color:rgba(37, 15, 236, 0.27);"><a href="/tags/travel/Japan-Tour-Plan_EN/#yasaka-shrine" class="custom-link-3">Yasaka Shrine</a></span></td></tr>
+  <tr><td><b>Afternoon</b>:<a href="#todai-ji-temple" class="custom-link-3">Todai-ji</a>, <a href="#nara-park" class="custom-link-3">Nara Park</a>, <a href="#mount-wakakusa-not-visited" class="custom-link-3">Wakakusa-yama</a></td></tr>
+  <tr><td><b>Evening</b>:Return to Kyoto, <span style="background-color:rgba(37, 15, 236, 0.27);"><a href="#yasaka-shrine-not-visited" class="custom-link-3">Yasaka Shrine</a></span></td></tr>
 
   <!-- 京都 → 大阪 -->
   <tr>
     <td rowspan="3"><b>Kyoto</b></td>
     <td rowspan="3">June 26<br>(Thu)</td>
-    <td><b>Daytime</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#kinkaku-ji" class="custom-link-3">Kinkaku-ji</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#kitano-tenmangu" class="custom-link-3">Kitano Tenmangu</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#seimei-shrine" class="custom-link-3">Seimei Shrine</a>, <a href="/tags/travel/Japan-Tour-Plan_EN/#nijo-castle" class="custom-link-3">Nijo Castle</a>, <span style="background-color:rgba(236, 15, 15, 0.26);"><a href="/tags/travel/Japan-Tour-Plan_EN/#kyoto-gyoen-kyoto-guesthouse" class="custom-link-3">Kyoto Gyoen - Kyoto Guesthouse</a></span></td>
+    <td><b>Daytime</b>:<a href="#kinkaku-ji-rokuon-ji" class="custom-link-3">Kinkaku-ji</a>, <a href="#kitano-tenmangu-shrine" class="custom-link-3">Kitano Tenmangu</a>, <a href="#seimei-shrine-not-visited" class="custom-link-3">Seimei Shrine</a>, <a href="#nijo-castle" class="custom-link-3">Nijo Castle</a>, <span style="background-color:rgba(236, 15, 15, 0.26);"><a href="#kyoto-imperial-palace-park---kyoto-state-guest-house" class="custom-link-3">Kyoto Gyoen - Kyoto Guesthouse</a></span></td>
     <td rowspan="3">Osaka (1)</td>
     <td rowspan="3"></td>
   </tr>
-  <tr><td><b>Evening</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#kyoto-osaka-nara-uji-rikugien" class="custom-link-3">Travel to Osaka</a></td></tr>
-  <tr><td><b>Evening</b>: Tsutenkaku, <span style="background-color:rgba(37, 15, 236, 0.27);"><a href="TTTTBBBBDDDD" class="custom-link-3">Dotonbori</a></span></td></tr>
+  <tr><td><b>Evening</b>:<a href="#kyoto---osaka---nara---uji---lake-biwa" class="custom-link-3">Travel to Osaka</a></td></tr>
+  <tr><td><b>Evening</b>: Tsutenkaku, <span style="background-color:rgba(37, 15, 236, 0.27);">Dotonbori</span></td></tr>
 
   <!-- Osaka -->
   <tr>
     <td rowspan="2"><b>Osaka</b></td>
     <td rowspan="2">June 27<br>(Fri)</td>
-    <td><b>Morning</b>:<a href="/tags/travel/Japan-Tour-Plan_EN/#osaka-castle" class="custom-link-3">Osaka Castle</a></td>
+    <td><b>Morning</b>:<a href="#osaka-castle" class="custom-link-3">Osaka Castle</a></td>
     <td rowspan="2">/</td>
     <td rowspan="2"></td>
   </tr>
@@ -3098,7 +2150,7 @@ Examples: Sagano Scenic Railway (Arashiyama Torokko), <del>Rurikoin (closed in J
 </div>
 
 
-## <span style="color: gray;">Notes</span>
+## Notes
 
 - Due to some activities having reservation times/destination constraints, it is <span style="background-color:rgba(236, 15, 15, 0.26);">mandatory</span> or <span style="background-color:rgba(37, 15, 236, 0.27);">highly recommended</span> to visit certain places at specific times.
 
@@ -3106,7 +2158,7 @@ Examples: Sagano Scenic Railway (Arashiyama Torokko), <del>Rurikoin (closed in J
 
 - Current Assessment: Overall, the current itinerary feels quite tight, and some reservations are still pending, meaning the schedule remains subject to change. I plan to wait until the fixed reservation dates are solidified—or even wait until I’m on the ground—to decide which destinations to streamline or drop from the list.
 
-# <span style="color: #8E403A;">Appendix IV: Related Links</span>
+# Appendix IV: Related Links
 
 <div style="width: 100%; text-align: center; margin-bottom: 1em;">
   <a href="https://github.com/TomLee0122/tomlee0122.github.io" class="btn btn--inverse"

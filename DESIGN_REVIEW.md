@@ -631,3 +631,226 @@ Follow system 继续使用当前生效主题的选区颜色；没有新增 JavaS
 - `IMG_0375.HEIC`、`IMG_0393.HEIC` 输出为 5712×4284，`IMG_5861.JPG`、`IMG_6098.JPG` 为 4032×3024，`IMG_5865.JPG`、`IMG_6119.JPG` 为 3024×4032。核对方向、尺寸、ICC 配置和 [压缩前后对照图](.jekyll-cache/visual-review/guatemala-2026-12-13/before-after.jpg) 后删除 6 张原图。
 - `_posts/2026-05-26-Guatemala-Tour.md` 仅更新 6 个图片地址与 6 个放大链接。英文版、两张封面、其余图片及 SVG 的哈希均未变化。
 - 删除原图后，4000 端口的 6 张 WebP 均返回 200，文件哈希及 12 处引用正确，生成目录已无旧图，Pagefind 验证通过。未修改网站样式或操作 Git。
+
+## 2026-12-13 · Blog 标题与封面配色
+
+### 如何调整单篇文章
+
+在文章开头两条 `---` 之间编辑 `heading_colors`。以下内容来自 [Guatemala 中文版](_posts/2026-05-26-Guatemala-Tour.md)。标题继续使用普通 Markdown 语法，无需添加颜色标签。
+
+```yaml
+heading_colors:
+  h1: { light: "#215E57", dark: "#83D7C6" }
+  h2: { light: "#415A71", dark: "#AFC9E3" }
+  h3: { light: "#89603B", dark: "#E3BC90" }
+```
+
+- `title` 控制文章页的大标题，`h1` 到 `h6` 对应正文里的 `#` 到 `######`。十六进制色值要加引号，避免 YAML 把它当成注释。
+- 只填希望自定义的层级或模式。未填写时，文章大标题和三级到六级标题沿用主题文字色，一级标题使用浅色棕红与深色淡珊瑚红，二级标题使用主题绿色。大标题悬停或键盘聚焦时使用本篇一级标题强调色，未设置时使用主题绿色。
+- 同一目的地的中英文版目前配色相同，分别保存在各自的 Markdown 文件中。修改一篇不会自动更新另一篇。
+- 日麻教程保留牌型和番数的语义色。自定义名称使用小写字母、数字和连字符，例如 `han-2` 对应标题里的 `<span class="han-2">`。只对标题中的对应文字生效。
+
+### 文件与范围
+
+| 文件 | 改动 |
+| --- | --- |
+| `_layouts/single.html` | 给 posts 集合的文章添加 `page--post`，隔离 Short Bio 等使用同一布局的页面。 |
+| `_includes/head/custom.html` | 根据单篇文章的配色输出局部 CSS 变量及命名颜色，复用现有浅色、深色和跟随系统的切换逻辑。 |
+| `_sass/minimal-mistakes/_modern.scss` | 统一文章标题、悬停与键盘聚焦、正文各级标题及二级标题分隔线，保留目录及嵌套组件自己的配色。 |
+| `_sass/minimal-mistakes/_my-style.scss`、`_variables.scss` | 移除旧二级标题颜色、芝加哥专用颜色类及未使用的棕红色变量。自定义摄影封面主副标题统一白色，文字加轻阴影，照片中部增加渐变遮罩。 |
+| `_posts/` 内 20 篇文章 | 迁移 342 处标题颜色标记。学术及研究文章使用默认值。芝加哥和日本游记中会因移除标签而改变的旧锚点已显式保留。 |
+
+### 游记与实际预览
+
+| 目的地 | 主题色 | 手机预览 |
+| --- | --- | --- |
+| Chicago | 淡紫、蓝灰 | [深色](.jekyll-cache/visual-review/post-colors/chicago.png) |
+| Alaska | 冰川蓝、松绿 | [浅色](.jekyll-cache/visual-review/post-colors/alaska.png) |
+| Japan | 枫红、淡紫、暖橙 | [深色](.jekyll-cache/visual-review/post-colors/japan.png) |
+| Guatemala | 湖水绿、火山蓝、陶土色 | [深色](.jekyll-cache/visual-review/post-colors/guatemala.png) |
+| Thailand | 金棕、暖褐 | [浅色](.jekyll-cache/visual-review/post-colors/thailand.png) |
+| Seattle | 湖蓝、林绿 | [浅色](.jekyll-cache/visual-review/post-colors/seattle.png) |
+
+### 验证
+
+- 对照修改前的本地页面，20 篇文章的 535 个正文标题、原有锚点、522 个目录项、正文、链接和图片一致。除标题、配色与锚点外，Markdown 源文件其他行逐字节一致。
+- 在本地 Edge 中逐篇复核两种模式的实际文字颜色。正文标题及其中的语义色相对页面纯色背景最低对比度为浅色 5.18:1、深色 7.80:1。该数字不包括摄影背景。[对比度记录](.jekyll-cache/visual-review/post-colors/contrast.json) · [摄影封面](.jekyll-cache/visual-review/post-colors/guatemala-hero.png) · [学术文章](.jekyll-cache/visual-review/post-colors/academic.png)
+- 手动切换与系统主题跟随测试通过。首页、Short Bio 和列表页没有加载文章专属配色。完整浏览器复测未出现脚本错误。生产构建和 Pagefind 验证通过，仍为 21 个索引页面。
+- 保留正文内的独立强调色、图注、折叠按钮、提示框、字体和卡片设计，未操作 Git 或发布网站。
+
+## 2026-12-13 · 提示框与正文链接
+
+### 样式与交互
+
+- 在 `_sass/minimal-mistakes/_modern.scss` 集中定义链接和提示框的深浅色配色。跟随系统时复用同一套主题变量。
+- 首页提示、城市简介和独立信息框使用柔和的绿色背景，警告使用暖棕色强调。统一左边线、圆角、间距和字体。行内提示跟随所在段落换行，每行保留背景与圆角。共覆盖 39 处。
+- 首页和文章文字链接继承所在段落、表格或提示框的字体和字号，保留下划线。访问前后颜色一致，悬停、按下和键盘聚焦时加强下划线。行程表中有彩色底纹的链接沿用主题正文色，保证辨识度。
+- 窄屏下宽表格在自身容器内横向滚动，避免英文版日本游记的表格把整个页面撑宽。
+- 从 `_my-style.scss` 和 `_variables.scss` 清理正文旧链接样式、重复提示框规则及相应的闲置色值。图注中的旧链接和警告样式单独保留。
+
+### 文章与跳转
+
+- 整理中英文阿拉斯加和日本游记的提示框结构，去除警告标题的硬编码颜色。保留原有文字与警告符号。
+- 在阿拉斯加、日本、芝加哥河中英文游记及日麻教程共 7 个 Markdown 文件中，修复 242 个正文链接。旧路径、本机地址和空链接改为同页锚点，英文文章优先定位对应英文段落。为天龙寺、渡月桥的中英文折叠按钮补充目标 ID，保留原有展开行为。
+- 英文日本游记中的 Dotonbori 仅有占位地址 `TTTTBBBBDDDD`，且没有对应章节。保留文字，移除无效链接。
+- 未改动图片、图库、图注和弹窗。日麻教程图注内的 3 个 localhost 链接留待图片板块调整时处理。
+
+### 验证
+
+- 对比改动前后 27 个本地页面。忽略排版空白后正文文字一致，786 个图片元素、423 个图注、540 个含图片的链接及目录、正文标题一致。核对正文站内链接和锚点，外部站点的可用性未逐一测试。
+- 本机 Edge 抽查 9 个页面的浅色和深色模式，检查桌面和手机宽度、字体、字号、下划线、换行及主题配色。另行检查鼠标悬停与键盘焦点。Pagefind 验证通过，索引包含 21 页。
+- 本地预览可查看[中文警告](.jekyll-cache/visual-review/links-2026-12/note.png)、[英文行内提示](.jekyll-cache/visual-review/links-2026-12/japan.png)、[英文警告与链接](.jekyll-cache/visual-review/links-2026-12/alaska-dark.png)和[首页](.jekyll-cache/visual-review/links-2026-12/home.png)。
+
+## 2026-12-14 · 正文图片预览，第一阶段
+
+[本地 Guatemala Tour](http://localhost:4000/personal-tags/guatemala-tour) · [横竖四图](.jekyll-cache/visual-review/photo-gallery/desktop.png) · [手机排版](.jekyll-cache/visual-review/photo-gallery/mobile.png) · [深色双图](.jekyll-cache/visual-review/photo-gallery/dark-pair.png) · [悬停](.jekyll-cache/visual-review/photo-gallery/hover.png) · [弹窗](.jekyll-cache/visual-review/photo-gallery/viewer.png)
+
+### 写作示例
+
+在文章开头的 YAML 中写一次图片目录。下面的文件名均取自这篇游记。
+
+```yaml
+photo_dir: "/assets/images/Travel/Guatemala Tour/"
+```
+
+在正文中把图片组独立成段，前后各留一个空行。每张图片写一行，文件名后可用竖线加独立图注。单图和多图使用同一种写法，`caption:` 是整组的可选图注。
+
+```liquid
+{% photos %}
+- IMG_5776.webp
+caption: 危地马拉城一景。
+{% endphotos %}
+
+{% photos %}
+- IMG_0293.webp | 圣佩德罗小镇街上头顶洗衣盆的妇女们。
+- IMG_0291.webp | 从我们的住处望去。
+{% endphotos %}
+```
+
+- 文件名可包含空格。以 `/` 开头的站内路径会忽略 `photo_dir`。组件只读取站内原图，不下载外部资源。
+- 图注可用行内 Markdown 或 HTML。独立图注优先用于弹窗和替代文字，缺省时用组图注。两者都未提供时使用文件名。
+- 默认按原顺序自动分行。可将起始标签写为 `{% photos layout="1+2" width="75%" %}`，第一行一张、第二行两张。分行数之和须等于图片数。另支持 `layout="stack"` 逐张排列和 `type="diagram"` 去掉圆角与悬停放大。
+- 默认宽度为正文的 96%，可填 1% 至 100%。图片组宽度不超过 540px 时改为单列，两张竖图可保持并排。窄屏下可读性优先于手动分行。
+
+### 修改记录
+
+- `Gemfile` 新增 FastImage，已在本机安装。其他环境首次使用运行 `bundle install`。沿用现有 GitHub Actions 的 Jekyll 构建流程，无须更改部署配置。
+- 新增 `_plugins/photos.rb`。解析标签和目录，构建时读取尺寸，按原图宽高比分行。输入错误会报告文件名或选项。修改插件本身后需要重启 Jekyll，编辑文章可直接自动重建。
+- 新增 `_includes/photo-gallery.html`。统一生成原图链接、语义化图注、宽高属性、懒加载与异步解码。复用现有弹窗，按全文切换，未改弹窗脚本。
+- 新增 `_sass/minimal-mistakes/_photo-gallery.scss` 并在 `assets/css/main.scss` 引入。同排图片等高，单图最大高度约为视口的 78%。加入圆角、细边线、轻阴影、主题图注和放大提示。鼠标悬停仅在容器内放大 2.5%，系统要求减少动效时关闭放大。
+- `_posts/2026-05-26-Guatemala-Tour.md` 新增 `photo_dir`，替换 4 组单图、4 组双图、2 组四图。将原来的方位说明分别放到对应照片下，保留公共图注和可悬停查看的文字，后者也可用键盘聚焦。原图、顺序、封面、地图、正文和其他文章未变。英文版还没有正文照片。
+
+### 验证
+
+- 核对 20 张照片的路径、原始尺寸、顺序和弹窗图注。正式构建、本地自动重建和 Pagefind 验证通过，索引含 21 页。
+- 测试 WebP、JPG、JPEG、SVG、PNG，检查子路径部署、手动分行、Markdown 图注、缺图和错误参数。
+- 本地 Edge 验证 320、390、768、1024、1280、1440 像素宽度以及深浅色、悬停、键盘、焦点恢复、触屏滑动、缩放。阻止站点脚本后，仍保留 20 个原图链接及等高布局。
+- 1280 像素窗口下，原文宽 960px 的地图嵌入框会超出可用宽度。隐藏全部新图片组后溢出仍存在，本阶段保留地图原样。
+
+## 2026-12-14 · 全站正文图片迁移
+
+### 覆盖范围
+
+核对 20 篇文章，本轮迁移 13 篇。连同已完成的 Guatemala Tour 中文版，14 篇有独立正文插图的文章共 300 组、422 张可预览图片。按中英文页面的实际出现次数统计，深色变体不重复计数。其余 6 篇没有独立正文插图。未改封面、列表摘要、作者头像、地图嵌入或图片文件。
+
+| 用途 | 组数 | 显示规则 |
+|---|---:|---|
+| 旅行照片 | 174 | 保持原始顺序和比例，同排等高。分离与方位有关的图注，保留整组说明、来源网址、提示和隐藏文字 |
+| 论文图表、地图和示意图 | 29 | 不裁边、不放大悬停、不加圆角和阴影。透明图保留白色底，手机充分利用正文宽度 |
+| 日麻牌型 | 97 | 小组合不强制拉宽，成对示例牌在手机上仍左右并排。整手牌可点开缩放 |
+
+- 阿拉斯加、芝加哥河、日本游记的中英文版，以及泰国游记中文版均已迁移。日本游记的折叠区保持可用，行程表中 8 个小图链接保留紧凑显示和原图弹窗。标题中的标志、地图卡片的缩略图仍按原用途显示。
+- 5 篇学术与研究文章使用图表模式。含同尺寸深色原图的 5 张插图各自只占一个预览位置。系统或手动主题变更时，缩略图、弹窗与原图地址同步更新。无独立深色图的 ROC 曲线和覆盖、打包示意图保留原图色彩。
+- 日麻教程中另有 57 张行内牌图，按字号缩放并保留在原句或图注中。点击大图时，弹窗用文字牌名补全含图图注。修复原来指向 localhost 的 3 个图注链接。
+
+### 写作与实现
+
+在 YAML 中添加 `photo_type: diagram` 或 `photo_type: tiles` 可修改整篇文章的默认模式，也可以在单个图片组中使用 `type="diagram"`、`type="tiles"` 或 `type="photo"` 覆盖。下面的单图示例取自 Minimax Framework。
+
+```yaml
+photo_dir: "/assets/images/Academic/minimax_framework/"
+photo_type: diagram
+```
+
+```liquid
+{% photos width="90%" dark="neyman_pearson_lemma_invert.png" alt="Rejection regions A and B in the Neyman–Pearson lemma" %}
+- neyman_pearson_lemma.png
+{% endphotos %}
+```
+
+- `_plugins/photos.rb` 和 `_includes/photo-gallery.html` 增加默认类型、单图替代文字 `alt` 和单图深色版本 `dark`。两项均可省略，深浅两张图要同尺寸。SVG 的百分比宽高不再限制预览为 100 像素。
+- `assets/js/image-viewer.js` 同步主题与原图链接，保留已有按键、缩放和触摸操作。`_photo-gallery.scss` 与 `_image-viewer.scss` 分别控制预览、弹窗中的图表和牌型样式。
+- 从 `_my-style.scss`、`_modern.scss` 和 `_variables.scss` 移除旧的 lightgallery 布局、正文双层图片、旧图注链接与警告配色及闲置变量。列表摘要的主题切换独立保留。
+
+### 原有文件问题与验证
+
+- 英文日本游记的富士山照片改为磁盘上实际存在的 `2025-06-22 110128.jpg`。芝加哥中英文游记中桥梁小屋地图现在打开预览所示的 `THP-map-01.webp`。
+- [日麻教程](_posts/2024-09-13-日麻の初级教程.md#L360)中的 `wangpai_1.jpg`、`wangpai_2.jpg` 不在素材目录。[日本游记中文版](_posts/2025-04-17-Japan-Tour-Plan.md#L511)与[英文版](_posts/2025-12-27-Japan-Tour-Plan_EN.md#L514)各有 6 处涩谷对照图的原地址为空。保留原说明并标注待补，未生成空图片请求。
+- 对照原页面核实正文、标题、目录、地图、插图顺序和图注来源链接。275 个不同的位图文件均可解码，SVG 已在浏览器内验证。阿拉斯加的 Denali_Map.webp 为 14244 × 8922，解码占用较大，本轮保留原始文件。
+- 生产构建、本地自动重建和 Pagefind 校验通过，搜索索引仍为 21 页。Edge 复测了 14 篇文章在桌面浅色及手机深色下的预览，并检查折叠内容、切换主题、弹窗序号、缩放和原图地址。测试环境屏蔽外部脚本，部分截图会显示公式源码。
+- 本地截图包括[日本游记九图](.jekyll-cache/visual-review/gallery-all/hangar-dark.png)、[手机端图注](.jekyll-cache/visual-review/gallery-all/japan-mobile.png)、[研究图表](.jekyll-cache/visual-review/gallery-all/research-mobile.png)、[ROC 弹窗](.jekyll-cache/visual-review/gallery-all/roc-viewer.png)和[手机端牌型](.jekyll-cache/visual-review/gallery-all/tiles-mobile-pair.png)。
+
+## 2026-12-14 · 游记地图预览
+
+### 阅读体验
+
+- 芝加哥河、阿拉斯加、日本游记的中英文版，加上危地马拉与西雅图的中文版，共 8 篇文章的 168 处地图都已迁移。地点和路线分别使用图钉与路线图标，标题、地址、Google Maps 外链和开关放在同一张卡片内。
+- 卡片沿用照片组的 96% 正文宽度、间距和阴影。地图高度随容器和窗口调整，移除了固定 960 像素的旧布局。窄卡片将操作放到第二行，长地址自动换行。卡片跟随全站主题，地图底图保留 Google 自身的配色。
+- 窗口宽度大于 850 像素时默认展开，其余宽度默认收起，可直接在原文展开。西雅图保留各设备默认收起的设置与原有锚点。手动选择在当前页面调整窗口尺寸时仍生效。
+- 只有预览展开且接近阅读位置时才自动加载地图。手动展开时立即插入地图，收起后保留已加载的实例及缩放位置。按钮可用键盘操作，支持减少动态效果。若组件脚本未加载，仍可通过卡片上的 Google Maps 链接打开地图。
+
+### 写作方式
+
+在文章开头的 YAML 中指定数据文件。以下示例对应 [西雅图游记](_posts/2026-08-29-Seattle-Tour.md) 和 [seattle.yml](_data/places/seattle.yml)。
+
+```yaml
+map_set: seattle
+maps_collapsed: true
+```
+
+正文中单独写一行，前后留空行。
+
+```liquid
+{% include place-map.html id="smith-tower" %}
+```
+
+- `maps_collapsed` 可省略。英文版增加 `map_language: en`，共用同一份数据，按需提供 `name_en`、`address_en`、`title_en`、`note_en`、`embed_en`。
+- 在 [地点数据目录](_data/places/) 的对应文件下增加一条记录。普通地点可只写 `name` 与 `address`，默认按名称及地址生成 Google Maps 查询。需要准确指定地图时用 `embed` 填写原嵌入代码的 src，用 `url` 填写分享链接。路线应同时提供这两个链接并设 `route: true`，以保留途经点和交通方式。
+- `note` 是卡片底部可见的说明，`title` 是嵌入地图的辅助标题，默认取说明或地点名。`anchor` 可保留旧文章的定位链接。
+
+### 实现与核对
+
+- 新增 [组件模板](_includes/place-map.html)、[组件样式](_sass/minimal-mistakes/_place-map.scss) 和 [交互脚本](assets/js/place-map.js)。由 `assets/css/main.scss` 引入样式，`_includes/scripts.html` 只在指定了 `map_set` 的页面加载脚本。已在 `_my-style.scss`、`_modern.scss` 中清理旧地图卡片规则。照片预览、图片弹窗和旅行归档地图保持原样。
+- 5 个 YAML 文件共 93 条记录。逐项比对 168 个嵌入地址、地名、原地址文字和 130 条图注。原有说明性图注继续显示，重复地名的图注移入嵌入地图的辅助标题。正文、目录、照片顺序及其他链接核对一致。原先在注释中停用的地图保持停用。
+- 日本游记的国会议事堂与东京车站原本共用同一短链接。两个语言版本的 4 个外链改为按各自英文名及地址搜索，其余 164 个外链保持原值。
+- 在 Edge 中检查 8 篇游记的桌面与手机布局，另测 320 像素宽的长路线、平板宽度、嵌套折叠区、键盘操作与禁用组件脚本的情况。实际加载了西雅图的地点和危地马拉的路线。地图内容由 Google 提供，未逐一联网核实全部地点。
+- 通过 Jekyll 生产构建、本地自动重建、JavaScript 语法与 Pagefind 校验，索引仍为 21 页。手动开合过渡为 210 毫秒，开启减少动态效果后直接切换。构建日志仍有主题原有的 Sass 弃用警告。
+- 本地截图包括[路线和说明](.jekyll-cache/visual-review/article-maps/guatemala-open.png)、[桌面地点](.jekyll-cache/visual-review/article-maps/seattle-open.png)、[手机深色模式](.jekyll-cache/visual-review/article-maps/seattle-mobile-open.png)和[英文长路线](.jekyll-cache/visual-review/article-maps/long-route.png)。
+
+## 2026-12-14 · 清理旧图片与地图预览
+
+### 移除的内容
+
+- 从 `package.json`、`package-lock.json` 和本地依赖中移除未使用的 LightGallery 2.8.3。核对其余 npm 依赖及版本均未改变。清理旧 Magnific Popup 留下的空样式目录。
+- 在阿拉斯加中英文游记中各移除 2 组被 HTML 注释包住的旧版地图。每组包括固定宽度的桌面 iframe 和手机地图卡片。两个版本中启用的 19 张地图各自保持原样。
+- 日麻教程删除 10 条旧版图注占位注释。牌图、说明和缺图待补信息均保留。
+- 从 `_reset.scss` 清理使用内嵌图片拼接地图时的宽度例外，从 `_modern.scss` 删除已无对应元素的图库链接例外。调整 `_page.scss`，使正文链接的通用图片悬停阴影跳过新组件，随之删除 `_photo-gallery.scss` 中的反向覆盖。
+- 从阿拉斯加、芝加哥河、日本和西雅图的旅行图片目录移出 6 个旧 Google Maps 图标，合计 179,022 字节。逐个核实无引用并校验移动前后哈希。[本地备份](.jekyll-cache/visual-review/preview-cleanup/icons/)保存在 Jekyll 缓存中，不会发布，清空缓存会一并移除。
+
+### 保留与注意事项
+
+- 保留 Minimal Mistakes 原生 `figure` 和 `gallery` 模板接口、深浅色封面与列表摘要图、行内牌图、日本行程表缩略图、图片弹窗和 Travel 归档交互地图。这些功能与已移除的预览方式相互独立。
+- 阿拉斯加两篇文章中，原先随 HTML 一起输出的 10 条住宿备注已改成 Liquid 注释。原文仍在 Markdown 中，构建后的 HTML 已不含这些注释。若源码仓库公开，源文件与 Git 历史仍可能包含私人备注。此次清理未修改 Git 或线上版本。
+
+### 验证
+
+- 清理前后比对 27 个生成页面。忽略注释和格式空白后，正文结构、文字、图片和链接保持一致。300 组图片、422 个预览项、8 个表格图片链接与 168 个地图预览均已核对。所有预览原图、缩略图和深色版本均有对应的本地文件。
+- 使用隔离的 Edge 抽查照片、学术图表、日麻牌型的悬停和原图弹窗，测试中英文游记在桌面及手机宽度下的地图开合。测试时屏蔽外部请求，检查了嵌入框的按需创建和尺寸。
+- Jekyll 生产构建、本地重建与 Pagefind 搜索索引校验通过，索引保持 21 页。
+
+## 2026-12-14 · 修复主页访客数切换时闪过 0
+
+- [home-visitors.js](assets/js/home-visitors.js#L230) 原先每次切换都从 0 开始计数。在本地三个时段均为 1 时，复现了点击后出现的 `1 → 0 → 1`。
+- 首次加载直接显示统计结果。切换时保留原来的 420 毫秒缓动，从屏幕当前显示的数值过渡到新数值。快速切换会取消上一段动画。数值相同时不重写数字，重复点击已选时段不重绘图表。真实的零访客仍显示 0，开启减少动态效果时直接显示目标值。
+- 中英文主页共用此次前端修复。统计口径、Cloudflare Worker、D1、请求次数及配置不变。使用本地预览、示例和模拟接口数据完成 96 次切换检查，覆盖两种语言、真实零值、千位分隔、连续点击及减少动态效果。隔离 Edge 实测两个主页的正数样例，逐帧与 DOM 写入记录均未出现 0。没有请求线上计数器。
+- 本地和生产模式构建、JavaScript 语法检查及 Pagefind 校验通过。4000 端口保持关闭，未操作 Git 或部署线上版本。

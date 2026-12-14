@@ -19,6 +19,14 @@ categories:
 tags:
   - Travel
 layout: single
+map_set: chicago
+map_language: en
+photo_dir: "/assets/images/Travel/Chicago River Tour/"
+heading_colors:
+  h1: { light: "#54496F", dark: "#C8BCE6" }
+  h2: { light: "#414F66", dark: "#B5C9DF" }
+  h3: { light: "#62658E", dark: "#B2B4D9" }
+  h4: { light: "#4C5F70", dark: "#B0C1D0" }
 classes: wide custom-footer-chicago
 author_profile: true
 authors:
@@ -50,16 +58,16 @@ Although the exact origin of the nickname may never be fully confirmed, it was a
   </p>
 </blockquote>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/2024-10-16 174547.webp" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/2024-10-16 174547.webp" alt="" style="max-width: 90%; height: auto;}">
-  </a>
-  <figcaption style="margin-top: 1.5em;">The skyline of Chicago, captured from the Willis Tower.</figcaption>
-</div>
+{% photos %}
+- 2024-10-16 174547.webp
+caption: The skyline of Chicago, captured from the Willis Tower.
+{% endphotos %}
 
-# <span><span style="color: #8E403A;"> Chicago River </span>
+# Chicago River
+{: id="-chicago-river-"}
 
-## <span style="color: gray;"> Introduction </span>
+## Introduction
+{: id="-introduction-"}
 
 The Chicago River refers to a network of rivers and waterways running through the Chicago metropolitan area. It consists mainly of three parts: the North Branch, the South Branch, and the Main Stem. Including its major tributaries, the river system stretches about 156 miles (approximately 251 kilometers) in total.
 
@@ -67,25 +75,12 @@ The Main Stem flows eastward into Lake Michigan, while the North Branch connects
 
 Spanning the entire metropolitan region, the Chicago River has long been a vital part of the city’s development, shaping its geography, commerce, and infrastructure.
 
-<div class="map-desktop" style="text-align: center;margin-bottom: 1.5em">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d56530.046779693985!2d-87.63987213319413!3d41.8714625153871!3m2!1i1024!2i768!4f13.1!5e0!3m2!1szh-CN!2sus!4v1743992875439!5m2!1szh-CN!2sus" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em;">Chicago River map. Its North Branch, South Branch, and Main Stem correspond to the three waterways in the "Y"-shaped channel near downtown Chicago.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/mmTn51sRMyiDVLHRA" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Chicago River Tour/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Chicago River Overview</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="chicago-river-overview" %}
 
 Although the Chicago River is not particularly long, it has played a crucial role in the city’s history. By linking Lake Michigan—one of the Great Lakes—with the Mississippi River, the second-longest river in the United States, it became a vital waterway between the Lake Michigan region and the south-central parts of the country. This connection greatly accelerated Chicago’s rise as a major commercial hub of the Midwest.
 
-### <span style="color: gray;"> The Reverse of the Flow </span>
+### The Reverse of the Flow
+{: id="-the-reverse-of-the-flow-"}
 
 Before the mid-19th century, the Chicago River flowed slowly from the plains west of Chicago toward Lake Michigan. Its sluggish current made it difficult for the river to naturally flush and renew itself, which led to severe water pollution. During periods of bad weather, large amounts of sewage would flow directly into the river and the lake, further worsening both water contamination and water shortages in the Chicago metropolitan area.
 
@@ -95,29 +90,24 @@ When completed in 1900, this ambitious project permanently reversed the flow of 
 
 In 1999, the American Society of Civil Engineers named the river reversal project and its water management system a Civil Engineering Monument of the Millennium, recognizing it as one of the most significant engineering achievements in modern history.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/chronologyofcanal1900.webp" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/chronologyofcanal1900.webp" alt="" style="max-width: 80%; height: auto;}">
-  </a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1em;">Milestones from the plan of the project to its final complete. Credit: <a href="https://chicagology.com/harbor/riverreversal/" class="custom-link-3">https://chicagology.com/harbor/riverreversal/.</a></figcaption>
-</div>
+{% photos type="diagram" %}
+- chronologyofcanal1900.webp
+caption: Milestones from the plan of the project to its final complete. Credit: <a href="https://chicagology.com/harbor/riverreversal/">https://chicagology.com/harbor/riverreversal/.</a>
+{% endphotos %}
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/chicagosanitaryandshipcanalmap.jpg" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/chicagosanitaryandshipcanalmap.jpg" alt="" style="max-width: 100%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1em;">The map of the Chicago river. Credit: <a href="https://chicagology.com/harbor/riverreversal/." class="custom-link-3">https://chicagology.com/harbor/riverreversal/</a>.</figcaption>
-</div>
+{% photos type="diagram" %}
+- chicagosanitaryandshipcanalmap.jpg
+caption: The map of the Chicago river. Credit: <a href="https://chicagology.com/harbor/riverreversal/.">https://chicagology.com/harbor/riverreversal/</a>.
+{% endphotos %}
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/canal.jpg" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/canal.jpg" alt="" style="max-width: 90%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1em;">The canal lock located in Lockport. Credit: <a href="https://www.thedesplaines.com/?page_id=364" class="custom-link-3">https://www.thedesplaines.com/?page_id=364.</a></figcaption>
-</div>
+{% photos %}
+- canal.jpg
+caption: The canal lock located in Lockport. Credit: <a href="https://www.thedesplaines.com/?page_id=364">https://www.thedesplaines.com/?page_id=364.</a>
+{% endphotos %}
 
 
-## <span style="color: gray;"> The Architectural Tour on the Chicago River </span>
+## The Architectural Tour on the Chicago River
+{: id="-the-architectural-tour-on-the-chicago-river-"}
 
 If someone comes to visit but only has half a day before leaving, I would immediately take them to the docks along the river for a cruise. Whether it’s the architects’ shared vision or simply the river’s prime location, nearly all of Chicago’s iconic buildings and landmarks line its banks, making a boat tour one of the best ways to see the city.
 
@@ -125,37 +115,21 @@ In just a short 90-minute cruise weaving through towering skyscrapers, passenger
 
 The following buildings are introduced in roughly the order they appear along the route of a boat tour departing from the east side of the DuSable Bridge.
 
-### <span class="my-custom-color_1"> The Wrigley Building <img src="/assets/images/Travel/Chicago River Tour/Mars Brand Logos Web Confectionery Doublemint Large_0_0_0_0.png" alt="" style="max-width: 6%; height: auto;}"> </span>
+### The Wrigley Building <img src="/assets/images/Travel/Chicago River Tour/Mars Brand Logos Web Confectionery Doublemint Large_0_0_0_0.png" alt="" style="max-width: 6%; height: auto;}">
+{: id="-the-wrigley-building--"}
 
 The Wrigley Building is located at 400–410 North Michigan Avenue in Chicago, on the northwest corner of the Michigan Avenue Bridge and at the intersection of the Chicago River and the city’s renowned “<a href="https://www.google.com/search?q=The+Magnificent+Mile&oq=The+Magnificent+Mile&gs_lcrp=EgRlZGdlKgkIABBFGDkYgAQyCQgAEEUYORiABDIGCAEQABgeMgYIAhAAGB4yBggDEAAYHjIGCAQQABgeMgYIBRAAGB4yBggGEAAYHjIGCAcQABge0gEHMTI3ajBqMagCALACAA&sourceid=chrome&ie=UTF-8" class="custom-link-3">The Magnificent Mile</a>.” Around 1910, <span class="custom-link-3">William Wrigley Jr.</span>, the founder of the Wrigley Company, decided to build this skyscraper in Chicago as the company’s headquarters. Construction began in 1920 and consisted of two sections: the South Tower and the North Tower. The South Tower was completed in 1921, and the North Tower was completed in 1924. The building’s design was inspired by the bell tower of the Seville Cathedral in Spain and the architectural style of the Renaissance in France. All six façades of each tower are clad in a distinctive bright white terra cotta. In the World's Columbian Exposition held in Chicago in 1893, the city earned the nickname “White City,” which is said to have inspired William Wrigley Jr. when envisioning the building’s exterior.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/Wrigley_Building_1.webp" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/Wrigley_Building_1.webp" alt="" style="max-width: 90%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">The Wrigley Building. Credit: <a href="https://en.wikipedia.org/wiki/Wrigley_Building" class="custom-link-3">https://en.wikipedia.org/wiki/Wrigley_Building</a>.</figcaption>
-</div>
+{% photos %}
+- Wrigley_Building_1.webp
+caption: The Wrigley Building. Credit: <a href="https://en.wikipedia.org/wiki/Wrigley_Building">https://en.wikipedia.org/wiki/Wrigley_Building</a>.
+{% endphotos %}
 
 The Wrigley Building is no longer the headquarters of the Wrigley Company. The company sold the building in 2010, and it has since become a mixed-use office building housing offices, hotels, restaurants, and retail spaces.
 
 Located in the heart of Chicago's bustling commercial district, the Wrigley Building is a staple in the photo albums of nearly everyone who has visited Chicago and strolled through downtown. In 2012, it was designated as one of Chicago's landmarks.
 
-<div class="map-desktop" style="text-align: center;margin-bottom: 1.5em">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d883.033891620474!2d-87.62437441783523!3d41.8894130667085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2caea511689f%3A0x7d92d3215f6863d5!2sThe%20Wrigley%20Building!5e0!3m2!1szh-CN!2sus!4v1744083445081!5m2!1szh-CN!2sus" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">The Wrigley Building on the map.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/nzrDSDAaWw3w31jC6" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Chicago River Tour/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">The Wrigley Building</div>
-      <div class="map-card-address">400-410 N Michigan Ave, Chicago, IL 60611</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="the-wrigley-building" %}
 
 
 
@@ -174,16 +148,15 @@ Located in the heart of Chicago's bustling commercial district, the Wrigley Buil
   </p>
 </blockquote>
 
-### <span class="my-custom-color_1"> Marina City </span>
+### Marina City
+{: id="-marina-city-"}
 
 Marina City is located at 300 N State St, 60654, on the north bank of the Chicago River. It has a unique corn cob-like appearance, making it easily recognizable at a glance. However, Marina City's uniqueness goes far beyond its appearance. Marina City consists of two "cities" that are almost identical in appearance and internal structure. They were designed by architect Bertrand Goldberg in 1959 and finally completed in 1969. When designing this building, Bertrand Goldberg based it on a very avant-garde idea at the time: a city within a city. That is, the building is not simply used as a residence or office building, but is able to fully support all the most basic facilities of a city and have the basic functions of a city. This idea was later realized in the construction of Marina City. The bottom 19 floors of any "city" in Marina City are spiral parking lots, providing parking spaces for residents within the "city". Floors 20-60 are residential areas, including residents' rooms, supermarkets and pharmacies, restaurants, bars, swimming pools, gyms, and more. The 61st floor is an open panoramic observation deck. The underground of the "city" is a large dock for mooring yachts of residents or visitors.
 
-<div style="text-align: center;">
-    <a href="/assets/images/Travel/Chicago River Tour/Marina_City,_Chicago,_Illinois,_Estados_Unidos,_2012-10-20,_DD_01.webp" target="_blank">
-    <img src="/assets/images/Travel/Chicago River Tour/Marina_City,_Chicago,_Illinois,_Estados_Unidos,_2012-10-20,_DD_01.webp" alt="Click to view larger image" style="max-width: 40%; height: auto;">
-</a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">Marina City. Credit: <a href="https://en.wikipedia.org/wiki/Marina_City" class="custom-link-3">https://en.wikipedia.org/wiki/Marina_City</a>.</figcaption>
-</div>
+{% photos %}
+- Marina_City,_Chicago,_Illinois,_Estados_Unidos,_2012-10-20,_DD_01.webp
+caption: Marina City. Credit: <a href="https://en.wikipedia.org/wiki/Marina_City">https://en.wikipedia.org/wiki/Marina_City</a>.
+{% endphotos %}
 
 The concept of a “city within a city” envisioned by Bertrand Goldberg was rooted in the phenomenon of <a href="https://en.wikipedia.org/wiki/White_flight" class="custom-link-3">“White flight”</a>, which became prevalent in certain American cities during the 1950s and 1960s. At that time, the United States was experiencing a surge of both domestic and international migration, with large numbers of African Americans, Mexican Americans, and immigrants from overseas moving into northern cities. Due to racial tensions, social hierarchies, and disparities in resource allocation, many white Americans of European descent chose to leave the cities and relocate to surrounding suburbs or even rural areas.
 
@@ -191,22 +164,7 @@ The phenomenon of White flight was a key factor in the Suburbanization and Urban
 
 Due to its unique appearance and interior structure, Marina City went on to inspire many subsequent buildings, including The Corinthian in Manhattan, and has frequently appeared in literature and film works set in Chicago. In 2016, Marina City was officially designated as a Chicago Landmark.
 
-<div class="map-desktop" style="text-align: center;margin-bottom: 1.5em">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.20329031507!2d-87.63116137328014!3d41.88848491476284!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cb1d258ab5b%3A0x44f88e8b932916f2!2sMarina%20City!5e0!3m2!1szh-CN!2sus!4v1744251516175!5m2!1szh-CN!2sus" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">Marina City on the map.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/kAwHFbBrSgD7K54H6" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Chicago River Tour/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Marina City</div>
-      <div class="map-card-address">300 N State St, Chicago, IL 60654</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="marina-city" %}
 
 
 <blockquote>
@@ -224,7 +182,8 @@ Due to its unique appearance and interior structure, Marina City went on to insp
   </p>
 </blockquote>
 
-### <span class="my-custom-color_1"> Merchandise Mart, or The Mart </span>
+### Merchandise Mart, or The Mart
+{: id="-merchandise-mart-or-the-mart-"}
 
 Located at 222 W Merchandise Mart Plaza, 60654—right at the Y-shaped junction of the Chicago River—the Merchandise Mart is an enormous commercial complex in Chicago. The building houses a wide variety of facilities related to business activities, including retail shops, warehouses, and shopping plazas.
 
@@ -234,40 +193,21 @@ Constructing such a colossal structure was by no means an easy feat. Massive bar
 
 From the groundbreaking of the Merchandise Mart in 1928 to its completion in 1930, the project consumed 29 million bricks, 40 miles (64 km) of piping, 380 miles (610 km) of wiring, 3.1 million cubic meters of concrete, 5,700 cubic meters of stone, and 60,000 tons of steel. Upon completion, the building featured 4,000 windows and as many as 30 elevators. In total, about 5,700 workers were directly involved in its construction, which cost more than 26 million U.S. dollars at the time.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/Merchandise_Mart_080405.webp" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/Merchandise_Mart_080405.webp" alt="" style="max-width: 90%; height: auto;}">
-  </a>
-  <figcaption style="margin-top: 1em;">The Mart. Credit: <a href="https://en.wikipedia.org/wiki/Merchandise_Mart#" class="custom-link-3">https://en.wikipedia.org/wiki/Merchandise_Mart#</a>.</figcaption>
-</div>
+{% photos %}
+- Merchandise_Mart_080405.webp
+caption: The Mart. Credit: <a href="https://en.wikipedia.org/wiki/Merchandise_Mart#">https://en.wikipedia.org/wiki/Merchandise_Mart#</a>.
+{% endphotos %}
 
 The Merchandise Mart was designed in the Art Deco style, with both its exterior and interior showcasing exquisite detailing. Art Deco was a highly popular architectural style in the first half of the 20th century, characterized by geometric patterns, ornamental detailing, and symmetrical forms.
 
 Some of the most iconic buildings that adopted the Art Deco style include the Chrysler Building, the Empire State Building, and the Rockefeller Center in New York; the Palais de la Porte Dorée in France; and the Shanghai Tower and Peace Hotel in Shanghai, China.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/2023-10-22 115728.webp" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/2023-10-22 115728.webp" alt="" style="max-width: 90%; height: auto;}">
-  </a>
-  <figcaption style="margin-top: 1em;margin-bottom: 1.5em;">A close-up view of the Merchandise Mart.</figcaption>
-</div>
+{% photos %}
+- 2023-10-22 115728.webp
+caption: A close-up view of the Merchandise Mart.
+{% endphotos %}
 
-<div class="map-desktop" style="text-align: center;margin-bottom: 1.5em">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.206793365386!2d-87.63802472354905!3d41.88840957124053!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cb6e328686d%3A0x43f86a8214e286bb!2sTHE%20MART!5e0!3m2!1szh-CN!2sus!4v1744394988412!5m2!1szh-CN!2sus" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">The Merchandise Mart on the map.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/iJiMmqPG27qKA1LJ8" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Chicago River Tour/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Merchandise Mart</div>
-      <div class="map-card-address">222 W Merchandise Mart Plaza, Chicago, IL, 60654</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="merchandise-mart" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -281,20 +221,20 @@ Some of the most iconic buildings that adopted the Art Deco style include the Ch
   </p>
 </blockquote>
 
-### <span class="my-custom-color_1"> Movable Bridges </span>
+### Movable Bridges
+{: id="-movable-bridges-"}
 
 When introducing the architecture of a city, bridges generally do not take center stage. However, this is not the case in Chicago. Due to the presence of the Chicago River, the bridges spanning its banks have left a significant mark on the city's history and have gradually become one of its symbols.
 
 Unlike the typical bridges we see, most of the bridges over the Chicago River are movable. This does not mean that the bridge can freely move along the river to where it is needed, but rather that it can be "lifted" or "lowered" when necessary to allow boats to pass underneath.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/Madison_Street_Bridge.webp" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/Madison_Street_Bridge.webp" alt="" style="max-width: 90%; height: auto;}">
-  </a>
-  <figcaption style="margin-top: 1em;">The Lyric Opera Bridge on Madison Street is about to be lifted. Credit: <a href="https://en.wikipedia.org/wiki/Madison_Street_Bridge_(Chicago)" class="custom-link-3">https://en.wikipedia.org/wiki/Madison_Street_Bridge_(Chicago)</a>.</figcaption>
-</div>
+{% photos %}
+- Madison_Street_Bridge.webp
+caption: The Lyric Opera Bridge on Madison Street is about to be lifted. Credit: <a href="https://en.wikipedia.org/wiki/Madison_Street_Bridge_(Chicago)">https://en.wikipedia.org/wiki/Madison_Street_Bridge_(Chicago)</a>.
+{% endphotos %}
 
-#### <span style="color: gray;"> History </span>
+#### History
+{: id="-history-"}
 
 Although today there are numerous bridges spanning the Chicago River, making it easy to cross from one side to the other, things were quite different back in the 1820s. At that time, crossing the river was a cumbersome task. Common means of transportation included ferries and rafts.
 
@@ -306,59 +246,54 @@ Soon after, more pedestrian bridges connecting the north and south banks were bu
 
 The first railroad bridge across the Chicago River was built in 1852, also near Kinzie Street. Today, Chicago has the second-largest number of movable bridges in the world — surpassed only by Amsterdam in the Netherlands.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/chicagoriver1931.webp" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/chicagoriver1931.webp" alt="" style="max-width: 90%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em;margin-bottom: 1.5em;">The Chicago River in 1931 <span class="small-text" style="color: gray;"><em> (Where is it in today's Chicago?)</em></span>. Credit: <a href="https://chicagology.com/harbor/riverbridges/" class="custom-link-3">https://chicagology.com/harbor/riverbridges/</a>.</figcaption>
-</div>
+{% photos %}
+- chicagoriver1931.webp
+caption: The Chicago River in 1931 <span class="small-text"><em> (Where is it in today's Chicago?)</em></span>. Credit: <a href="https://chicagology.com/harbor/riverbridges/">https://chicagology.com/harbor/riverbridges/</a>.
+{% endphotos %}
 
-#### <span style="color: gray;"> How does it work? </span>
+#### How does it work?
+{: id="-how-does-it-work-"}
 
 Movable bridges are generally powered by electricity. In the 19th century, electricity was a very expensive resource. To save costs, most early bridges were designed so ingeniously that they required very little power to "lift" or "lower" the bridge. Common types of movable bridges can be roughly divided into the following categories:
 
-##### <span style="color: gray;"> Trunnion Bascule Bridge </span>
+##### Trunnion Bascule Bridge
+{: id="-trunnion-bascule-bridge-"}
 
 The trunnion bascule bridge is the most common type of movable bridge on the Chicago River today. It can be further divided into double-leaf bascule bridges and single-leaf bascule bridges, depending on whether the bridge "breaks" in the middle during operation. Regardless of the type, the basic working principle of a bascule bridge is the lever principle. Each leaf consists of the bridge deck, a central axis (trunnion), and counterweights. The weight of the counterweights is precisely controlled so that the torque they exert on the trunnion is slightly less than the torque exerted by the bridge deck. This allows the bridge deck to be "lifted" and "lowered" with minimal force. Each leaf also contains intricate mechanical structures to ensure smooth rotation of both the bridge deck and counterweights around the trunnion.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/Kinzie_Street_railroad_bridge_schematic.png" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/Kinzie_Street_railroad_bridge_schematic.png" alt="" style="max-width: 90%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em;">The illustration of a bascule bridge's working principle. Cwt. means counterweight. Credit: <a href="https://en.m.wikipedia.org/wiki/Kinzie_Street_railroad_bridge#" class="custom-link-3">https://en.m.wikipedia.org/wiki/Kinzie_Street_railroad_bridge#</a>.</figcaption>
-</div>
+{% photos type="diagram" %}
+- Kinzie_Street_railroad_bridge_schematic.png
+caption: The illustration of a bascule bridge's working principle. Cwt. means counterweight. Credit: <a href="https://en.m.wikipedia.org/wiki/Kinzie_Street_railroad_bridge#">https://en.m.wikipedia.org/wiki/Kinzie_Street_railroad_bridge#</a>.
+{% endphotos %}
 
-##### <span style="color: gray;"> Center Pier Swing Bridge </span>
+##### Center Pier Swing Bridge
+{: id="-center-pier-swing-bridge-"}
 
 As the name suggests, this type of bridge operates by rotating the entire bridge deck around a central pier. When the bridge deck rotates to be parallel with the river channel, boats can pass through. Due to the significant space requirements for this type of bridge (it needs a central pier that can support the weight and rotation, as well as enough remaining river channel width after rotation for boats to pass), it is not common in the downtown area of the Chicago River.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/Center_Pier_Swing_Bridge.png" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/Center_Pier_Swing_Bridge.png" alt="" style="max-width: 90%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em;">The center pier swing bridge on State Street in 1889. Credit: <a href="http://www.encyclopedia.chicagohistory.org/pages/10789.html" class="custom-link-3">http://www.encyclopedia.chicagohistory.org/pages/10789.html</a>.</figcaption>
-</div>
+{% photos %}
+- Center_Pier_Swing_Bridge.png
+caption: The center pier swing bridge on State Street in 1889. Credit: <a href="http://www.encyclopedia.chicagohistory.org/pages/10789.html">http://www.encyclopedia.chicagohistory.org/pages/10789.html</a>.
+{% endphotos %}
 
-##### <span style="color: gray;"> Scherzer Rolling Lift Bridge </span>
+##### Scherzer Rolling Lift Bridge
+{: id="-scherzer-rolling-lift-bridge-"}
 
 Named after its inventor William D. Scherzer, the Scherzer rolling lift bridge operates similarly to a bascule bridge, but replaces the lever mechanism with large rolling discs. The advantage of the Scherzer rolling lift bridge is its high reliability and low likelihood of failure, while the disadvantage is the need for a larger space to accommodate the rolling discs.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/scherzeradvertisement.jpg" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/scherzeradvertisement.jpg" alt="" style="max-width: 90%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">Advertisement for the Scherzer rolling lift bridge in 1889. Credit: <a href="https://chicagology.com/harbor/riverbridges/" class="custom-link-3">https://chicagology.com/harbor/riverbridges/</a>.</figcaption>
-</div>
+{% photos %}
+- scherzeradvertisement.jpg
+caption: Advertisement for the Scherzer rolling lift bridge in 1889. Credit: <a href="https://chicagology.com/harbor/riverbridges/">https://chicagology.com/harbor/riverbridges/</a>.
+{% endphotos %}
 
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/HMS-Hall-of-Fame-William-Scherzer.jpg" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/HMS-Hall-of-Fame-William-Scherzer.jpg" alt="" style="max-width: 90%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em;">Scherzer rolling lift bridge on the Chicago River. Credit: <a href="https://heavymovablestructures.org/wp-content/uploads/2021/02/HMS-Hall-of-Fame-William-Scherzer.pdf" class="custom-link-3">https://heavymovablestructures.org/wp-content/uploads/2021/02/HMS-Hall-of-Fame-William-Scherzer.pdf</a>.</figcaption>
-</div>
+{% photos %}
+- HMS-Hall-of-Fame-William-Scherzer.jpg
+caption: Scherzer rolling lift bridge on the Chicago River. Credit: <a href="https://heavymovablestructures.org/wp-content/uploads/2021/02/HMS-Hall-of-Fame-William-Scherzer.pdf">https://heavymovablestructures.org/wp-content/uploads/2021/02/HMS-Hall-of-Fame-William-Scherzer.pdf</a>.
+{% endphotos %}
 
-#### <span style="color: gray;"> Bridge Tender </span>
+#### Bridge Tender
+{: id="-bridge-tender-"}
 
 <em>"The tramp, the wharf rat, and the river pirate are [the bridge tender’s] neighbors." -Chicago Tribune, 1896 </em>
 
@@ -366,16 +301,15 @@ To this day, near many important movable bridges in Chicago, you can find a smal
 
 There are currently 70 Bridge Tender Houses in Chicago, distributed along the three main branches of the Chicago River. Bridge tenders used to stay in these houses day and night, monitoring the condition of the bridges. However, with the passage of time, major commercial ships heading to Chicago no longer enter the inner Chicago River but dock at the Port of Chicago, significantly reducing the working hours of bridge tenders. Today, only 7 Bridge Tender Houses are staffed 24 hours a day, while most are unstaffed more than 95% of the year, with bridge tenders only arriving at these houses on specific dates when the bridges need to be "lifted."
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/Bridge_Tender_House.webp" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/THP-map-01.webp" alt="" style="max-width: 90%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">The location of existing Bridge Tender Houses along the Chicago River. Credit: <a href="https://www.tenderhouseproject.com/chicagobridgehouses" class="custom-link-3">https://www.tenderhouseproject.com/chicagobridgehouses</a>.</figcaption>
-</div>
+{% photos type="diagram" %}
+- THP-map-01.webp
+caption: The location of existing Bridge Tender Houses along the Chicago River. Credit: <a href="https://www.tenderhouseproject.com/chicagobridgehouses">https://www.tenderhouseproject.com/chicagobridgehouses</a>.
+{% endphotos %}
 
 For more stories about bridge tenders and Bridge Tender Houses, please visit <a href="https://www.tenderhouseproject.com/chicagobridgehouses" class="custom-link-3">https://www.tenderhouseproject.com/chicagobridgehouses</a>.
 
-#### <span style="color: gray;"> Kinzie Street Railroad Bridge </span>
+#### Kinzie Street Railroad Bridge
+{: id="-kinzie-street-railroad-bridge-"}
 
 If you take a boat tour along the Chicago River, you’ll likely notice a bridge on the North Branch that is almost always in the “raised” position — the Kinzie Street Railroad Bridge. Built in 1908, it is a single-leaf bascule bridge. When it was completed, it was the largest and heaviest bascule bridge in the world. It once served as a spur of the Union Pacific Railroad, providing rail service to the many companies and factories along the east bank of the North Branch.
 
@@ -383,33 +317,17 @@ As transportation infrastructure in the city became more developed, the efficien
 
 Today, you can still see remnants of the old railroad tracks on both sides of the bridge. Although it stays “raised” most of the time, it is lowered once a year for routine inspection. <span class="small-text" style="color: gray;"><em>Will you be lucky enough to witness that rare moment?</em></span>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/KinzieStRRBrdg08.jpg" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/KinzieStRRBrdg08.jpg" alt="" style="max-width: 90%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">Kinzie Street Railroad Bridge. Credit: <a href="https://en.wikipedia.org/wiki/Kinzie_Street_railroad_bridge#" class="custom-link-3">https://en.wikipedia.org/wiki/Kinzie_Street_railroad_bridge#</a>.</figcaption>
-</div>
+{% photos %}
+- KinzieStRRBrdg08.jpg
+caption: Kinzie Street Railroad Bridge. Credit: <a href="https://en.wikipedia.org/wiki/Kinzie_Street_railroad_bridge#">https://en.wikipedia.org/wiki/Kinzie_Street_railroad_bridge#</a>.
+{% endphotos %}
 
-#### <span style="color: gray;"> Afterword </span>
+#### Afterword
+{: id="-afterword-"}
 
 There are many stories and people related to the bridges over the Chicago River throughout history. If you are interested in them, you might want to visit the <a href="https://www.chicagoriver.org/programs/education-and-outreach/mccormick-bridgehouse-chicago-river-museum" class="custom-link-3">McCormick Bridgehouse & Chicago River Museum</a> located in downtown Chicago.
 
-<div class="map-desktop" style="text-align: center;margin-bottom: 1.5em">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.2022186186614!2d-87.62723192328012!3d41.88850796476136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2caec38f3099%3A0x8d893967f1929d0!2sMcCormick%20Bridgehouse%20%26%20Chicago%20River%20Museum!5e0!3m2!1szh-CN!2sus!4v1744500110206!5m2!1szh-CN!2sus" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">McCormick Bridgehouse & Chicago River Museum on the map.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/dwhmZKPSk2kM4mJ48" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Chicago River Tour/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">McCormick Bridgehouse & Chicago River Museum</div>
-      <div class="map-card-address">99 Chicago Riverwalk, Chicago, IL 60601</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="mccormick-bridgehouse-chicago-river-museum" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -423,18 +341,17 @@ There are many stories and people related to the bridges over the Chicago River 
   </p>
 </blockquote>
 
-### <span class="my-custom-color_1"> 150 N Riverside Plaza </span>
+### 150 N Riverside Plaza
+{: id="-150-n-riverside-plaza-"}
 
 150 N Riverside Plaza, built in 2017, is located on the west bank of the South Branch of the Chicago River. Like the Chicago Merchandise Mart, it is also situated at the "Y" shaped confluence of the Chicago River. Standing at 229 meters tall, 150 N Riverside Plaza is a modern skyscraper in Chicago.
 
 What makes 150 N Riverside Plaza unique is its design. The entire building is very slender, and to save on foundation space, the building is narrower at the base and wider at the top. The foundation's footprint is only about 25% of the footprint of the wider upper portion.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/150_North_Riverside,_Wolf_Point,_Chicago.jpg" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/150_North_Riverside,_Wolf_Point,_Chicago.jpg" alt="" style="max-width: 90%; height: auto;}">
-  </a>
-  <figcaption style="text-align: center; margin-top: 1em; margin-bottom: 1.5em;">150 N Riverside Plaza, the entire building<br>is narrower at the base and <br>wider at the top.</figcaption>
-</div>
+{% photos %}
+- 150_North_Riverside,_Wolf_Point,_Chicago.jpg
+caption: 150 N Riverside Plaza, the entire building<br>is narrower at the base and <br>wider at the top.
+{% endphotos %}
 
 Tall buildings are usually sensitive to strong winds, as the wind pressure can cause them to sway, which may affect the activities of people inside and, in severe cases, even threaten the structural safety of the entire building. This effect becomes more noticeable as a building becomes taller and more slender.
 
@@ -442,22 +359,7 @@ For the building at 150 N Riverside Plaza, its unique design required the design
 
 Tuned mass dampers are commonly used in tall buildings to reduce the effects of wind. In addition to liquid-based TMDs, solid TMDs are also widely used, and they work on a similar principle. For more information about tuned mass dampers in tall buildings, you can refer to: <a href="https://en.wikipedia.org/wiki/Tuned_mass_damper" class="custom-link-3">https://en.wikipedia.org/wiki/Tuned_mass_damper</a>.
 
-<div class="map-desktop" style="text-align: center;margin-bottom: 1.5em">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.3431983752107!2d-87.63980996102148!3d41.885475689664496!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cc7ed999a0b%3A0x4fc33263be6edca3!2z5rKz5YyX6LevMTUw6Jmf!5e0!3m2!1szh-CN!2sus!4v1744763676664!5m2!1szh-CN!2sus" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">150 N Riverside Plaza on the map.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/Znjrx7RvkeexE6Ap9" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Chicago River Tour/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">150 N Riverside Plaza</div>
-      <div class="map-card-address">150 N Riverside Plaza, Chicago, IL 60606</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="150-n-riverside-plaza" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -471,37 +373,21 @@ Tuned mass dampers are commonly used in tall buildings to reduce the effects of 
   </p>
 </blockquote>
 
-### <span class="my-custom-color_1"> Lyric Opera of Chicago </span>
+### Lyric Opera of Chicago
+{: id="-lyric-opera-of-chicago-"}
 
 The Chicago Opera House is located at 20 N Wacker Drive, Chicago, IL 60606. It was built in 1929 on the east bank of the North Branch of the Chicago River and has stood for nearly a century. When it was first constructed, it served as the home of the Chicago Civic Opera. However, the company went bankrupt during the Great Depression. After several bankruptcies and reorganizations, it was reestablished and renamed the Lyric Opera of Chicago in 1954. Since then, the Chicago Opera House has remained the headquarters of the Lyric Opera of Chicago.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/Civic_Opera_House_060528.jpg" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/Civic_Opera_House_060528.jpg" alt="" style="max-width: 90%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em;">The exterior of the Chicago Opera House (rear view). Credit: <a href="https://en.wikipedia.org/wiki/Civic_Opera_Building" class="custom-link-3">https://en.wikipedia.org/wiki/Civic_Opera_Building</a>.</figcaption>
-</div>
+{% photos %}
+- Civic_Opera_House_060528.jpg
+caption: The exterior of the Chicago Opera House (rear view). Credit: <a href="https://en.wikipedia.org/wiki/Civic_Opera_Building">https://en.wikipedia.org/wiki/Civic_Opera_Building</a>.
+{% endphotos %}
 
 The construction of the Chicago Opera House was initially proposed by Samuel Insull, the president of the Commonwealth Edison Company in the Chicago area. Samuel Insull commissioned the architectural firm Graham, Anderson, Probst & White <span class="small-text" style="color: gray;"><em>(has this firm appeared somewhere before?)</em></span> to design and build the Chicago Opera House. The building consists of a main tower and two subsidiary towers, with the main tower standing 45 stories tall and the two subsidiary towers each 22 stories tall. The interior design of the Chicago Opera House features Art Deco elements, with meticulous attention to detail in every door, window, beam, and load-bearing column. The overall style is artistic and classical, befitting its function as a theater. The main auditorium has 3,563 seats, making it the second-largest theater in North America, after the Metropolitan Opera House in New York. Throughout the 20th century, many renowned opera singers from around the world chose the Chicago Opera House as the venue for their North American debuts. For a list of these performers, see <a href="https://en.wikipedia.org/wiki/Lyric_Opera_of_Chicago" class="custom-link-3">https://en.wikipedia.org/wiki/Lyric_Opera_of_Chicago</a>.
 
 The first opera performed in Chicago was "La sonnambula" in 1850, but the exact venue is unknown. The city's first opera house was built in 1865 but was destroyed in the Great Chicago Fire just six years later. The second opera house in Chicago was the Auditorium Building on South Michigan Avenue, completed in 1889 and still standing today. The Chicago Opera House is the third opera house in the city.
 
-<div class="map-desktop" style="text-align: center;margin-bottom: 1.5em">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5940.9783486303795!2d-87.6399726232803!3d41.88233576514791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cb8925e8fe5%3A0x1a7ed21598ee5c97!2z6Iqd5Yqg5ZOl5q2M5Ymn6Zmi!5e0!3m2!1szh-CN!2sus!4v1744771089820!5m2!1szh-CN!2sus" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">The Chicago Opera House on the map.</figcaption>
-</div>
-
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/ZeWpm2U1DzNrCWHu7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Chicago River Tour/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Chicago Opera House</div>
-      <div class="map-card-address">20 N Wacker Dr, Chicago, IL 60606</div>
-    </div>
-  </a>
-</div>
+{% include place-map.html id="chicago-opera-house" %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -519,47 +405,31 @@ The first opera performed in Chicago was "La sonnambula" in 1850, but the exact 
   </p>
 </blockquote>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/2023-10-22 121300.webp" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/2023-10-22 121300.webp" alt="" style="max-width: 90%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">The back of the Chicago Opera House, with the word "BVILDING" clearly visible.</figcaption>
-</div>
+{% photos %}
+- 2023-10-22 121300.webp
+caption: The back of the Chicago Opera House, with the word "BVILDING" clearly visible.
+{% endphotos %}
 
 
-### <span class="my-custom-color_1"> Willis Tower </span> <img src="/assets/images/Travel/Chicago River Tour/Willis_Tower_logo.png" alt="" style="max-width: 12%; height: auto;">
+### Willis Tower  <img src="/assets/images/Travel/Chicago River Tour/Willis_Tower_logo.png" alt="" style="max-width: 12%; height: auto;">
+{: id="-willis-tower--"}
 
-#### <span style="color: gray;"> Introduction </span>
+#### Introduction
+{: id="-introduction--1"}
 
 Willis Tower is located on the east bank of the south branch of the Chicago River, at 233 S Wacker Dr, Chicago, IL 60606. The building occupies an entire city block, surrounded by Franklin Street, Jackson Boulevard, Wacker Drive, and Adams Street. It was built in 1973. When it was completed, it was named Sears Tower after Sears, Roebuck and Co., which was headquartered there. In 1994, Sears sold the skyscraper and moved its headquarters out of Chicago. In 2009, the naming rights were acquired by Willis Group, and the building was renamed Willis Tower.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/2024-10-13 185904.jpg" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/2024-10-13 185904.jpg" alt="" style="max-width: 70%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">Willis Tower, photographed on October 13, 2024, during the Chicago River Tour with Leo.</figcaption>
-</div>
+{% photos %}
+- 2024-10-13 185904.jpg
+caption: Willis Tower, photographed on October 13, 2024, during the Chicago River Tour with Leo.
+{% endphotos %}
 
 Willis Tower stands at a total height of 1,451 feet (approximately 442.3 meters) and comprises 108 floors above ground and 3 floors below ground. When it was completed in 1973, it was the tallest building in the world and held this record for an impressive 25 years until it was surpassed by the Petronas Twin Towers in Kuala Lumpur in 1998.
 
-<div class="map-desktop" style="text-align: center;margin-bottom: 1.5em">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5941.299612949914!2d-87.63848982328044!3d41.878880365364374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cbee269fbbb%3A0x10f6dce5eb88c7d!2z6Z-m6I6x6ZuG5Zui5aSn5Y6m!5e0!3m2!1sen!2sus!4v1749880882625!5m2!1sen!2sus" width="960" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">Willis Tower on the map.</figcaption>
-</div>
+{% include place-map.html id="willis-tower" %}
 
-<div class="map-card">
-  <a href="https://maps.app.goo.gl/hrAofC3xDSkRsGLL7" target="_blank" class="map-card-link">
-    <div class="map-card-thumbnail">
-      <img src="/assets/images/Travel/Chicago River Tour/google-map-icon_revised.png" alt="Map Thumbnail">
-    </div>
-    <div class="map-card-info">
-      <div class="map-card-title">Willis Tower</div>
-      <div class="map-card-address">233 S Wacker Dr, Chicago, IL 60606</div>
-    </div>
-  </a>
-</div>
-
-#### <span style="color: gray;"> History </span>
+#### History
+{: id="-history--1"}
 
 In the mid-20th century, at the height of Sears, Roebuck & Co.’s dominance in the U.S. retail industry, the company’s rapidly growing business and expanding scale made it clear to Sears executives that the existing headquarters, located in what was then the western suburbs of Chicago, could no longer meet the company’s needs. In 1966, the Sears board of directors decided to begin planning a new headquarters building. They commissioned the renowned architectural firm <a href="https://www.som.com/" class="custom-link-3">Skidmore, Owings & Merrill (SOM)</a> to design the new tower.
 
@@ -567,42 +437,34 @@ Based on company projections, the board planned for the new building to provide 
 
 After discussion, the board ultimately accepted this plan. At the same time, however, the board’s overly optimistic projections for Sears’ growth led them to realize that, under this design, the new headquarters would be unexpectedly tall. On July 27, 1970, SOM announced a staggering design for a skyscraper approximately 1,450 feet tall (about 442 meters) with roughly 110 floors, which, once completed, would become the tallest building in the world (measured from ground to roof). Construction of the Sears Tower officially began in August 1970.
 
-#### <span style="color: gray;"> Bundled tube structure </span>
+#### Bundled tube structure
+{: id="-bundled-tube-structure-"}
 
-One of the most critical considerations for any skyscraper is how to support its immense weight while maintaining stability under lateral loads, including extreme weather and seismic forces. Traditional solutions include installing tuned mass dampers on upper floors (as seen in <a href="/blogs/travel/chicago-river-tour/#-%E6%B2%B3%E5%8C%97%E8%B7%AF150%E8%99%9F%E5%A4%A7%E5%8E%A6-" class="custom-link-3">150 North Riverside Plaza</a>) and incorporating hollowed-out designs on upper levels (such as The Residences at The St. Regis Chicago). However, both approaches have drawbacks: the former occupies a significant amount of interior space, affecting economic efficiency, while the latter can compromise the building’s aesthetic appeal.
+One of the most critical considerations for any skyscraper is how to support its immense weight while maintaining stability under lateral loads, including extreme weather and seismic forces. Traditional solutions include installing tuned mass dampers on upper floors (as seen in <a href="#-150-n-riverside-plaza-" class="custom-link-3">150 North Riverside Plaza</a>) and incorporating hollowed-out designs on upper levels (such as The Residences at The St. Regis Chicago). However, both approaches have drawbacks: the former occupies a significant amount of interior space, affecting economic efficiency, while the latter can compromise the building’s aesthetic appeal.
 
 To achieve the best of both worlds, SOM’s architects innovatively proposed the tube structure and bundled tube structure designs. In a tube structure, a series of closely spaced load-bearing tubes are constructed along the perimeter of the building to serve as the primary structural framework responsible for stability. These main tubes are interconnected through carefully designed structural links that provide mutual support. Inside the building, additional auxiliary tubes are installed; these are connected to the main tubes via beams and help evenly transfer the building’s weight to the perimeter tubes.
 
 Buildings employing a bundled tube structure are composed of multiple tube-structured units combined together, each with slightly different dimensions. Typically, one or two of these units reach the building’s maximum height, representing its tallest sections. Surrounding these taller units are shorter units, which not only form part of the overall structure but also help stabilize the taller units, enhancing the building’s overall structural integrity. Architects determine the specific number and arrangement of these units based on local weather conditions, soil, and other factors. The Willis Tower, for example, utilizes a bundled tube design composed of nine such units.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/Willis_Tower_tube_structure.png" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/Willis_Tower_tube_structure.png" alt="" style="max-width: 90%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">Bundled tube structure design of Willis Tower. Credit: <a href="https://en.wikipedia.org/wiki/Tube_(structure)" class="custom-link-3">https://en.wikipedia.org/wiki/Tube_(structure)</a>.</figcaption>
-</div>
+{% photos type="diagram" %}
+- Willis_Tower_tube_structure.png
+caption: Bundled tube structure design of Willis Tower. Credit: <a href="https://en.wikipedia.org/wiki/Tube_(structure)">https://en.wikipedia.org/wiki/Tube_(structure)</a>.
+{% endphotos %}
 
 Tube structure and bundled tube structure have become standard structural systems for skyscrapers since their introduction in 1970, and have been adopted by many subsequent high-rise buildings. More examples can be found at <a href="https://en.wikipedia.org/wiki/Tube_(structure)#Concrete" class="custom-link-3">https://en.wikipedia.org/wiki/Tube_(structure)#Concrete</a>.
 
-#### <span style="color: gray;"> Skydeck </span>
+#### Skydeck
+{: id="-skydeck-"}
 
 <a href="https://theskydeck.com/" class="custom-link-3">Skydeck</a> is an observation deck located inside the Willis Tower, on the 103rd floor. It is the highest indoor observation deck in the United States. From here, you can enjoy panoramic views of Chicago's cityscape in all directions.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/2024-10-16 180030.webp" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/2024-10-16 180030.webp" alt="" style="max-width: 90%; height: auto; margin-bottom: 1.5em;">
-  </a>
-  <a href="/assets/images/Travel/Chicago River Tour/2024-10-16 171337.webp" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/2024-10-16 171337.webp" alt="" style="max-width: 90%; height: auto; margin-bottom: 1.5em;">
-  </a>
-  <a href="/assets/images/Travel/Chicago River Tour/2024-10-16 180347.webp" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/2024-10-16 180347.webp" alt="" style="max-width: 90%; height: auto; margin-bottom: 1.5em;">
-  </a>
-  <a href="/assets/images/Travel/Chicago River Tour/2024-10-16 171037.webp" target="_blank">
-  <img src="/assets/images/Travel/Chicago River Tour/2024-10-16 171037.webp" alt="" style="max-width: 90%; height: auto;">
-  </a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.5em;">Photos taken at Skydeck. The four photos correspond to the east, south, west, and north directions respectively.</figcaption>
-</div>
+{% photos %}
+- 2024-10-16 180030.webp
+- 2024-10-16 171337.webp
+- 2024-10-16 180347.webp
+- 2024-10-16 171037.webp
+caption: Photos taken at Skydeck. The four photos correspond to the east, south, west, and north directions respectively.
+{% endphotos %}
 
 <blockquote>
   <p style="font-size:0.8em">
@@ -619,23 +481,22 @@ Tube structure and bundled tube structure have become standard structural system
   </p>
 </blockquote>
 
-### <span class="my-custom-color_1"> St. Regis Chicago </span>
+### St. Regis Chicago
+{: id="-st-regis-chicago-"}
 
-The St. Regis Chicago is located on the east side of the Chicago River near Lake Michigan. Built in 2020, it stands 1,198 feet (approximately 365 meters) tall with 93 floors, making it the third tallest building in Chicago, after the <a href="http://localhost:4000/blogs/travel/chicago-river-tour/#-%E9%9F%A6%E8%8E%B1%E9%9B%86%E5%9B%A2%E5%A4%A7%E5%8E%A6-willis-tower--" class="custom-link-3">Willis Tower</a> and the Trump International Hotel and Tower. It is also the tallest building constructed in Chicago in the 21st century. As the name suggests, the primary function of the St. Regis Chicago is hotel accommodation, and it is mainly operated by the St. Regis Group. The first ten floors of the St. Regis Chicago contain 192 hotel rooms, while the remaining floors are residential, with a total of 393 extraordinary lake-view residences. <span class="reveal-on-hover">Guess how much a lake-view residence costs?</span>
+The St. Regis Chicago is located on the east side of the Chicago River near Lake Michigan. Built in 2020, it stands 1,198 feet (approximately 365 meters) tall with 93 floors, making it the third tallest building in Chicago, after the <a href="#-willis-tower--" class="custom-link-3">Willis Tower</a> and the Trump International Hotel and Tower. It is also the tallest building constructed in Chicago in the 21st century. As the name suggests, the primary function of the St. Regis Chicago is hotel accommodation, and it is mainly operated by the St. Regis Group. The first ten floors of the St. Regis Chicago contain 192 hotel rooms, while the remaining floors are residential, with a total of 393 extraordinary lake-view residences. <span class="reveal-on-hover">Guess how much a lake-view residence costs?</span>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/2023-10-22 125028.webp">
-  <img src="/assets/images/Travel/Chicago River Tour/2023-10-22 125028.webp" alt="" style="max-width: 70%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">The St. Regis Chicago as seen from a boat on the Chicago River.</figcaption>
-</div>
+{% photos %}
+- 2023-10-22 125028.webp
+caption: The St. Regis Chicago as seen from a boat on the Chicago River.
+{% endphotos %}
 
-The St. Regis Chicago consists of three buildings of increasing height, with a distinctive sea-blue wavy exterior that evokes the undulating ocean. To ensure the stability of the building, it employs a buttressed core structure internally. The buttressed core structure consists of a central main load-bearing column with several wings attached to it and connected to the ground. This structure is different from the <a href="http://localhost:4000/blogs/travel/chicago-river-tour/#-%E6%B7%B7%E5%90%88%E7%AE%A1%E7%8A%B6%E7%BB%93%E6%9E%84-bundled-tube-structure-" class="custom-link-3">bundled tube structure</a>, but it is equally effective in distributing the weight of the building. The buttressed core structure inside the St. Regis Chicago has three "Y"-shaped wings with equal angles. To resist wind loads, the 83rd floor of the main tower of the St. Regis Chicago is designed as a hollow space, with no decoration, windows, or elevator stops, allowing wind to pass through and reduce wind pressure. This design decision was made by the design team after conducting wind tunnel tests during the design process.
+The St. Regis Chicago consists of three buildings of increasing height, with a distinctive sea-blue wavy exterior that evokes the undulating ocean. To ensure the stability of the building, it employs a buttressed core structure internally. The buttressed core structure consists of a central main load-bearing column with several wings attached to it and connected to the ground. This structure is different from the <a href="#-bundled-tube-structure-" class="custom-link-3">bundled tube structure</a>, but it is equally effective in distributing the weight of the building. The buttressed core structure inside the St. Regis Chicago has three "Y"-shaped wings with equal angles. To resist wind loads, the 83rd floor of the main tower of the St. Regis Chicago is designed as a hollow space, with no decoration, windows, or elevator stops, allowing wind to pass through and reduce wind pressure. This design decision was made by the design team after conducting wind tunnel tests during the design process.
 
-<div style="text-align: center;">
-  <a href="/assets/images/Travel/Chicago River Tour/2023-10-22 125731.webp">
-  <img src="/assets/images/Travel/Chicago River Tour/2023-10-22 125731.webp" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">The eastern Chicago skyline as seen from the confluence of the Chicago River and Lake Michigan. The tallest building in the image is the St. Regis Chicago.</figcaption>
-</div>
+{% photos %}
+- 2023-10-22 125731.webp
+caption: The eastern Chicago skyline as seen from the confluence of the Chicago River and Lake Michigan. The tallest building in the image is the St. Regis Chicago.
+{% endphotos %}
 
 
 <blockquote>

@@ -20,6 +20,8 @@ categories:
 tags:
   - Statistics
 layout: single
+photo_dir: "/assets/images/Academic/minimax_framework/"
+photo_type: diagram
 mathjax: true
 author_profile: true
 authors:
@@ -31,7 +33,7 @@ toc: true
 permalink: /academic-tags/minimax-framework
 ---
 
-# <span style="color: #8E403A;">Hypothesis Testing</span>
+# Hypothesis Testing
 
 ## Introduction
 
@@ -183,10 +185,9 @@ Let $\alpha = \mathbb{P} _{\theta _{0}}(T ^{\star }(X)=1)$. Then $T ^{\star }$ i
   \[
     B :=\left\{x \left\lvert\right. x \in \mathcal{X},T(x)=1\right\}.
   \]
-  <div style="text-align: center;">
-    <a href="/assets/images/Academic/minimax_framework/neyman_pearson_lemma.png">
-    <img src="/assets/images/Academic/minimax_framework/neyman_pearson_lemma.png" alt="" style="max-width: 90%; height: auto;"></a>
-  </div>
+  {% photos width="90%" dark="neyman_pearson_lemma_invert.png" alt="Rejection regions A and B in the Neyman–Pearson lemma" %}
+- neyman_pearson_lemma.png
+{% endphotos %}
   Since $T$ is a level $\alpha $ test, we know that $\displaystyle\int_{B}^{}f _{\theta _{0}}(x)dx \le \alpha =\displaystyle\int_{A}^{}f _{\theta _{0}}(x)dx$. Cancelling the common part $A \cap B$ from both sides, we have 
   \[
     \displaystyle\int_{B \cap A ^{\complement }}^{}\frac{1}{k}f _{\theta _{1}}(x)dx\overset{\text{(i)}}{\le }\displaystyle\int_{B \cap A ^{\complement }}^{}f _{\theta _{0}}(x)dx\le \displaystyle\int_{A \cap B ^{\complement }}^{}f _{\theta _{0}}(x)dx \overset{\text{(i)}}{\le } \displaystyle\int_{A \cap B ^{\complement }}^{}\frac{1}{k}f _{\theta _{1}}(x)dx,
@@ -206,11 +207,10 @@ Let $\alpha = \mathbb{P} _{\theta _{0}}(T ^{\star }(X)=1)$. Then $T ^{\star }$ i
 
 We have Type I and Type II errors to evaluate the performance of a testing function. However, we are still not satisfied with these mere two numbers. Is there any way to illustrate a testing function more intuitively and visually? In this view, the <em >receiver operating characteristic</em> (ROC) curve is a good choice! However, the ROC curve is not applied to a single testing function, but rather a family of them. Typically, a testing function is <em >fixed</em> somehow, meaning that we have a raw function inside the testing function and a threshold $c$ to determine the final decision. For example, in the Neyman--Pearson lemma, the raw function is the likelihood function $L(X)$, and the threshold is $k$. In this way, the Type I and II errors are fixed. In the ROC curve, instead, we give the testing function "more freedom" by allowing the threshold to vary. These, definitely, will change the Type I and II errors. If we draw the plot of the Type I error (x-axis) and the power under $H _{1}$ (y-axis) as the threshold varies, this is the ROC curve!
 
-<div style="text-align: center;">
-  <a href="/assets/images/Academic/minimax_framework/Gemfile.svg">
-  <img src="/assets/images/Academic/minimax_framework/Gemfile.svg" alt="" style="max-width: 60%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">The ROC curve. Credit: <a href="https://en.wikipedia.org/wiki/Receiver_operating_characteristic" class="custom-link-3">https://en.wikipedia.org/wiki/Receiver_operating_characteristic </a>.</figcaption>
-</div>
+{% photos width="60%" %}
+- Gemfile.svg
+caption: The ROC curve. Credit: <a href="https://en.wikipedia.org/wiki/Receiver_operating_characteristic">https://en.wikipedia.org/wiki/Receiver_operating_characteristic </a>.
+{% endphotos %}
 
 The x-axis of the plot is the "false positive rate", which means "among all of the cases in $H _{0}$, how many are wrongly detected as $H _{1}$?", which is exactly the Type I error; the y-axis is "among all of the cases in $H _{1}$, how many are correctly concluded?", which is $1-\text{Type II error}$. The line connecting $(0,0)$ and $(1,1)$ represents the random guess (since we are guessing randomly, the probability of concluding $H _{1}$ is the same under both $H _{0}$ and $H _{1}$). The very left top corner represents the perfect test, which has zero Type I and Type II errors. This perfect test, however, rarely exists. As long as any $\mathbb{P}$ in $H _{0}$ and $\mathbb{Q}$ in $H _{1}$ has positive total variation distance, i.e., $\max\limits _{\mathbb{P}\in H _{0},\mathbb{Q}\in H _{1}}\text{TV}(\mathbb{P},\mathbb{Q})>0$, then such perfect test does not exist. In this plot, every curve starts at $(0,0)$ (representing that it never rejects $H _{0}$, and therefore cannot correctly detect any case in $H _{1}$ either), and ends at $(1,1)$ (representing that it always rejects $H _{0}$, and therefore wrongly rejects all the cases in $H _{0}$). Additionally, the closer the curve is to the top left corner, the better the testing function is. If one curve is always above another curve, then the testing function corresponding to the upper curve is better than the other one. The area under the curve (AUC) is roughly a summary of the performance of the testing function. An area close to $1$ means that the testing function is very accurate, while an area close to $0.5$ means that the testing function is as bad as random guess. These properties of ROC can be easily verified by the definition of the ROC curve and the plot.
 
@@ -337,7 +337,7 @@ I.e., $T$ has smaller Type II error than $T ^{\prime}$ for any $\theta > \theta 
 
 <span class="small-text" style="color: gray;">There is a symmetric version of the theorem above about the testing problem $H _{0}:\theta \ge \theta _{0}$ and $H _{1}:\theta < \theta _{0}$, can you think of it? Which conditions do you require?</span>
 
-# <span style="color: #8E403A;">Minimax Framework</span>
+# Minimax Framework
 
 ## Minimax Risk
 
@@ -366,11 +366,10 @@ In this section, let's assume that $T$ is an estimator for $f(\theta )$. Before 
   ($\delta $-cover and $\delta $-packing) Given a metric $\rho $ on a set $S$, a $\delta $-cover of $S$ is a set of points $\left\{x_1, \dots, x_n\right\}$ such that for every $x\in S$, there exists an $i \in \left\{1, \dots,n\right\}$ with $\rho(x,x_i)<\delta $. The $\delta $-covering number of $S$, denoted as $N(\delta ,S, \rho )$, is the minimum cardinality of a $\delta $-cover of $S$. A $\delta $-packing of $S$ is a set of points $\left\{x_1, \dots, x_n\right\}$ such that for all $i\ne j$, we have $\rho(x_i,x_j)\ge \delta $. The $\delta $-packing number of $S$, denoted as $M(\delta ,S, \rho )$, is the maximum cardinality of a $\delta $-packing of $S$.
 </div>
 
-<div style="text-align: center;">
-  <a href="/assets/images/Academic/minimax_framework/covering_packing.png">
-  <img src="/assets/images/Academic/minimax_framework/covering_packing.png" alt="" style="max-width: 90%; height: auto;"></a>
-  <figcaption style="margin-top: 1em; margin-bottom: 1.3em;">Illustration of covering and packing. Credit: "High-Dimensional Statistics" by Martin J. Wainwright.</figcaption>
-</div>
+{% photos width="90%" %}
+- covering_packing.png
+caption: Illustration of covering and packing. Credit: "High-Dimensional Statistics" by Martin J. Wainwright.
+{% endphotos %}
 
 With such concepts, we can reduce the minimax estimation problem to a multiple hypothesis testing problem. We assume that the space $\left\\{f(\theta )\left\lvert\right. \theta \in \varTheta \right\\}$ is equipped with a metric $\rho $ and the risk function $r$ is an increasing function with respect to $\rho $: $r=r(\rho(f(\theta ),T(X)))$, as is the case for most risks. In this way, the minimax risk can be formulated as
 \\[

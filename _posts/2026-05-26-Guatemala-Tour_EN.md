@@ -21,6 +21,10 @@ my_wide_image:
   title: 'Guatemala'
   subtitle: 'Higher on the highest'
 layout: single
+heading_colors:
+  h1: { light: "#215E57", dark: "#83D7C6" }
+  h2: { light: "#415A71", dark: "#AFC9E3" }
+  h3: { light: "#89603B", dark: "#E3BC90" }
 classes: wide
 author_profile: true
 authors:
@@ -36,7 +40,7 @@ permalink: /personal-tags/guatemala-tour_EN
 
 <b>这篇 blog 的<a href="/personal-tags/guatemala-tour" class="custom-link-3">中文版本</a>。</b>
 
-# <span style="color: #8E403A;">Foreword</span>
+# Foreword
 
 This blog post chronicles my travels in Guatemala with ptr and Steven. We arrived at La Aurora International Airport in Guatemala City on May 28, 2026, and caught our return flight to Chicago on the morning of June 2.
 
@@ -44,7 +48,7 @@ Our journey through Guatemala felt incredibly diverse yet profoundly unified. Th
 
 Ultimately, this is a country where humanity and nature are engaged in an eternal, breathtaking dialogue.
 
-# <span style="color: #8E403A;">Key Travel Destinations</span>
+# Key Travel Destinations
 
 ## Guatemala City
 
@@ -72,7 +76,7 @@ Ultimately, this is a country where humanity and nature are engaged in an eterna
 
 ### Volcán de Agua
 
-# <span style="color: #8E403A;">Appendix I: Itinerary</span>
+# Appendix I: Itinerary
 
 <div style="max-width: 90%; text-align: center; margin: 0 auto; margin-bottom: 2em">
 <table class="my_table_1" border="1">
@@ -161,4 +165,4 @@ Ultimately, this is a country where humanity and nature are engaged in an eterna
 </table>
 </div>
 
-# <span style="color: #8E403A;">Appendix II: Restaurants</span>
+# Appendix II: Restaurants
