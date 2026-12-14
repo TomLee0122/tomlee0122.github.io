@@ -1,0 +1,65 @@
+# Display order is intentional. The two Northwestern programs overlap.
+- institution: Northwestern University
+  url: https://www.northwestern.edu/
+  logo: /assets/images/Logos/northwestern.png
+  initials: NU
+  location: Evanston, IL, USA
+  start: 2023
+  end: 2028
+  current: true
+  expected: true
+  degree: Ph.D. in Statistics
+  department: Department of Statistics and Data Science
+  advisor:
+    name: Prof. Matey Neykov
+    url: https://mateyneykov.com/
+  interests:
+    - Minimax Theory
+    - Hypothesis Testing
+    - Optimization Methods in Statistics
+    - Machine Learning Theory
+  anchor: northwestern-university
+  awards_anchor: honors-and-awards
+  awards:
+    - name: Bruce Spencer TA/GA Award
+      years: [2026]
+
+- institution: Northwestern University
+  url: https://www.northwestern.edu/
+  logo: /assets/images/Logos/northwestern.png
+  initials: NU
+  location: Evanston, IL, USA
+  start: 2023
+  end: 2025
+  degree: Master of Science in Statistics & Data Science
+  department: Department of Statistics and Data Science
+
+- institution: Peking University
+  url: https://www.pku.edu.cn/
+  logo: /assets/images/Logos/peking.png
+  round_logo: true
+  initials: PKU
+  location: Beijing, China
+  start: 2019
+  end: 2023
+  degree: Bachelor of Science in Statistics
+  department: Department of Probability and Statistics, School of Mathematical Sciences
+  advisor:
+    name: Prof. Wei Lin
+    url: https://www.math.pku.edu.cn/teachers/linw/
+  interests:
+    - Applied Machine Learning
+    - Reinforcement Learning
+  anchor: peking-university
+  awards_preview: 3
+  awards:
+    - name: Excellent Graduate, Class of 2023
+      years: [2023]
+    - name: Merit Student
+      years: [2020, 2022]
+    - name: Award for Academic Excellence
+      years: [2021]
+    - name: Second prize, Chinese Mathematics Competition for College Students (class A)
+      years: [2020, 2021]
+    - name: Third Class Scholarships
+      years: [2020, 2021, 2022]

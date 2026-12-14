@@ -1,0 +1,15 @@
+<ul class="awards__list" role="list">
+  {% for award in include.items offset:include.offset limit:include.limit %}
+    <li>
+      <div>
+        {% if award.url %}<a href="{{ award.url | relative_url | escape }}">{{ award.name | escape }}</a>{% else %}{{ award.name | escape }}{% endif %}
+        {% if award.description %}<small>{{ award.description | escape }}</small>{% endif %}
+      </div>
+      {% if award.years.size > 0 %}
+        <span class="awards__years">
+          {% for year in award.years %}<time>{{ year | escape }}</time> {% endfor %}
+        </span>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>

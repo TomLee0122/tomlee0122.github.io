@@ -1,0 +1,120 @@
+.awards {
+  --award-icon: #997338;
+  --award-year: #785922;
+  --award-bg: #f5f1e9;
+  position: relative;
+  container-type: inline-size;
+  margin-top: 1rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--site-border);
+  scroll-margin-top: 1rem;
+
+  body.dark-mode & {
+    --award-icon: #d9b878;
+    --award-year: #e0c28b;
+    --award-bg: #363125;
+  }
+
+  &__heading {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    margin: 0;
+    padding-inline-end: 6rem;
+    font-size: 0.83rem;
+    font-weight: 600;
+    letter-spacing: normal;
+    text-wrap: balance;
+
+    svg { flex: none; width: 1.08rem; color: var(--award-icon); }
+  }
+
+  // Keep the disclosure beside the heading as the list below changes height.
+  summary {
+    position: absolute;
+    top: 0.35rem;
+    inset-inline-end: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.28em;
+    min-height: 44px;
+    min-width: 44px;
+    color: var(--link-ink);
+    font-size: 0.82rem;
+    font-weight: 500;
+    list-style: none;
+    cursor: pointer;
+    border-radius: 6px;
+
+    &::-webkit-details-marker { display: none; }
+    &:hover, &:focus-visible { color: var(--site-ink); }
+    svg { width: 1.05em; transition: transform 220ms ease; }
+  }
+
+  details:not([open]) .awards__collapse,
+  details[open] .awards__expand { display: none; }
+  details[open] summary svg { transform: rotate(180deg); }
+
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.9rem;
+    line-height: 1.5;
+
+    li {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin: 0;
+      padding-block: 0.4rem;
+    }
+
+    small { display: block; margin-top: 0.15em; color: var(--site-muted); }
+  }
+
+  &__years {
+    display: flex;
+    flex: none;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.35rem;
+    max-width: 45%;
+
+    time {
+      padding: 0.15em 0.65em;
+      border-radius: 0.5em;
+      font-size: 0.78rem;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      color: var(--award-year);
+      background: var(--award-bg);
+    }
+  }
+}
+
+@container (max-width: 480px) {
+  .awards__list li { flex-direction: column; align-items: start; gap: 0.3rem; padding-block: 0.55rem; }
+  .awards__years { justify-content: flex-start; max-width: 100%; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (interpolate-size: allow-keywords) {
+    .awards details::details-content {
+      interpolate-size: allow-keywords;
+      height: 0;
+      overflow: clip;
+      transition: height 240ms ease, content-visibility 240ms allow-discrete;
+    }
+
+    .awards details[open]::details-content { height: auto; }
+  }
+}
+
+@media print {
+  .awards summary { display: none; }
+  .awards details::details-content { content-visibility: visible; height: auto; transition: none; }
+}

@@ -854,3 +854,59 @@ maps_collapsed: true
 - 首次加载直接显示统计结果。切换时保留原来的 420 毫秒缓动，从屏幕当前显示的数值过渡到新数值。快速切换会取消上一段动画。数值相同时不重写数字，重复点击已选时段不重绘图表。真实的零访客仍显示 0，开启减少动态效果时直接显示目标值。
 - 中英文主页共用此次前端修复。统计口径、Cloudflare Worker、D1、请求次数及配置不变。使用本地预览、示例和模拟接口数据完成 96 次切换检查，覆盖两种语言、真实零值、千位分隔、连续点击及减少动态效果。隔离 Edge 实测两个主页的正数样例，逐帧与 DOM 写入记录均未出现 0。没有请求线上计数器。
 - 本地和生产模式构建、JavaScript 语法检查及 Pagefind 校验通过。4000 端口保持关闭，未操作 Git 或部署线上版本。
+
+## 2026-12-14 · Short Bio 教育时间线
+
+### 内容与布局
+
+- [Short Bio](_pages/short_bio.md) 使用一列按时间倒序堆叠的卡片，保留教育部分的 `#education-experience` 锚点，标题简化为 Education。Honors and Awards 的内容、顺序及锚点不变。
+- [教育经历](_data/education.yml) 记录西北大学统计学博士、统计与数据科学硕士和北京大学统计学学士。博士卡显示 2023 – Present 及 Expected 2028，保留两个学位都始于 2023 年的事实。导师和博士研究兴趣取自[原英文主页](index.html)，学校及导师姓名可点击。
+- 图标采用两所学校官网提供的原始 PNG，合计约 30 KB。[西北大学图标](https://common.northwestern.edu/v8/icons/favicon-180.png)和[北京大学校徽](https://www.pku.edu.cn/pku_logo_red.png)已保存在 `assets/images/Logos/`，读者无需连接外站加载图片。
+
+### 复用与维护
+
+在页面正文中单独写一行，前后各留一个空行。
+
+```liquid
+{% include timeline.html items=site.data.education %}
+```
+
+- 直接编辑 YAML 即可。组件按文件顺序显示各项。新建 `_data/experience.yml` 后，把引用中的 `site.data.education` 换成 `site.data.experience` 就能复用。
+- 学校用 `institution`，其他机构可用 `organization`。学位用 `degree`，职位可用 `title`。可选 `location`、`department`、`description` 和 `url`。省略 `logo` 时使用 `initials` 或名称首字母，圆形校徽可以设置 `round_logo: true`。
+- 年份用 `start` 和 `end`。进行中设 `current: true`，预计毕业年份用 `expected: true` 与 `end` 组合。毕业后去掉两个标记、核对实际年份即可。
+- 导师用 `advisor.name` 和可选的 `advisor.url`。研究兴趣用列表 `interests`。其他类型可以用 `tags` 与 `tags_label`。未填写的栏目自动省略。
+- [模板](_includes/timeline.html) 使用有序列表与语义化时间标记。[样式](_sass/minimal-mistakes/_timeline.scss) 从 `assets/css/main.scss` 引入，复用全站颜色、字体和阴影。组件宽度不超过 590px 时，日期移到学校信息下方。
+- [入场动画](assets/js/timeline.js) 由 `_includes/scripts.html` 在含时间线的页面加载。卡片首次进入视口时淡入并向上移动 10px，同批依次延迟 80ms。未加载脚本或开启减少动态效果时，内容直接显示。
+
+### 验证
+
+- 隔离 Edge 检查 320、375、390、940、1024、1280 和 1440 像素宽度下的布局、校标、悬停和深浅色主题，未见横向溢出。检查了停用动画脚本、减少动态效果和缺省字段的表现。
+- 原有奖项 HTML 与锚点逐项核对一致。生产构建、JavaScript 语法和 Pagefind 校验通过，仍有 21 页索引。构建日志包含 Sass 弃用提示。
+- 本地截图包括[桌面浅色](.jekyll-cache/visual-review/education/timeline-desktop.png)、[桌面深色](.jekyll-cache/visual-review/education/desktop-dark.png)、[手机浅色](.jekyll-cache/visual-review/education/mobile-light.png)和[手机深色](.jekyll-cache/visual-review/education/mobile-dark.png)。
+
+## 2026-12-14 · 教育卡片内的可折叠荣誉与奖项
+
+- [Short Bio](_pages/short_bio.md) 原先的独立奖项列表已并入教育经历。[教育数据](_data/education.yml) 中，2026 年的 Bruce Spencer TA/GA Award 放在西北大学博士卡片，北京大学的 5 项奖项放在本科卡片。按时间与展示优先级调整了本科奖项顺序。保留所有名称和年份、导师、研究兴趣以及原有的页面锚点。没有奖项的硕士卡片无额外标题或分割线。
+- [时间线模板](_includes/timeline.html) 调用[奖项模块](_includes/awards.html)和[列表模板](_includes/award-list.html)。[独立样式](_sass/minimal-mistakes/_awards.scss) 由 `assets/css/main.scss` 引入。使用线性奖杯图标和金色年份标签。奖项区域不超过 480px 宽时，年份移到奖项名称下方。
+- 各卡片的开关互相独立。使用原生 `details` 和 `summary`，可用鼠标、触屏、回车或空格操作。支持相关 CSS 特性的浏览器使用 240 毫秒的高度过渡，开启减少动态效果时立即切换。无需 JavaScript，不引入新依赖。
+
+### 维护方式
+
+每段经历下的 `awards` 按 YAML 顺序列出。每项填 `name` 和 `years`，可选 `url` 和 `description`。同一奖项多次获奖可写成 `years: [2020, 2022]`。
+
+- `awards_preview` 的默认值为 3。超过该数量时，先显示前几项，展开后显示全部，再次收起时仍保留前几项。
+- 数量未超过展示上限时，默认全部显示，仍可整组隐藏。设为 0 时，默认整组收起。省略 `awards` 或留空则不显示模块。
+- 独立使用时可引用 `{% include awards.html items=site.data.awards preview=3 %}`，对应的 `_data/awards.yml` 需为奖项列表。当前页面直接使用各段教育经历下的奖项数据。
+
+### 验证
+
+- 对照迁移前页面核实 6 项奖项与 10 个获奖年份、教育信息、研究兴趣和 4 个锚点。通过 7 种数据配置测试、正式构建与 Pagefind 校验，搜索仍收录 21 页。构建日志仍含 Sass 弃用提示。
+- 在 Edge 中验证深浅色、320 至 1440 像素的多种宽度、回车和空格、快速反复开合、禁用时间线脚本与减少动态效果。打印预览下显示所有奖项。旧浏览器可能直接开合，没有过渡。
+- 本地截图包括[默认状态](.jekyll-cache/visual-review/awards/stack.png)、[完整奖项](.jekyll-cache/visual-review/awards/expanded.png)和[手机深色模式](.jekyll-cache/visual-review/awards/phone-dark-open.png)。
+
+## 2026-12-14 · 危地马拉游记火山段新增照片
+
+- 使用 `F:\ImageMagick\ImageMagick-7.1.1-Q16-HDRI\magick.exe`，按 `-auto-orient -quality 80` 将 8 张 JPG 转成 WebP。共 20,989,041 字节降至 6,460,488 字节，节省 14,528,553 字节（69.22%）。未缩放、裁剪或改变比例，保留 ICC 色彩配置。
+- `IMG_6142`、`IMG_6162`、`IMG_6165` 为竖片（3024 × 4032）。`IMG_6146`、`IMG_6167`、`IMG_6179`、`IMG_6192`、`IMG_6214` 为横片（4032 × 3024）。逐张解码并核对方向和尺寸。[本地压缩前后对照图](.jekyll-cache/visual-review/guatemala-acatenango-2026-12-14/before-after.jpg)每两张为一组，左侧为原图，右侧为 WebP。
+- [中文游记](_posts/2026-05-26-Guatemala-Tour.md#L236) 只更新 8 处文件名。两张封面 `IMG_6177.JPG`、`IMG_0835.jpeg` 保持原样，正文再次引用的浅色封面也保留 JPG。列表封面、英文版、其余图片与 SVG 校验值不变。
+- 通过本地 4000 端口核实 8 张 WebP 的响应、文件哈希、预览及弹窗链接后，删除 8 张原始 JPG。自动重建后再次验证，生成目录无对应旧图，Pagefind 校验通过。

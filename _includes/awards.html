@@ -1,0 +1,31 @@
+{% if include.items.size > 0 %}
+  {% assign total = include.items.size %}
+  {% assign preview = include.preview | default: 3 | plus: 0 | at_least: 0 %}
+  {% assign show_all = false %}
+  {% if total <= preview %}
+    {% assign show_all = true %}
+    {% assign preview = 0 %}
+  {% endif %}
+  <section class="awards"{% if include.id %} id="{{ include.id | escape }}"{% endif %}>
+    <h4 class="awards__heading">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 3h12v5c0 5-3 8-6 8s-6-3-6-8V3Zm0 2H2v2a5 5 0 0 0 5 5m11-7h4v2a5 5 0 0 1-5 5m-5 4v5m-4 0h8"/>
+      </svg>
+      Honors and Awards
+    </h4>
+    {% if preview > 0 %}
+      {% include award-list.html items=include.items offset=0 limit=preview %}
+    {% endif %}
+    <details{% if show_all %} open{% endif %}>
+      <summary data-pagefind-ignore>
+        <span class="awards__expand">{% if preview > 0 %}Show all {{ total }}{% else %}Show{% endif %}</span>
+        <span class="awards__collapse">{% if preview > 0 %}Show fewer{% else %}Hide{% endif %}</span>
+        <span class="visually-hidden">awards{% if include.institution %} at {{ include.institution | escape }}{% endif %}</span>
+        <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m4 6 4 4 4-4"/>
+        </svg>
+      </summary>
+      {% include award-list.html items=include.items offset=preview limit=total %}
+    </details>
+  </section>
+{% endif %}

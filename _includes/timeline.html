@@ -1,0 +1,55 @@
+{% if include.items.size > 0 %}
+<ol class="timeline" role="list">
+  {% for entry in include.items %}
+    {% assign heading = entry.institution | default: entry.organization %}
+    {% assign title = entry.degree | default: entry.title %}
+    {% assign tags = entry.interests | default: entry.tags %}
+    <li class="timeline__entry{% if entry.current %} timeline__entry--current{% endif %}"{% if entry.anchor %} id="{{ entry.anchor | escape }}"{% endif %}>
+      <div class="timeline__card">
+        <div class="timeline__header">
+          <span class="timeline__mark{% if entry.round_logo %} timeline__mark--round{% endif %}" aria-hidden="true">
+            {% if entry.logo %}
+              <img src="{{ entry.logo | relative_url | escape }}" width="50" height="50" alt="">
+            {% else %}
+              {% assign initial = heading | slice: 0 | upcase %}
+              {{ entry.initials | default: initial | escape }}
+            {% endif %}
+          </span>
+          <div class="timeline__identity">
+            <h3 class="timeline__name">
+              {% if entry.url %}<a href="{{ entry.url | relative_url | escape }}">{{ heading | escape }}</a>{% else %}{{ heading | escape }}{% endif %}
+            </h3>
+            {% if entry.location %}<span class="timeline__location">{{ entry.location | escape }}</span>{% endif %}
+          </div>
+          {% if entry.start %}
+            <div class="timeline__dates">
+              <span><time>{{ entry.start | escape }}</time>{% if entry.current %} – Present{% elsif entry.end %} – <time>{{ entry.end | escape }}</time>{% endif %}</span>
+              {% if entry.expected and entry.end %}<span class="timeline__expected">Expected{% if entry.current %} <time>{{ entry.end | escape }}</time>{% endif %}</span>{% endif %}
+            </div>
+          {% endif %}
+        </div>
+        {% if title %}<p class="timeline__title">{{ title | escape }}</p>{% endif %}
+        {% if entry.department %}<p class="timeline__department">{{ entry.department | escape }}</p>{% endif %}
+        {% if entry.description %}<p class="timeline__description">{{ entry.description | escape }}</p>{% endif %}
+        {% if entry.advisor.name %}
+          <p class="timeline__advisor">
+            <span>Advisor</span>
+            {% if entry.advisor.url %}<a href="{{ entry.advisor.url | relative_url | escape }}">{{ entry.advisor.name | escape }}</a>{% else %}{{ entry.advisor.name | escape }}{% endif %}
+          </p>
+        {% endif %}
+        {% if tags.size > 0 %}
+          <div class="timeline__topics">
+            {% if entry.interests or entry.tags_label %}<span>{{ entry.tags_label | default: "Research Interests" | escape }}</span>{% endif %}
+            <ul role="list">
+              {% for tag in tags %}<li>{{ tag | escape }}</li>{% endfor %}
+            </ul>
+          </div>
+        {% endif %}
+        {% if entry.awards.size > 0 %}
+          {% include awards.html items=entry.awards preview=entry.awards_preview id=entry.awards_anchor institution=heading %}
+        {% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ol>
+{% endif %}
