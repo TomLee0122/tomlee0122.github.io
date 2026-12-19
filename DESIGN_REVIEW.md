@@ -910,3 +910,10 @@ maps_collapsed: true
 - `IMG_6142`、`IMG_6162`、`IMG_6165` 为竖片（3024 × 4032）。`IMG_6146`、`IMG_6167`、`IMG_6179`、`IMG_6192`、`IMG_6214` 为横片（4032 × 3024）。逐张解码并核对方向和尺寸。[本地压缩前后对照图](.jekyll-cache/visual-review/guatemala-acatenango-2026-12-14/before-after.jpg)每两张为一组，左侧为原图，右侧为 WebP。
 - [中文游记](_posts/2026-05-26-Guatemala-Tour.md#L236) 只更新 8 处文件名。两张封面 `IMG_6177.JPG`、`IMG_0835.jpeg` 保持原样，正文再次引用的浅色封面也保留 JPG。列表封面、英文版、其余图片与 SVG 校验值不变。
 - 通过本地 4000 端口核实 8 张 WebP 的响应、文件哈希、预览及弹窗链接后，删除 8 张原始 JPG。自动重建后再次验证，生成目录无对应旧图，Pagefind 校验通过。
+
+## 2026-12-19 · 危地马拉游记火山登顶与下山照片
+
+- 处理 12 月 18 日深夜至 19 日凌晨新增的 6 张 JPG、1 张 HEIC 和 1 张 PNG 截图。使用 `F:\ImageMagick\ImageMagick-7.1.1-Q16-HDRI\magick.exe` 按 `-auto-orient -quality 80` 转成 WebP，合计从 16,351,153 字节降至 5,950,888 字节，减少 10,400,265 字节（63.61%）。
+- `IMG_6194`、`IMG_6203`、`IMG_6207`、`IMG_6215` 为 4032 × 3024，`IMG_6195`、`IMG_6201`、`IMG_0919` 为 3024 × 4032，`IMG_6205` 为 1170 × 2532。未缩放或裁剪，保留原有 ICC 色彩配置及 7 张照片的 GPS 元数据。[本地逐图对照](.jekyll-cache/visual-review/guatemala-acatenango-2026-12-19/before-after.jpg)每组左侧为原图，右侧为 WebP。
+- [中文游记](_posts/2026-05-26-Guatemala-Tour.md#L273) 仅替换 8 处文件名。深浅色封面、正文中复用的封面、列表封面、英文版及其余图片均保持原样。
+- 核对本地 4000 端口的图片响应、文件哈希、预览尺寸与弹窗链接后删除 8 份原图。自动重建后再次验证，源目录与生成目录均无这批旧图，Pagefind 校验通过。

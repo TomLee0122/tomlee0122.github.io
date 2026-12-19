@@ -41,9 +41,9 @@ classes: homepage
   <span style="color: #8E403A;">动态</span>
 </h1>
 
-<div class="important_info_wrapper">
+<!-- <div class="important_info_wrapper">
   我正在积极寻找2027年夏季的量化、机器学习或数据科学实习机会。如果您认为我的背景适合您的团队，请随时与我联系。
-</div>
+</div> -->
 
 <p>
 <b>2026年11月15日：</b> 我与 Matey 合作的新研究项目 "Minimaxity in Robust Nonparametric Regression: from Heavy-Tailed to Sub-Gaussian Assumptions" 已完成！简要介绍可以在<a href="/research-tags/nonparametric-regression" class="custom-link-3">这里</a>找到。
